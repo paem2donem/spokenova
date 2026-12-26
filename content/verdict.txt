@@ -1,0 +1,193 @@
+@ ai | 9 | Akşam ışığında küçük bir köy postanesinin tezgâhı
+
+# 5 | The Computer Said the Money Was Gone
+Jo Hamilton had a small village shop in the south of England. There was a post office inside, and everybody liked her cakes. In the evening, she had to check the day's money with a new computer system called Horizon.
+One evening, the computer said that 2,000 pounds were missing. She called the help line and followed the instructions, and while she was still on the phone, the number doubled to 4,000. She could not understand it. The rule was clear, however. If money was missing, she had to pay it back herself.
+So she paid, again and again. She borrowed money on her house. In the end, the company took her to court. She had not stolen anything, but she was afraid of going to prison, so she said that her accounts were wrong. People from the village came to court to support her and collected money for her.
+The computer was wrong, not Jo. Between 1999 and 2015, more than 900 people were found guilty because of it. When they called for help, many of them heard the same thing: you are the only one.
+In 2021, a court finally cleared her name. It had all started with one simple idea: computers do not make mistakes.
+= missing | adj | ˈmɪsɪŋ | not in the place where it should be | eksik, kayıp | One of my gloves is missing.
+= double | v | ˈdʌbəl | to become two times as much | iki katına çıkmak | Prices can double in ten years.
+= pay back | pv | peɪ bæk | to return money that you owe | geri ödemek | I will pay you back on Friday.
+= steal | v | stiːl | to take something that is not yours | çalmak | Somebody tried to steal my bike.
+= guilty | adj | ˈɡɪlti | having done something wrong or against the law | suçlu | The man was guilty, and he knew it.
+= support | v | səˈpɔːrt | to help someone in a difficult time | desteklemek | My friends always support me.
+? What happened while Jo was on the phone with the help line?
+? Why did she say that her accounts were wrong?
+? What did many people hear when they asked for help?
+! Tell the story of a time when nobody believed you, but you were right.
+! Who would come to support you if you had a big problem?
+! Imagine you work on the help line. The tenth person calls with the same problem. What do you do?
+! What do you do when a machine or an app shows the wrong number?
+* Agree or disagree: people trust computers more than they trust each other.
+* Who should be punished when a computer system hurts innocent people?
+* Why did the company say, "You are the only one"?
+* Is it ever right to say that you are guilty when you are not?
+
+# 6 | The Wrong Man in the Right Computer
+On a cold afternoon in January 2020, Robert Williams came home from work near Detroit. A police car stopped behind him. In front of his wife and his two little girls, the officers put handcuffs on him and did not explain why.
+He spent that night in a cell. The next day, two detectives showed him a photo from a store camera. Somebody had stolen expensive watches, and the picture was dark and not clear. A computer had compared it with millions of photos and suggested his old driver's license.
+Williams took the photo and held it next to his own face. Everybody in the room could see that it was a different man. One of the detectives said that the computer must have made a mistake. Even so, he waited hours before he could go home. The computer had given only a possible name, not proof. But nobody asked the next question: where was this man on that day?
+Williams went to court, and in 2024, the city agreed to pay him and to change its rules. Now the police there may not arrest anybody only because a computer found a similar face.
+His daughters still remember that afternoon. A machine can forget its mistake in one second. A child cannot.
+= handcuffs | n | ˈhændkʌfs | metal rings that hold a person's hands together | kelepçe | The officer took off the handcuffs.
+= cell | n | sel | a small room in a prison | hücre | There was only a bed in the cell.
+= compare | v | kəmˈper | to look at two things to see how they are different | karşılaştırmak | Always compare the prices first.
+= proof | n | pruːf | something that shows that a thing is true | kanıt | Do you have any proof?
+= arrest | v | əˈrest | to take someone to the police station | tutuklamak, gözaltına almak | The police did not arrest anybody.
+= similar | adj | ˈsɪmələr | almost the same | benzer | We have similar shoes.
+? How did the computer come to suggest Robert Williams?
+? What did he do with the photo?
+? What changed in the city's rules?
+! Do people ever think that you are somebody else? Tell me what happened.
+! Imagine you are his neighbor and you saw everything. What do you do next?
+! How do you explain a bad experience to a small child?
+! Where are there cameras in your daily life?
+* Agree or disagree: cameras make a city safer.
+* Should the police use programs that recognize faces? With what rules?
+* A program is right 99 times out of 100. Is that enough to arrest someone?
+* Is saying sorry enough after a mistake like this one?
+
+# 7 | Twenty Years Against a Machine
+In 2003, Alan Bates lost his post office, his shop, and most of his savings. For years, the computer system behind his counter in a Welsh seaside town had been showing money that didn't add up. He had written letters, asked for data, and refused to sign accounts he couldn't check. So the Post Office ended his contract and moved on.
+He didn't. He put up a sign in his window, started a website, and tracked down others who had been through the same thing. For a while, there were only a few. In 2009, a computer magazine looked into their stories, and that autumn, a small group turned up at a village hall in the middle of England. Many of them had been told that they were the only ones. Now they were sitting next to each other.
+It took another ten years. In 2017, Bates and 554 others took the Post Office to court, knowing that they might lose everything a second time. Two years later, the judge found that the system had been full of errors and that the company had fought hard to cover this up. They had won, although the lawyers' bills swallowed up most of the money.
+Then, in January 2024, a television drama told the story to millions of people over a few winter evenings. Within months, Parliament had passed a law clearing the names of the convicted. Politicians who had ignored the matter for years suddenly couldn't sit still.
+People often ask Bates how he kept going for two decades. There seems to be no great secret. He was stubborn, he was organized, and he kept every piece of paper.
+= add up | pv | æd ʌp | to seem correct or make sense | (hesap) tutmak, mantıklı gelmek | His story just doesn't add up.
+= track down | pv | træk daʊn | to find someone or something after searching | izini bulmak | I managed to track down my old teacher.
+= look into | pv | lʊk ˈɪntuː | to investigate | araştırmak | The police will look into the matter.
+= turn up | pv | tɜːrn ʌp | to arrive or appear | çıkagelmek | Only five people might turn up.
+= cover up | pv | ˈkʌvər ʌp | to hide a mistake or a crime | örtbas etmek | They tried to cover up the accident.
+= keep going | phr | kiːp ˈɡoʊɪŋ | to continue in spite of difficulty | devam etmek, pes etmemek | You are nearly there, so keep going.
+? Why did the Post Office end Alan Bates's contract?
+? What was important about the meeting in the village hall?
+? What finally pushed the politicians to act?
+! Tell the story of a time when you refused to give up. Was it worth it?
+! What would you fight for, even if it took twenty years?
+! You suspect that others have the same problem as you. How do you track them down?
+! Are you an organized person? What happens to your important papers?
+* Agree or disagree: a television drama can change more than a court decision.
+* Why do large organizations find it so hard to admit mistakes?
+* Is stubbornness a good quality? When does it become a bad one?
+* Your fight for justice is hurting your family life. Do you go on?
+
+# 8 | The Algorithm That Preferred Men
+Around 2014, a team at Amazon set out to build the dream of every recruiter. You would feed a hundred résumés into a program, and it would come up with the best five. To teach it what a good candidate looked like, they gave it the résumés the company had received over the previous ten years.
+The program was a quick learner. Most of those résumés had come from men, as they usually do in the technology industry, and it drew its own conclusion. It started marking people down if their résumé contained the word "women's," as in "women's chess club captain." Graduates of certain women's colleges also lost points. Nobody had told it to do this.
+The engineers stepped in and fixed those particular words. But how could they be sure that the program wouldn't find another way to sort people out, through hobbies, verbs, or postal codes? They couldn't. In the end, the project was dropped, and the news came out in 2018. The company said its recruiters had never relied on the tool.
+It is tempting to call the program prejudiced, but it had no opinions at all. It was a mirror. It looked at ten years of human decisions and politely suggested more of the same.
+That is worth remembering, because the old way of hiring was no better. It was just harder to catch. When people make unfair choices, one by one, in quiet offices, each has a good excuse. When a machine does it, the pattern shows up in black and white. The most useful thing this failed project ever produced may have been the embarrassment.
+= set out to | phr | set aʊt tuː | to start doing something with a clear aim | (bir amaçla) yola koyulmak | They set out to change the world.
+= candidate | n | ˈkændɪdət | a person who is being considered for a job | aday | Each candidate had a short interview.
+= draw your own conclusion | phr | drɔː jʊr oʊn kənˈkluːʒən | to decide for yourself what the facts mean | kendi sonucunu çıkarmak | Look at the numbers and draw your own conclusion.
+= step in | pv | step ɪn | to become involved in order to help or stop something | araya girmek, müdahale etmek | A teacher had to step in and stop the fight.
+= prejudiced | adj | ˈpredʒədɪst | having an unfair opinion about a group of people | ön yargılı | He is not prejudiced, just shy.
+= in black and white | phr | ɪn blæk ən waɪt | clearly, so that nobody can deny it | açık seçik, yazılı olarak | I want to see the rules in black and white.
+? How did the program learn what a good candidate looked like?
+? Why was fixing a few words not enough?
+? In what way was the program "a mirror"?
+! Imagine you are hiring someone for your team. What do you look at first, and what do you ignore?
+! Tell the story of a job interview or selection that felt unfair.
+! What would a program learn about you from the last ten years of your decisions?
+! Which line on your own résumé do you think people misunderstand?
+* Agree or disagree: a machine can be made fairer than a human being.
+* Should names, photos, and ages be removed from résumés?
+* If a problem has existed for decades, why does it take a machine to make people notice it?
+* A tool is unfair, but less unfair than your managers. Do you use it?
+
+# 9 | A Grade You Never Earned
+In the summer of 2020, the exams that decide who goes to which British university were canceled because of the pandemic. Teachers were asked to estimate what each student would have scored. Teachers, understandably, are hopeful people, and the estimates were higher than any year's real results. The authorities feared that the grades would lose their value, so they turned to a statistical model.
+The model was sober and, on its own terms, quite reasonable. It looked at how a school had performed in recent years and adjusted its students to fit. On the morning the results came out, almost four in ten of the teachers' estimates had been lowered. A gifted student at a school that had never produced a top grade discovered that she could not have one, either. Small classes, which are more common in expensive private schools, were largely spared the arithmetic.
+Within days, teenagers were standing outside the ministry chanting, in unprintable terms, against an algorithm. It may have been the first demonstration of its kind in history. Four days later, the government gave in and restored the teachers' grades.
+What had gone wrong? Taken as a whole, the results were probably about as accurate as a statistician could hope. That was exactly the problem. The model answered the question of what usually happens at such a school. The students were asking about themselves.
+Insurers, banks, and hospitals could hardly function without averages. But we also have a stubborn belief that a person should be judged by what she has done, not by what people like her tend to do. An exam is a crude instrument. It does, however, offer one thing that the finest forecast cannot, which is the chance to surprise everyone.
+= estimate | v | ˈestɪmeɪt | to make a careful guess about a number or a value | tahmin etmek | Can you estimate the cost?
+= reasonable | adj | ˈriːzənəbəl | fair and sensible | makul | It seemed a reasonable price.
+= gifted | adj | ˈɡɪftɪd | having a natural talent | yetenekli | She was a gifted musician at the age of ten.
+= spare | v | sper | to save someone from something unpleasant | (tatsız bir şeyden) kurtarmak, esirgemek | I will spare you the details.
+= give in | pv | ɡɪv ɪn | to finally agree after refusing | boyun eğmek, pes etmek | He would never give in to pressure.
+= crude | adj | kruːd | simple and not very exact | kaba, ilkel | It is a crude method, but it works.
+? Why did the authorities not simply accept the teachers' estimates?
+? Why did a gifted student at a weak school suffer under the model?
+? What does an exam offer that a forecast cannot?
+! Tell the story of a time when you surprised everyone, including yourself.
+! Imagine you are the gifted student. Write the opening of your letter to the minister, out loud.
+! Were your school grades a fair picture of what you could do?
+! In which situations do people judge you by the group you belong to?
+* Agree or disagree: an unfair exam is still better than a fair prediction.
+* Should insurance companies treat young drivers as individuals or as a group?
+* When is an accurate average not good enough?
+* How would you grade a class if all exams disappeared forever?
+
+# 9 r-verdict-9b | The Right to Be Told Why
+Your loan has been refused. You call the bank, and a polite young man looks at the same screen you do. The system said no, he explains. He can see the answer, but he cannot see the reason, and he seems genuinely sorry about it. You thank him.
+European law has been trying to improve that phone call. Since 2018, its data protection rules have limited decisions made purely by machines, and newer legislation goes further, promising people affected by certain high-risk systems a clear explanation. It sounds modest, yet it is one of the hardest things you can ask of modern software, whose conclusions emerge from millions of tiny weights that mean nothing in themselves.
+Some computer scientists offer a workaround. A second program looks at the first and produces a plausible account of what it might have been thinking. Others find this alarming. Where someone's freedom or health is on the line, they argue, we should use only models simple enough to be read in the first place, especially as these are often just as accurate.
+The skeptic will point out that people are no better. Ask a manager why he hired one candidate rather than another, and you will get a fluent story, much of it invented after the fact. This is true, and it misses the point. A reason given to your face can be argued with. You can say that it is false, or unfair, or that he forgot to look at page two.
+In the Netherlands, a system for spotting benefit fraud wrongly branded tens of thousands of parents as cheats, and many asked for years what they had done wrong. No one could tell them. The government resigned over it in 2021. An explanation, it turns out, is not a courtesy. It is the handle by which a decision can be picked up and turned over.
+= genuinely | adv | ˈdʒenjuɪnli | really, sincerely | gerçekten, içtenlikle | I was genuinely surprised by the gift.
+= modest | adj | ˈmɑːdɪst | not very large or ambitious | mütevazı | They live in a modest house by the river.
+= plausible | adj | ˈplɔːzəbəl | seeming likely to be true | akla yatkın | That is a plausible excuse, but I don't believe it.
+= on the line | phr | ɑːn ðə laɪn | at risk | tehlikede | His job is on the line.
+= point out | pv | pɔɪnt aʊt | to mention something so that others notice it | dikkat çekmek, belirtmek | I should point out that the store closes at six.
+= brand | v | brænd | to describe someone unfairly as something bad | damgalamak | The newspapers were quick to brand him a liar.
+? Why can the young man at the bank not explain the decision?
+? What do some scientists recommend when freedom or health is at risk?
+? What does the Dutch case show about explanations?
+! Tell the story of a decision about you that was never properly explained.
+! Imagine you are the young man at the bank. What do you say to an angry customer without lying?
+! When you make a difficult decision at home or at work, how much do you explain?
+! What official letter or form has annoyed you the most?
+* Agree or disagree: people should have the right to talk to a human being about any important decision.
+* Is a slightly worse decision with a clear reason better than a slightly better one without?
+* Should parents always explain their rules to their children?
+* Are invented reasons better or worse than no reasons at all?
+
+# 10 | The Innocence of Machines
+In 1386, in the Norman town of Falaise, a sow was tried for the killing of a child, found guilty, and hanged in the public square, dressed, the story goes, in human clothes for the occasion. A century or so later, a lawyer in Autun made his name by defending the local rats. When his clients failed to appear in court, he argued that the summons had not reached them all and that the journey was, in view of the cats, unreasonably dangerous.
+We read of these proceedings with a smile. Nobody in Falaise, one feels, can seriously have believed that the pig would reflect on its conduct. But perhaps the townspeople understood something that we have mislaid. A terrible thing had happened, and it could not be allowed simply to have happened. Somebody had to stand there and be spoken to.
+Our own superstition runs the other way. They put on trial creatures that could not be guilty. We, confronted with harm done by a machine that people designed, bought, and switched on, are assured that there is no one to try. The system produced an error. The algorithm made a decision. The passive voice, so long the refuge of bureaucrats, has at last found an engine to match.
+There is a word for this arrangement, and it is not progress. Behind every such sentence stands a quite ordinary chain of people, each of whom did a reasonable thing: approved a budget, ignored a warning, went home at five. The computer is innocent, certainly. So is the ax. What it offers is something no ax ever could, a face to look at, blank and glowing, while everyone else leaves by the side door.
+I don't propose that we go back to hanging livestock. But I would like to see one empty chair in every courtroom where a machine is blamed, with a small sign on it: reserved for whoever switched it on.
+= conduct | n | ˈkɑːndʌkt | the way a person behaves | davranış, tutum | The school has strict rules of conduct.
+= superstition | n | ˌsuːpərˈstɪʃən | a belief that is not based on reason | batıl inanç | Walking under a ladder is an old superstition.
+= confront | v | kənˈfrʌnt | to face something difficult | karşı karşıya getirmek, yüzleşmek | Sooner or later, we must confront the problem.
+= refuge | n | ˈrefjuːdʒ | a place or thing that gives protection | sığınak | The library was my refuge as a child.
+= blank | adj | blæŋk | empty, showing nothing | boş, ifadesiz | He gave me a blank look.
+= innocent | adj | ˈɪnəsənt | not guilty of a crime | masum | Everyone is innocent until proven guilty.
+? How did the lawyer in Autun explain the absence of the rats?
+? What, in the writer's view, did the townspeople of Falaise understand?
+? Why does the writer want an empty chair in the courtroom?
+! You are the lawyer for the rats. Give me your best argument.
+! Tell the story of a time when everybody at work or at school avoided responsibility.
+! Do you say "the glass broke" or "I broke the glass"? Give me an honest example.
+! When did a sincere apology change how you felt about someone?
+* Agree or disagree: saying "the system did it" is a modern form of superstition.
+* Do victims need someone to blame, or do they need something else?
+* Should machines ever have legal rights or duties of their own?
+* If each person in a chain did something reasonable, can the result still be a crime?
+
+# 10 r-verdict-10b | Mercy Cannot Be Computed
+Suppose, for the sake of argument, that the thing could be done, and that a machine could be built which punished with perfect consistency. Like cases would be treated alike, down to the last day. It would never be tired, or hungry, or swayed by a pretty accent, and it would have no nephew. The poor, who have generally had the worst of human discretion, might well be the first to vote for it.
+I would hesitate, and my hesitation embarrasses me, since I can't call it reasonable. What I would miss isn't justice, of which the machine would have plenty. It's the thing that sits on the bench beside justice and, every so often, tugs at her sleeve.
+Mercy is an odd sort of virtue. It cannot be demanded, for then it would be a right. It can't be promised in advance, or it would become a rule. If every offender received it, no one would. Its whole nature is to be an exception, and an exception is the one item that a perfectly consistent device cannot stock. One might, of course, program it to forgive two percent of cases at random. That would be a raffle.
+What happens, then, when a judge looks up from the file and does something the guidelines didn't foresee? Not a miscalculation, surely, though it may look like one from above. The judge has caught sight, for a moment, of someone who is more than the sum of what he has done, and has perhaps recalled, with discomfort, a night in her own life that might have ended in the same room.
+It's just here, I think, that the machine is at a disadvantage. We can teach it all our laws and every sentence ever passed. It'll know what thousands of guilty people received. But it has never needed forgiving, and mercy has always been, at bottom, a kind of memory.
+= consistency | n | kənˈsɪstənsi | the quality of always being the same | tutarlılık | Children need consistency from their parents.
+= sway | v | sweɪ | to influence someone's opinion | etkilemek, fikrini çelmek | Don't let his charm sway you.
+= discretion | n | dɪˈskreʃən | the freedom to decide what should be done | takdir yetkisi | The fine is at the discretion of the judge.
+= offender | n | əˈfendər | a person who has broken the law | suç işleyen kişi | The young offender was sent home with a warning.
+= foresee | v | fɔːrˈsiː | to know that something will happen in the future | öngörmek | Nobody could foresee such a result.
+= mercy | n | ˈmɜːrsi | kindness toward someone you could punish | merhamet | She begged the king for mercy.
+? Why might poor people vote for a perfectly consistent machine?
+? Why can mercy not be turned into a rule?
+? What does the writer mean by calling mercy "a kind of memory"?
+! Tell the story of a time when someone let you off, although you deserved a punishment.
+! You are the judge. A young father stole baby food. What do you decide, and why?
+! Do you find it easier to forgive a stranger or a friend?
+! Which rule in your own home has the most exceptions?
+* Agree or disagree: a perfectly consistent judge would be a cruel one.
+* Is it fair to forgive one person and punish another for the same thing?
+* Should a judge's own life experience play a part in a decision?
+* If you were guilty, would you rather face a person or a machine? And if you were innocent?

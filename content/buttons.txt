@@ -1,0 +1,193 @@
+@ ai | 10 | Kumanda masasında kırmızı düğmenin üzerinde bekleyen bir parmak
+
+# 5 | The Man Who Hated Modes
+In the early 1970s, computers were not friendly. To write a text, you had to choose the right "mode" first. In one mode, the keys wrote letters. In another mode, the same keys gave orders. If you forgot which mode you were in, anything could happen.
+There is a famous story about the word "edit." Somebody typed it in the wrong mode. The computer read the letter E as "choose everything," D as "delete," I as "insert," and T as the letter T. A whole document disappeared, and only one small "t" was left.
+Larry Tesler, a young computer scientist in California, thought that this was terrible. He watched secretaries at their work and asked them what they needed. Then he and a colleague, Tim Mott, made it simple. You choose some words, you cut or copy them, and you paste them in another place. No modes, no surprises.
+He believed in this idea so strongly that his car had "NOMODES" on its license plate.
+Tesler died in 2020. Most people do not know his name, but they use his work many times a day. If you copied something this morning, you were shaking hands with him.
+= friendly | adj | ˈfrendli | easy and pleasant to use or talk to | kullanımı kolay, cana yakın | This is a very friendly little camera.
+= key | n | kiː | one of the buttons on a computer or piano | tuş | The letter A key is broken.
+= delete | v | dɪˈliːt | to remove something from a computer | silmek | Please do not delete that photo.
+= insert | v | ɪnˈsɜːrt | to put something into something else | eklemek, yerleştirmek | You can insert a picture here.
+= believe in | pv | bɪˈliːv ɪn | to be sure that something is good or right | (bir şeye) inanmak | I believe in simple food.
+= shake hands | phr | ʃeɪk hændz | to hold someone's hand as a greeting | el sıkışmak, tokalaşmak | They shake hands before every game.
+? What was difficult about old computers?
+? How did the word "edit" destroy a document?
+? How did Larry Tesler find out what people needed?
+! Which app or machine makes you angry, and what would you change about it?
+! Tell the story of a time when you lost something important on a computer.
+! Imagine you can put seven letters on your license plate. What do you write, and why?
+! What small invention do you use every day without thinking about it?
+* Agree or disagree: if a machine is difficult to use, it is the machine's fault.
+* Why do we remember the names of actors but not of inventors?
+* Copying is very easy today. Is that always a good thing?
+* Should people who design things watch us while we work?
+
+# 6 | The Button That Does Nothing
+You are standing at a busy street, and you want to cross. You press the button and wait. After some time, the light changes, and you walk across. Good button.
+But perhaps the button did nothing. In New York, most of these buttons stopped working many years ago, when computers began to control the traffic lights. Taking them away was expensive, so the city left many of them there. People went on pressing them.
+Something similar happens in elevators. In the United States, the "close door" button often does not work for normal passengers, because the doors must stay open long enough for everyone. And in some offices, workers have a small box on the wall for changing the temperature. It is not connected to anything. After they turn it, many of them feel warmer.
+Are these buttons a lie? Maybe, but a kind one. Waiting is hard, and waiting without anything to do is much harder. People who think that they have some control feel calmer, even when the control is not real.
+So the next time you see somebody pressing a button ten times, do not laugh. Perhaps the machine does not need it, but the person does.
+= cross | v | krɔːs | to go from one side to the other | karşıdan karşıya geçmek | Look both ways before you cross the street.
+= control | v | kənˈtroʊl | to make something work the way you want | kontrol etmek | You can control the lights with your phone.
+= passenger | n | ˈpæsɪndʒər | a person who travels in a car, a plane, or an elevator | yolcu | Every passenger must wear a belt.
+= temperature | n | ˈtemprətʃər | how hot or cold something is | sıcaklık | What is the temperature outside?
+= connect | v | kəˈnekt | to join two things together | bağlamak | Can you connect the printer to my computer?
+= calm | adj | kɑːm | not worried or excited | sakin | She was calm before the exam.
+? Why did the city leave the old buttons on the streets?
+? What is strange about the small boxes in some offices?
+? Why can a button that does nothing still be useful?
+! What do you do when you have to wait for a long time?
+! Tell the story of a time when you felt you had no control. What helped you?
+! Imagine you may add one new button to your home. What does it do?
+! Are you a person who presses the elevator button many times? What does that say about you?
+* Agree or disagree: a small lie is fine if it makes people feel better.
+* Should cities tell people which buttons do not work?
+* In what other parts of life do we only think that we have control?
+* Why is waiting so much harder today than it was for our grandparents?
+
+# 7 | Thirty-Eight Minutes
+Just after eight o'clock on a sunny Saturday morning in January 2018, more than a million phones went off across Hawaii. The message was in capital letters. A ballistic missile was on its way, it said. People should seek shelter immediately. It ended with six words nobody could misunderstand: this was not a drill... or so everyone believed.
+Parents lifted manhole covers and lowered their children into the dark. Drivers left their cars on the highway and ran into a tunnel. Some people rang up everyone they loved, one after another. Others, oddly, sat down on the beach with a cup of coffee.
+There was no missile. At the state's emergency center, the day shift had been going through a practice exercise. An employee was supposed to send out a test message. On the screen, the test and the real alert sat close together in the same plain list. He picked the real one. The system asked him if he was sure, and he clicked yes. He later said that he had honestly believed the attack was real.
+Officials found out within minutes that it was a false alarm, but nobody had prepared a message for taking an alert back. The governor could not get into his Twitter account, because he had forgotten the password. It took thirty-eight minutes for a second message to reach the phones.
+Afterward, two people were required to send an alert, and a cancel button was added. But many islanders still remember exactly what they did in those thirty-eight minutes, and with whom. Some of them made up with a brother that morning.
+= go off | pv | ɡoʊ ɔːf | (of an alarm or phone) to start making a loud noise | (alarm) çalmak | My alarm didn't go off this morning.
+= shelter | n | ˈʃeltər | a place that protects you from danger or bad weather | sığınak, barınak | We looked for shelter from the rain.
+= drill | n | drɪl | a practice for an emergency | tatbikat | The school has a fire drill every month.
+= false alarm | phr | fɔːls əˈlɑːrm | a warning about something that doesn't happen | yanlış alarm | Don't worry, it was only a false alarm.
+= take back | pv | teɪk bæk | to say that something you said was wrong | geri almak | I can't take back those words now.
+= make up | pv | meɪk ʌp | to become friends again after an argument | barışmak | The two sisters always make up quickly.
+? Why did the employee send the wrong message?
+? Why did it take so long to correct the mistake?
+? What was changed afterward?
+! You have thirty-eight minutes. Where do you go, and whom do you call?
+! Tell the story of a false alarm in your own life.
+! Which passwords would you forget in an emergency?
+! How do you make up with someone after an argument?
+* Agree or disagree: one person should never be able to make such a big decision with a click.
+* Was it the employee's fault or the fault of the screen?
+* Is it better to warn people too early, too often, or too late?
+* Why do some people run while others sit down with a cup of coffee?
+
+# 8 | The Nine-Hundred-Million-Dollar Click
+On an August afternoon in 2020, employees working for Citibank had a routine job to do. They had to pay about eight million dollars in interest to a group of lenders on behalf of Revlon, the cosmetics company. The software they used was old and confusing. To keep the main part of the loan from being sent out, they needed to tick three boxes and fill in the number of an internal account. They ticked only one.
+Three people looked over the payment, as the rules required, and all three signed off on it. The next morning, someone noticed that the bank had paid back the entire loan. Nearly nine hundred million dollars of its own money was gone.
+The bank asked for it back, politely and quickly. Some lenders sent the money home. Others, holding about half a billion dollars, thought it over and decided to hang on to it. Revlon owed them that money anyway, they said, and was unlikely to come up with it in time.
+Surprisingly, a judge agreed with them at first. A bank as experienced as this one, he reasoned, would hardly make such an enormous mistake, so the lenders had every right to believe that the payment was real. It took the bank two years and a higher court to get its money back.
+There were many meetings about training afterward. But look at the screen itself, with its three little boxes and their mysterious names, and you may come to another conclusion. When three careful people in a row make the same mistake, the mistake isn't theirs. It was already waiting there when they sat down.
+= routine | adj | ruːˈtiːn | done regularly, not special | sıradan, rutin | It was just a routine check.
+= on behalf of | phr | ɑːn bɪˈhæf əv | for someone else or in place of someone | adına | I am calling on behalf of my mother.
+= fill in | pv | fɪl ɪn | to write information in an empty space | doldurmak | Please fill in your name and address.
+= think over | pv | θɪŋk ˈoʊvər | to consider something carefully before deciding | iyice düşünmek | I need a day to think it over.
+= hang on to | pv | hæŋ ɑːn tuː | to keep something | elinde tutmak, bırakmamak | You should hang on to that old coin.
+= in a row | phr | ɪn ə roʊ | one after another without a break | art arda | It rained five days in a row.
+? What were the employees supposed to pay, and what did they actually pay?
+? Why did some lenders refuse to return the money?
+? What does the writer mean by saying that the mistake was already waiting there?
+! A stranger sends ten thousand dollars to your account by mistake. What do you do first?
+! Tell the story of the most expensive mistake you have ever seen.
+! Which form, website, or machine makes you afraid of clicking the wrong thing?
+! How do you check your work before you press "send"?
+* Agree or disagree: finders should be allowed to keep the money if the bank is careless.
+* Why do several checks sometimes make people less careful?
+* Should companies punish employees for honest mistakes?
+* Is it worth spending millions on a better screen before anything goes wrong?
+
+# 9 | The Progress Bar Is Lying to You
+Some years ago, passengers landing in Houston complained bitterly about the wait for their luggage. The airport hired more staff and brought the average down to eight minutes. The complaints kept coming. So the managers tried something cheaper. They moved the arrival gates farther away from the baggage hall. Passengers now had to walk six times as long, reached the belt just as their suitcases did, and stopped complaining almost entirely.
+Nothing had become faster. The empty time had merely been filled, and empty time is what we can't bear.
+Software designers have known this for decades. A progress bar that starts slowly and then rushes to the end feels shorter than one that moves at a steady pace, even when both take exactly as long. Bars with ripples running backward seem quicker still. Many of these bars have only a loose relationship with what the machine is doing. They're less a measuring instrument than a reassuring hand on the shoulder.
+Then there is an even odder finding. In experiments at Harvard, people searching for flights were happier with a site that kept them waiting while showing the airlines it was checking than with one that gave the same results instantly. Visible effort persuaded them that they were getting something of value. A few companies have drawn the obvious conclusion and slowed down programs that had finished long ago.
+Is this deception or good manners? The waiter who tells you that the kitchen is preparing your fish is doing much the same, and nobody calls him a fraud. The line is probably crossed when the delay exists only to be admired. Still, it's a humbling thought. Given the choice between a short wait and a wait that feels short, we choose the second, and thank them for the speed.
+= bitterly | adv | ˈbɪtərli | in an angry and disappointed way | acı acı, öfkeyle | He complained bitterly about the food.
+= steady | adj | ˈstedi | happening at the same speed, not changing | düzenli, sabit | Keep a steady speed on the highway.
+= loose | adj | luːs | not exact or not closely connected | gevşek, serbest | The film is a loose version of the book.
+= reassuring | adj | ˌriːəˈʃʊrɪŋ | making you feel less worried | güven veren, rahatlatıcı | Her voice was calm and reassuring.
+= persuade | v | pərˈsweɪd | to make someone believe or do something | ikna etmek | You can't persuade me to go out tonight.
+= humbling | adj | ˈhʌmblɪŋ | making you feel less important or clever | insana haddini bildiren | Losing to a child was a humbling experience.
+? How did the airport solve the problem of the luggage?
+? Which kind of progress bar feels shorter?
+? When, according to the writer, does good manners turn into deception?
+! Describe the longest wait of your life. What did you do with the time?
+! Imagine you manage a doctor's waiting room. How do you make an hour feel like ten minutes?
+! Do you like to see how your food, your repair, or your order is progressing? Why?
+! When has a little effort by someone else made you value a service more?
+* Agree or disagree: a harmless trick that makes people happier is good design.
+* Would you want to know that a program was slowed down on purpose?
+* Why do we judge effort instead of results?
+* Has technology made us more patient or less patient?
+
+# 9 r-buttons-9b | Hard to Leave
+Joining took two clicks, one of them on a large and cheerful button. Leaving was another matter. Customers who wanted to cancel had to find the right page, then get through several more, each of which reminded them of what they were about to lose, offered them a discount, or asked whether they would rather think about it. Inside the company, according to government lawyers, this journey had a nickname. It was called Iliad, after Homer's poem about a very long war.
+In September 2025, Amazon agreed to pay 2.5 billion dollars to settle these accusations from the American authorities. About 1.5 billion of it was meant for customers. The company admitted no wrongdoing and said that it had always followed the law.
+Design of this kind has had a name since 2010, when a British specialist, Harry Brignull, began collecting examples of what he called dark patterns. There is the box already ticked on your behalf. There is the fee that emerges only on the final page. There is the refusal worded to make you feel foolish: no thanks, I prefer to pay full price.
+None of it is quite a lie, which is what makes it interesting. Everything is there on the screen, somewhere, in small gray letters. The trick is to make one path smooth and the other one tiring, and then to call the result your choice.
+We tend to think of freedom as the number of doors in a room. A more useful measure might be the effort needed to open each of them. The people who draw these screens know this extremely well. Ask yourself, the next time you sign up for something, how it would look if they were as eager to let you go as they were to let you in.
+= settle | v | ˈsetəl | to end a legal argument by agreement | uzlaşmak, (davayı) anlaşmayla bitirmek | They decided to settle the case out of court.
+= accusation | n | ˌækjuˈzeɪʃən | a statement that someone did something wrong | suçlama | It is a serious accusation.
+= emerge | v | ɪˈmɜːrdʒ | to appear or become known | ortaya çıkmak | New facts began to emerge last week.
+= worded | adj | ˈwɜːrdɪd | expressed in a particular way | (belirli bir biçimde) ifade edilmiş | It was a carefully worded letter.
+= foolish | adj | ˈfuːlɪʃ | not wise, silly | aptalca, budala | I felt foolish in that hat.
+= eager | adj | ˈiːɡər | wanting very much to do something | hevesli, istekli | The new intern is eager to learn.
+? Why was the cancellation process called Iliad?
+? What examples of dark patterns does the text give?
+? What does the writer suggest as a better measure of freedom?
+! Tell the story of a subscription or contract that was hard to cancel.
+! Imagine you design a page for people who want to leave your service. What does it say?
+! What do you pay for every month and hardly ever use?
+! What do you do when a website tries to make you feel guilty?
+* Agree or disagree: leaving a service should be exactly as easy as joining it.
+* Are customers responsible for reading the small print?
+* Where else in life is it easy to get in and hard to get out?
+* You are a designer, and your boss asks for a page that confuses customers. What do you do?
+
+# 10 | The Door You Could Not Open
+You will have met the door. It stands at the entrance of a bank or a museum, tall, glazed, and obviously expensive, with a handsome vertical handle that invites you to pull. You pull. It does not move. Behind you, a line forms. Then somebody reaches past your shoulder and pushes, and you go in, blushing, with a small laugh at your own stupidity.
+The laugh is a mistake. It was the psychologist Don Norman who, some forty years ago, came to the defense of people like us, and such doors have borne his name ever since. A handle says pull. A flat plate says push. If a door says one thing and means another, no amount of education on your part will help, and a sign reading PUSH is less a solution than a confession.
+What interested him was not carpentry but blame. People who could not work a stove, a telephone, or the controls of a power plant almost invariably apologized for it. They thought that they were clumsy, or old, or no good with machines, and they went on thinking so for the rest of their lives. The designer, meanwhile, received a prize.
+Once the pattern has been pointed out, one sees it everywhere, and by no means only on doors. There is the form that no honest person could complete, the lesson that half the class has failed, and the family in which one member is always said to be difficult. In each of these cases, somebody is standing in front of a handle, pulling, while those who installed it look on with sympathy.
+Not every failure is the door's, of course, and there are few things more tiresome than a man who has never once been wrong. But let us at least establish an order of inquiry. First the door. Then the hinges. Then, if nothing else can be found, ourselves.
+= blush | v | blʌʃ | to become red in the face from embarrassment | yüzü kızarmak | He used to blush whenever she spoke to him.
+= confession | n | kənˈfeʃən | a statement that you have done something wrong | itiraf | His silence was almost a confession.
+= invariably | adv | ɪnˈveriəbli | always, without exception | istisnasız her zaman | She is invariably the first to arrive.
+= clumsy | adj | ˈklʌmzi | moving or acting in an awkward way | sakar, beceriksiz | I am too clumsy to carry those glasses.
+= by no means | phr | baɪ noʊ miːnz | not at all | hiçbir şekilde | The matter is by no means settled.
+= inquiry | n | ˈɪŋkwəri | the process of asking questions to find the truth | soruşturma, araştırma | The inquiry took almost a year.
+? Why does the writer call a sign reading PUSH "a confession"?
+? How did people usually explain their problems with machines?
+? In what order should we look for the cause of a failure?
+! Tell the story of a machine, a building, or a form that made you feel stupid.
+! You may redesign one everyday object. Which one, and how?
+! What did a teacher or relative tell you that you were bad at? Were they right?
+! When something goes wrong, whom do you blame first?
+* Agree or disagree: there are no bad students, only bad lessons.
+* Is it possible to design something that nobody can misuse?
+* What happens to a person who always blames the door?
+* Which rules in your country are like a handle that says "pull" and means "push"?
+
+# 10 r-buttons-10b | Undo
+Of all the comforts that the computer has brought us, the least celebrated is a pair of keys in the lower left-hand corner. Press them together, and what you have just done has not been done. The deleted paragraph returns, the ruined photograph recovers its color, and no one need ever know. No emperor has had such a power. Several would have paid dearly for it.
+Older generations made do with other arrangements. A carpenter measured twice because he could cut only once. A clerk writing on parchment weighed each word, since a mistake would have to be scraped away with a knife, and the scar would show. One had, in those days, a certain relationship with the moment before. It was in that moment that one's character was formed, or at any rate one's handwriting.
+I would not go back. A good half of what is playful in modern life depends on knowing that nothing is final. We write a bold sentence because it can be softened, and try the ridiculous color because it can be changed. Fear is a poor editor.
+Yet I notice that the habit follows me when I leave the desk. Having dropped a glass, I have felt two fingers of my left hand twitch. After a sharp remark at dinner, there is an instant, no longer than a breath, in which some childish part of the mind waits for the words to slide back into the mouth. They don't. They have crossed the table, and somebody is already wearing them.
+There is, as it happens, an older command, and it works on a different principle. It does not restore the earlier version. The glass stays broken, and the scar still shows on the parchment. It merely makes it possible to go on writing. We call it an apology, and unlike the other, it has to be typed out by hand each time.
+= make do with | phr | meɪk duː wɪð | to manage with something that is not ideal | idare etmek, yetinmek | We had to make do with cold water.
+= weigh | v | weɪ | to consider something carefully | tartmak, ölçüp biçmek | You should weigh your words before the meeting.
+= scar | n | skɑːr | a mark left after a wound or damage | iz, yara izi | The war left a scar on the city.
+= bold | adj | boʊld | brave and confident | cesur, cüretkâr | It was a bold decision for such a small company.
+= twitch | v | twɪtʃ | to make a small, sudden movement | seğirmek | The cat's tail began to twitch.
+= restore | v | rɪˈstɔːr | to bring something back to its earlier condition | eski hâline getirmek | They hope to restore the old bridge.
+? What did a clerk working on parchment have to be careful about?
+? What good does the writer see in the possibility of undoing things?
+? How is an apology different from the undo command?
+! You may press "undo" once in your real life. Do you use it, and for what?
+! Tell the story of an apology that worked, or one that didn't.
+! Do you decide quickly and correct later, or think for a long time first?
+! What did you once write or say that you wished would slide back?
+* Agree or disagree: we would be wiser if fewer things could be undone.
+* Should the internet have an undo button for things people posted when they were young?
+* Is an apology worth anything if nothing changes afterward?
+* Does knowing that something is final make it more beautiful?

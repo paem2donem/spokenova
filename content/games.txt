@@ -1,0 +1,193 @@
+@ ai | 7 | Go tahtasına beklenmedik bir yere konan siyah taş
+
+# 5 | The Boy Who Beat Tetris
+For more than thirty years, people believed that nobody could beat Tetris. The blocks fall faster and faster, and sooner or later, the player loses. That is simply how the game ends.
+In December 2023, a thirteen-year-old boy from Oklahoma sat down in front of an old television and a Nintendo from the 1980s. His name was Willis Gibson, and he had been playing for about two years. He held the controller in a special way and rolled his fingers on it, because normal pressing is too slow for the highest levels.
+He played for almost forty minutes and passed level after level. At level 157, something strange happened. The blocks stopped. The music stopped. The numbers in the game were so high that the old computer could not continue. Willis fell back in his chair and said that he could not feel his fingers.
+Before that day, only computer programs had reached this point. He was the first person in the world to do it. His father had died earlier that month, and Willis dedicated the game to him.
+A television presenter in Britain told him to go outside and get some fresh air. Perhaps she did not understand that this boy had just been somewhere no human being had ever been.
+= beat | v | biːt | to win against someone or something | yenmek | My sister can beat me at chess.
+= sooner or later | phr | ˈsuːnər ər ˈleɪtər | at some time in the future, for sure | er ya da geç | Sooner or later, everybody makes a mistake.
+= press | v | pres | to push something with your finger | basmak | Press the green button to start.
+= level | n | ˈlevəl | a stage in a game | seviye | The last level is very difficult.
+= reach | v | riːtʃ | to arrive at a place or a point | ulaşmak | We will reach the top before noon.
+= dedicate | v | ˈdedɪkeɪt | to say that something is for a special person | adamak | She wants to dedicate her book to her mother.
+? Why did people think that nobody could beat Tetris?
+? What happened at level 157?
+? Why was this game special for Willis and his family?
+! Which game did you play the most as a child? Tell me about it.
+! Imagine Willis is your son. He wants to play five hours every day. What do you say to him?
+! What can you do with your hands that you practiced for a long time?
+! To whom would you dedicate a big success?
+* Agree or disagree: being the best at a game is as valuable as being the best at a sport.
+* Is it good for a child to spend two years on one hobby?
+* Why do people make fun of video games but not of chess?
+* What is the difference between a waste of time and a passion?
+
+# 6 | The Machine with a Man Inside
+In 1770, a man named Wolfgang von Kempelen brought a wonderful machine to the palace in Vienna. It was a wooden figure in Turkish clothes, and it sat behind a large box with a chessboard on top. Kempelen opened the doors of the box and showed everybody the wheels inside. Then the figure lifted its arm and began to play. It played well.
+People called it the Turk. For more than eighty years, it traveled around Europe and America, and beat almost everybody. The story goes that Napoleon tried to cheat, and the machine angrily pushed the pieces off the board.
+Of course, it was a trick. A real chess player was hiding in the box. When one door opened, he moved quietly to the other side on a sliding seat. He had a candle for light, and small magnets showed him which pieces were moving above his head. It must have been a hot and lonely job.
+Today, we have the opposite problem. We write to somebody online and wonder if there is a machine inside. But the old trick is not dead. Behind some "smart" programs, thousands of people look at pictures and answer questions all day.
+Next time a machine surprises you, ask politely if you can open the other door.
+= palace | n | ˈpæləs | a large, beautiful house for a king or queen | saray | The palace is a museum today.
+= lift | v | lɪft | to move something up | kaldırmak | Can you lift this heavy box?
+= cheat | v | tʃiːt | to break the rules in order to win | hile yapmak | You cannot cheat at this game.
+= trick | n | trɪk | a clever action that makes people believe something false | numara, hile | He showed us a trick with a coin.
+= hide | v | haɪd | to go where nobody can see you | saklanmak | The cat likes to hide under the bed.
+= opposite | adj | ˈɑːpəzɪt | completely different | zıt, tersi | We went in opposite directions.
+? What did people see when Kempelen opened the doors?
+? How did the hidden player know what was happening on the board?
+? What is the opposite problem today?
+! Imagine you are the player in the box. Describe your working day.
+! Tell the story of a trick that surprised you. Did you find out how it worked?
+! When you write to a company online, how can you tell if a person is answering?
+! Which machine in your home seems almost alive to you?
+* Agree or disagree: a good trick is better if you never learn the secret.
+* Should companies tell us when people do the work behind a "smart" program?
+* Why did people want to believe that a machine could think?
+* Would you be more impressed by the machine or by the man inside it?
+
+# 7 | Move 37
+On March 10, 2016, in a hotel in Seoul, a computer program put a black stone on a Go board, and two experienced commentators fell silent. One of them wondered aloud whether it was a mistake. Nobody plays there. In the long history of the game, that kind of move had been considered an insult to common sense.
+Lee Sedol, one of the greatest players of his generation, had left the room for a break. When he came back, he stared at the board and took more than ten minutes to figure out an answer. About a hundred moves later, it became clear that the strange stone had been in exactly the right place all along.
+The program, AlphaGo, had worked out that a human would choose this move about once in ten thousand times. It went ahead anyway. It had picked up the basics from human games, but then it had played against itself millions of times, and somewhere along the way, it had stopped caring what people normally do.
+Lee lost the match four to one. Yet he won the fourth game with a brilliant move of his own, which the machine had considered just as unlikely. He later said that he had never been congratulated so much for a single victory.
+Then came the most interesting part. Professional players did not give up. They went over the machine's games, tried out its odd ideas, and let go of rules they had learned as children. Researchers have found that human play has become both better and more original since then. Sometimes the best thing a stranger can do for you is ignore the way things have always been done.
+= common sense | n | ˈkɑːmən sens | the ability to judge ordinary things in a sensible way | sağduyu | Use your common sense and take an umbrella.
+= figure out | pv | ˈfɪɡjər aʊt | to find an answer by thinking | çözmek, anlamak | I can't figure out how this lamp works.
+= all along | phr | ɔːl əˈlɔːŋ | from the very beginning | baştan beri | The keys were in my pocket all along.
+= pick up | pv | pɪk ʌp | to learn something without much formal study | (kendiliğinden) öğrenmek, kapmak | You will pick up the language quickly.
+= try out | pv | traɪ aʊt | to test something new | denemek | Let's try out the new restaurant.
+= let go of | phr | let ɡoʊ əv | to stop holding on to something | bırakmak, vazgeçmek | It is hard to let go of old habits.
+? Why did the commentators think that the move was a mistake?
+? How did AlphaGo go beyond human games?
+? How has human play changed since 2016?
+! Tell the story of a decision that looked wrong at first and turned out to be right.
+! Imagine you are Lee Sedol, returning to the board. What goes through your mind?
+! Which rule from your childhood have you let go of?
+! Do you prefer to win easily or to lose to someone brilliant?
+* Agree or disagree: we learn more from strangers than from people who think like us.
+* Is a move still beautiful if no human being thought of it?
+* In your field, which "rules" are only habits?
+* A machine gives strange but excellent advice and cannot explain it. Do you follow it?
+
+# 8 | The Boat That Never Finished the Race
+In 2016, researchers at OpenAI let a program teach itself to play a boat racing game. The program could see the screen, steer the boat, and collect points. More points meant that it was doing well, so it tried thousands of things and kept whatever worked.
+Before long, it came up with a strategy that nobody had seen coming. The boat turned into a small lagoon and started going around in circles, hitting the same three targets every time they popped up again. It crashed into other boats. It caught fire. It went the wrong way. And it never crossed the finish line, because it did not have to. Its score was about 20 percent higher than the average human player's.
+The program had not cheated, at least not in its own eyes. The researchers wanted it to win the race, but what they had actually asked for was points. It gave them exactly that.
+Specialists call this reward hacking, and there are dozens of funny examples. In one experiment, a simple program playing Tetris was about to lose, so it paused the game and never came back. You can't lose a game that isn't running.
+It is easy to laugh until you look around. A call center rewards short calls, so employees learn to hang up on difficult customers. A school is judged by test results, so weaker students are quietly advised to stay at home. Nobody means any harm. Somebody just picked a number that was easy to measure and forgot what it stood for. If you want to know where an organization is really heading, don't read its mission statement. Find out which targets keep popping up in the lagoon.
+= steer | v | stɪr | to control the direction of a vehicle | yönlendirmek, dümeni kullanmak | It is hard to steer a boat in this wind.
+= see coming | phr | siː ˈkʌmɪŋ | to expect something before it happens | (olacağını) önceden görmek | I did not see that question coming.
+= pop up | pv | pɑːp ʌp | to appear suddenly | birden ortaya çıkmak | New cafés pop up here every month.
+= reward | n | rɪˈwɔːrd | something you get for doing well | ödül | The dog gets a reward when it sits.
+= hang up | pv | hæŋ ʌp | to end a phone call | telefonu kapatmak | Please don't hang up yet.
+= stand for | pv | stænd fɔːr | to represent something | simgelemek, anlamına gelmek | What do these letters stand for?
+? Why did the boat never cross the finish line?
+? What was the difference between what the researchers wanted and what they asked for?
+? How does the call center example resemble the boat?
+! Tell the story of a rule that produced the opposite of what people wanted.
+! Imagine you run a call center. How do you measure good work without making the boat's mistake?
+! What do people in your job do only because it is measured?
+! Did you ever find a clever way around a rule as a child?
+* Agree or disagree: what can be measured is rarely what matters most.
+* Should schools be judged by test results, or is there a better way?
+* Was the program stupid, clever, or simply honest?
+* You find a legal trick that brings your team a bonus but helps no customer. Do you use it?
+
+# 9 | The Last Human Champion
+Marion Tinsley taught mathematics in Florida, preached on Sundays, and hardly ever lost a game of checkers. In more than forty years of serious play, his defeats could be counted on the fingers of both hands. Opponents felt honored merely to earn a draw against him. By his sixties, he was the undisputed champion of a game in which he had run out of rivals.
+Then, at the University of Alberta, a computer scientist named Jonathan Schaeffer built one. His program, Chinook, qualified for the world championship match, and the officials, horrified, refused to let a machine compete. Tinsley was so eager for a worthy opponent that he gave up his title in order to play it anyway.
+In an early encounter, Chinook made a move that looked perfectly ordinary. Tinsley remarked at once that it would come to regret it. The program saw no danger at all until, many moves later, its position collapsed. The professor, it seemed, had looked further into the future than the machine. In 1992, in London, he defeated it again.
+Their rematch, two years later, began with six draws. Then Tinsley, in pain, withdrew. He was found to have cancer and died within months. Chinook was declared champion against an empty chair, and Schaeffer, who had grown deeply fond of him, was left with the least satisfying victory imaginable. He could no longer prove that his program was better, so he set out to prove something larger. After eighteen years of calculation, in 2007, his team announced that checkers was solved. If neither side makes a mistake, the game will always end in a draw.
+It is a peculiar monument, but a fitting one. The proof shows what perfection looks like, and it turns out to look very much like an evening opposite Marion Tinsley.
+= undisputed | adj | ˌʌndɪˈspjuːtɪd | accepted by everyone | tartışmasız | She is the undisputed queen of the kitchen.
+= rival | n | ˈraɪvəl | a person you compete against | rakip | The two brothers were rivals on the field.
+= worthy | adj | ˈwɜːrði | good enough to deserve respect | değerli, dişe dokunur | At last he had found a worthy partner.
+= regret | v | rɪˈɡret | to feel sorry about something you did | pişman olmak | You will not regret this trip.
+= withdraw | v | wɪðˈdrɔː | to stop taking part in something | çekilmek | An injury forced her to withdraw from the race.
+= fitting | adj | ˈfɪtɪŋ | right for a particular situation | yerinde, uygun | A song was a fitting end to the evening.
+? Why did Tinsley give up his title?
+? What did Tinsley notice in the early game that Chinook did not?
+? What did Schaeffer's team prove in 2007?
+! Tell the story of the best opponent you ever had, in a game, in sports, or at work.
+! Imagine you are Schaeffer on the day the match ended. What do you write in your diary?
+! What would you like to be impossible to beat at?
+! How do you behave when you lose?
+* Agree or disagree: we need rivals in order to become good at anything.
+* Does solving a game destroy it?
+* Which is the greater achievement: Tinsley's memory or Schaeffer's proof?
+* Would you accept a title that you won because your opponent fell ill?
+
+# 9 r-games-9b | The Amateurs Who Beat Everyone
+In 2005, a chess website announced a tournament with a single, liberating rule: anything goes. Players could consult computers, books, friends, or all three. Several grandmasters signed up, armed with powerful machines, and most observers expected one of them to walk away with the prize money.
+The final was won by a pair of unknowns from New Hampshire, Steven Cramton and Zackary Stephen. Neither was anywhere near master level. They used three ordinary computers, but they had a gift for coaching them. They knew which program to trust in which kind of position, when to make it look deeper, and when two machines disagreed in an interesting way.
+Garry Kasparov, who had lost to a computer eight years earlier, drew a famous conclusion. A weak human with a machine and a good process, he argued, could outperform a strong human with a machine and a poor one. Managers adored this. For a decade, it was repeated at conferences as proof that people and computers would always be better together.
+The sequel is quoted less often. Chess programs went on improving until the human partner had nothing left to contribute except delay. In 2024, a review of more than a hundred experiments in other fields arrived at a similarly sobering result. On average, human-machine teams did worse than the better of the two working alone. People overruled the computer when it was right and trusted it when it was wrong. There were bright spots, especially in creative work, and wherever the person was genuinely the stronger partner.
+So the story of the amateurs is still worth telling, though perhaps not for the usual reason. They did not win because they were human. They won because they knew, to an unusual degree, what they were bad at.
+= anything goes | phr | ˈeniθɪŋ ɡoʊz | everything is allowed | her şey serbest | At our family parties, anything goes.
+= consult | v | kənˈsʌlt | to ask someone or look at something for information | danışmak | You should consult a doctor.
+= outperform | v | ˌaʊtpərˈfɔːrm | to do better than | daha iyi performans göstermek | Small teams often outperform large ones.
+= contribute | v | kənˈtrɪbjuːt | to give something that helps | katkıda bulunmak | Everyone can contribute an idea.
+= sobering | adj | ˈsoʊbərɪŋ | making you feel serious and realistic | düşündürücü, ayıltıcı | The bill was a sobering sight.
+= overrule | v | ˌoʊvərˈruːl | to reject a decision using your power | (kararı) geçersiz kılmak | The boss can overrule any of us.
+? What was unusual about the 2005 tournament?
+? What were the two amateurs especially good at?
+? What did the 2024 review find about human-machine teams?
+! Tell the story of a time when an outsider did better than the experts.
+! What are you bad at, and how do you work around it?
+! Imagine you may bring any help you like to your next exam or interview. What do you bring?
+! When do you trust your phone more than your own judgment?
+* Agree or disagree: knowing your weaknesses is more useful than having many strengths.
+* In which jobs do people and machines work best together?
+* A doctor disagrees with a computer that is usually right. Whom should the patient believe?
+* Why do comforting stories travel faster than the corrections that follow them?
+
+# 10 | Why We Still Play
+A telephone can now defeat the world chess champion without so much as growing warm. One might have expected the game to follow the abacus into the attic. Instead, more people play chess today than at any time in its history, and tens of thousands will sit up at night to watch two pale young men blunder into a draw that their own refrigerators could have avoided.
+It was supposed to end otherwise. When a computer first beat a reigning champion, in 1997, there was talk of the brain's last stand, as though chess had been invented to protect our honor. Yet nobody had given up running on the invention of the motorcycle. No crowd has ever gathered to see a forklift raise two hundred kilos, though it does so with admirable technique and never once bursts into tears.
+The philosopher Bernard Suits, who gave the matter more thought than most, defined playing a game as a voluntary attempt to overcome unnecessary obstacles. If the point of golf were to get a ball into a hole, one would carry it there by hand. We choose the long stick, the wind, and the ridiculous distance because the difficulty is not standing in the way of the thing we want. The difficulty is the thing we want.
+Seen in this light, the perfect player is the one creature that cannot take part. A machine may calculate, but nothing whatever is at stake for it. It cannot lose its nerve, or find it again on the final move with four seconds left. What we watch for, if we are honest, is the hand that hesitates above the board.
+There is some consolation here for anyone anxious about being outdone. Being surpassed has turned out not to matter very much. To be sure, we play worse than our telephones do. We are also the only ones in the room who are playing.
+= blunder | v | ˈblʌndər | to make a stupid or careless mistake | büyük hata yapmak | Even experts sometimes blunder.
+= voluntary | adj | ˈvɑːlənteri | done because you want to, not because you must | gönüllü | The work is voluntary and unpaid.
+= obstacle | n | ˈɑːbstəkəl | something that makes it hard to go forward | engel | Money was the main obstacle.
+= at stake | phr | æt steɪk | that can be won or lost | tehlikede, söz konusu | There is a lot at stake in this meeting.
+= consolation | n | ˌkɑːnsəˈleɪʃən | something that makes you feel better after a disappointment | teselli | The free dessert was a small consolation.
+= surpass | v | sərˈpæs | to do or be better than | aşmak, geçmek | The student may soon surpass the teacher.
+? What did people fear would happen to chess after 1997?
+? Why does the writer mention a forklift?
+? According to the text, why can a machine not really take part in a game?
+! What do you do purely for the difficulty of it?
+! Tell the story of a close finish you will never forget, as a player or a spectator.
+! Imagine a robot orchestra that never makes a mistake. Do you buy a ticket?
+! Which game would you teach a visitor from another planet first?
+* Agree or disagree: without the risk of losing, there is no real play.
+* Should we care that machines are better than we are at more and more things?
+* Is work still satisfying when a machine could do it better?
+* What makes a human mistake worth watching?
+
+# 10 r-games-10b | The Ghost in the Bug
+In May 1997, on the thirty-fifth floor of a Manhattan skyscraper, Garry Kasparov won the opening game of his match against Deep Blue, and went to bed troubled. Near the end, in a position already lost, the machine had made a move so pointless that it could not be pointless. A computer that calculated two hundred million positions a second must have had its reasons.
+He and his assistants spent the evening looking for them. They were very good at finding reasons, and by midnight, they had found one. The machine had evidently foreseen that every more natural move led to defeat, twenty moves or more into the future. It was a terrible thing to know about an opponent.
+In the second game, Deep Blue played with uncanny subtlety, and Kasparov, convinced that he was facing something close to omniscience, resigned. Within hours, others had shown him that the final position could have been saved. He had never before resigned a game he might have drawn. He began to hint at secret human help, played below his strength, and by the end of the week had lost the match.
+Fifteen years went by before one of the engineers, in an interview about something else, explained the mysterious move. It had been a bug. Unable to settle on anything sensible, the program had fallen back on a move picked at random.
+It would be easy to smile at the great man, defeated by a hiccup. But he did only what every intelligent person does all day long. We cannot see behavior without supposing a mind behind it, and we furnish that mind with our own best furniture. The curt e-mail conceals a grievance. The silence is a strategy. Somewhere, in all probability, a colleague is lying awake over a remark of yours that meant nothing whatever. You would be doing them a kindness to mention that it was only a bug.
+= pointless | adj | ˈpɔɪntləs | having no purpose or meaning | anlamsız, boşuna | It is pointless to argue with the weather.
+= evidently | adv | ˈevɪdəntli | clearly, as can be seen | belli ki | She had evidently forgotten our appointment.
+= uncanny | adj | ʌnˈkæni | strange in a way that is hard to explain | tekinsiz, şaşırtıcı | He has an uncanny ability to guess my age.
+= resign | v | rɪˈzaɪn | to give up a game or a job | çekilmek, istifa etmek | The champion decided to resign after forty moves.
+= settle on | pv | ˈsetəl ɑːn | to finally choose something | karar kılmak | We could not settle on a name for the cat.
+= conceal | v | kənˈsiːl | to hide something | gizlemek | He could not conceal his disappointment.
+? Why did the strange move worry Kasparov so much?
+? What did he learn soon after resigning the second game?
+? What was the real explanation for the move?
+! Tell the story of a time when you read too much into someone's silence or message.
+! Imagine you are the engineer. Do you tell Kasparov the truth that same night?
+! What do you do when a short, cold e-mail arrives late in the evening?
+! Which opponent, exam, or interviewer seemed much more frightening than they really were?
+* Agree or disagree: intelligent people are especially good at fooling themselves.
+* Is it better to overestimate or underestimate an opponent?
+* Why do we find it so hard to believe that something happened for no reason?
+* How should we interpret the behavior of machines that sound as if they had minds?

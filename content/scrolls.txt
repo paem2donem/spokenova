@@ -1,0 +1,193 @@
+@ ai | 8 | Yanmış, siyah bir papirüs rulosu, laboratuvar ışığında
+
+# 5 | The First Word Was Purple
+Almost two thousand years ago, a volcano in Italy buried a rich man's house with a large library inside. The heat turned hundreds of paper rolls into something like black wood. When people found them in the 1750s, they tried to open some of them. Most broke into small pieces.
+For a long time, nobody could read the closed ones. Then scientists had a new idea. They took very detailed pictures of the inside of the rolls with a special kind of X-ray, put the pictures on the internet, and offered prize money to anybody who could find the words.
+Luke Farritor, a 21-year-old student from Nebraska, taught his computer to look for tiny signs of old ink. One evening in August 2023, he was at a party when a new result arrived on his phone. In the dark lines, he saw Greek letters. No one had read them for two thousand years. He was so excited that he could hardly stand still.
+Later, experts read the whole word. It was "purple."
+We do not know yet what was purple. Perhaps it was a king's clothes. But that evening, in the middle of a noisy party, a dead library said its first word.
+= bury | v | ˈberi | to cover something with earth or other material | gömmek | Dogs like to bury their bones.
+= roll | n | roʊl | a long piece of paper that is turned into a tube | rulo | I need a new roll of tape.
+= detailed | adj | ˈdiːteɪld | with a lot of information | ayrıntılı | She drew a detailed map for us.
+= offer | v | ˈɔːfər | to say that you are ready to give something | teklif etmek, sunmak | They offer free coffee in the morning.
+= sign | n | saɪn | something that shows that something exists | işaret, belirti | Dark clouds are a sign of rain.
+= noisy | adj | ˈnɔɪzi | with a lot of loud sounds | gürültülü | Our street is very noisy at night.
+? Why could nobody read the rolls for so long?
+? What did Luke teach his computer to do?
+? Where was he when he saw the letters?
+! Tell the story of a time when you got very good news in a strange place.
+! You find a closed letter from the year 1900 in an old house. What do you do?
+! Which lost thing from the past would you like to find?
+! What color has a special meaning for you, and why?
+* Agree or disagree: offering prize money is a good way to solve scientific problems.
+* Is it right to open something very old if you might destroy it?
+* What will people in two thousand years be able to read from our time?
+* Which is more exciting: finding gold or finding a book?
+
+# 6 | The Ruler in the Photo
+Some scientists wanted to help doctors find skin cancer early. They showed a computer program many thousands of photos of marks on people's skin. For each photo, they told the program the correct answer: dangerous or not dangerous. The program slowly learned to decide alone.
+The results were excellent. But the scientists were careful people, and they wanted to know how the program made its decisions. Then they noticed something funny. If there was a ruler in the photo, the program often said "cancer."
+Why? When doctors are worried about a mark, they put a small ruler next to it and measure it. When they are not worried, they just take a quick photo. So in the pictures, dangerous marks and rulers often came together. The program did not know what cancer was. It had learned to recognize rulers.
+Another famous program could tell wolves from dogs. Later, people discovered that it was mostly looking at the ground. If there was snow, it said "wolf."
+We should not laugh too loudly, because we do the same thing. We see an expensive suit and think that the person is successful. We see glasses and think that somebody is clever. Sometimes we are right. But often, we are only looking at the snow.
+= mark | n | mɑːrk | a small area of a different color | leke, iz | There is a red mark on your shirt.
+= careful | adj | ˈkerfəl | thinking about what you do so that you make no mistakes | dikkatli | Be careful with that knife.
+= notice | v | ˈnoʊtɪs | to see or feel something | fark etmek | Did you notice her new haircut?
+= ruler | n | ˈruːlər | a flat tool for measuring and drawing lines | cetvel | I need a ruler for this drawing.
+= measure | v | ˈmeʒər | to find the size of something | ölçmek | Let's measure the table first.
+= recognize | v | ˈrekəɡnaɪz | to know something because you have seen it before | tanımak | I did not recognize you with a beard.
+? Why did the scientists look at the program's decisions?
+? Why were there rulers in many of the cancer photos?
+? How did the other program decide that an animal was a wolf?
+! Tell the story of a time when you were wrong about a person because of their clothes or face.
+! What do people think about you when they see you for the first time? Are they right?
+! Imagine a program that looks at your desk and guesses your job. What does it say?
+! When do you check your first idea about somebody, and how?
+* Agree or disagree: clothes tell us something true about people.
+* Should a doctor trust a program if nobody knows how it works?
+* The program is right nine times out of ten but for the wrong reason. Is that good enough?
+* What "rulers in the photo" do teachers see in their students?
+
+# 7 | Fifty Years of Homework, Done by Friday
+Every living thing runs on proteins. They carry oxygen, fight infections, and let you read this sentence. Each one starts out as a long chain, and in less than a second, the chain folds itself up into a complicated shape. The shape decides the job. Get it slightly wrong, and you may end up with a serious disease.
+For half a century, scientists knew the chains but could rarely predict the shapes. They had to work them out in the laboratory, one by one, and a single protein could easily take up a whole doctoral degree. In 1994, researchers set up a kind of world championship, held every two years, to find out who could predict shapes by computer. Progress was painfully slow.
+In 2020, a program called AlphaFold won it so clearly that some people thought there had been a mistake. In Germany, the biologist Andrei Lupas had been stuck on one stubborn protein for about ten years. With the program's help, his team cracked it in half an hour.
+Its creators then did something generous. They let the program work through nearly every protein known to science, about two hundred million of them, and gave the results away for free. In 2024, two of them shared the Nobel Prize in Chemistry with another pioneer in the field.
+It hasn't cured everything, of course. Knowing the shape of a lock is not the same as having the key. But researchers working on malaria, on plastic waste, and on rare diseases can now skip the first ten years and get straight to the interesting part.
+= fold | v | foʊld | to bend one part over another | katlamak, katlanmak | Please fold the letter twice.
+= predict | v | prɪˈdɪkt | to say what will happen before it happens | tahmin etmek | Nobody can predict the weather for next month.
+= take up | pv | teɪk ʌp | to use time or space | (zaman, yer) almak | Meetings take up half my day.
+= stuck | adj | stʌk | unable to move or continue | takılıp kalmış | I am stuck on the last question.
+= give away | pv | ɡɪv əˈweɪ | to let people have something for free | bedava vermek, dağıtmak | They give away old books every spring.
+= skip | v | skɪp | to leave out a part and go on | atlamak | You can skip the first chapter.
+? Why is the shape of a protein so important?
+? What happened to Andrei Lupas and his team?
+? What does the writer mean by the lock and the key?
+! Tell the story of a problem that kept you stuck for a long time. How did it end?
+! If a program could skip ten years of work in your field, what would you do with the free time?
+! Imagine you made a discovery worth millions. Would you give it away? Explain yourself.
+! Which subject at school took up most of your energy?
+* Agree or disagree: important scientific results should always be free for everyone.
+* If a program solves the problem, who deserves the prize?
+* Do students still need to learn slow methods when fast ones exist?
+* Which "fifty-year homework" should humanity finish next?
+
+# 8 | The Job That Refused to Disappear
+In 2016, one of the most respected minds in artificial intelligence gave young doctors a piece of advice. Stop training radiologists, Geoffrey Hinton said. Within five years or so, computers would read X-rays better than people could. The profession, he joked, was like the cartoon coyote who has already run off the cliff but hasn't looked down yet.
+The computers did get better, and hospitals bought hundreds of these programs. Yet the coyote is doing remarkably well. The famous Mayo Clinic had around 260 radiologists when he spoke. Ten years on, it has more than 400. In the United States, there are not enough of them to go around, and their average pay has climbed past half a million dollars a year. Hinton himself has admitted that exactly the opposite of his prediction came true.
+What went wrong? For one thing, looking at pictures is only part of the job. Radiologists also decide which scan a patient needs, talk things over with surgeons, break bad news, and take responsibility when something is unclear.
+There is a second, less obvious reason. When a service becomes faster and cheaper, people don't always buy the same amount and go home early. They ask for more. Better software sped up the work, so doctors ordered more scans, and somebody still had to sign off on every one of them.
+None of this proves that every job is safe. But it does suggest a useful question for anyone worried about the future. Don't ask whether a machine can carry out one of your tasks. Ask what would happen if your work suddenly cost half as much.
+= respected | adj | rɪˈspektɪd | admired by many people | saygın | He is a respected teacher in our town.
+= remarkably | adv | rɪˈmɑːrkəbli | in a surprising way | şaşırtıcı biçimde | It was remarkably quiet in the house.
+= go around | pv | ɡoʊ əˈraʊnd | to be enough for everybody | herkese yetmek | There isn't enough cake to go around.
+= talk over | pv | tɔːk ˈoʊvər | to discuss something with someone | konuşup değerlendirmek | Let's talk it over tomorrow.
+= speed up | pv | spiːd ʌp | to make something faster | hızlandırmak | A second oven would speed up the baking.
+= sign off on | pv | saɪn ɔːf ɑːn | to officially approve something | onay vermek | The manager has to sign off on every order.
+? What did Hinton advise in 2016?
+? What else do radiologists do besides looking at pictures?
+? Why did faster software lead to more work?
+! Which parts of your job could a machine do tomorrow, and which could it never do?
+! Tell the story of a confident prediction, yours or someone else's, that turned out to be wrong.
+! Imagine your work suddenly costs half as much. Who comes to you, and what do they ask for?
+! What career advice did you get when you were young? Did you follow it?
+* Agree or disagree: experts are often bad at predicting the future of other people's jobs.
+* Would you accept a medical result that no human had looked at?
+* Should young people choose a career by thinking about AI?
+* When a tool saves time, who gets the time: the worker, the company, or the customer?
+
+# 9 | A Medicine Named After a Villain
+Every year, infections that no longer respond to antibiotics kill more than a million people. The obvious answer is to find new drugs, and for decades, the search has been disheartening. Chemists kept rediscovering the same molecules under different names.
+In 2020, a team at MIT tried a different approach. They trained a computer model on about 2,500 substances, telling it nothing except which ones stopped a common bacterium from growing. Then they let it loose on a library of some six thousand existing compounds and asked for something that looked effective but unfamiliar. It picked out a molecule that had once been tested, without much luck, as a treatment for diabetes. In the laboratory, it killed bacteria that shrugged off nearly everything else, and it did so in a way no human expert had thought to look for. The team named it halicin, after HAL, the soft-spoken computer that turns on its crew in the film 2001.
+It would be a perfect ending, and it isn't one. Years later, halicin is still in the laboratory. The awkward truth is that finding an antibiotic was never the only hard part. A good new one is kept on a high shelf, to be used rarely and briefly, so that bacteria do not learn to resist it. This is excellent medicine and terrible business. In 2019, an American company went bankrupt within months of getting its antibiotic approved.
+Some governments have begun to experiment with a subscription, paying a fixed sum for access to a drug, no matter how little of it is used. It resembles the way we pay for firefighters, whom we also hope never to need.
+The villain, then, has done its part. What is missing is not intelligence, artificial or otherwise. It is somebody willing to pay for a bottle that stays closed.
+= disheartening | adj | dɪsˈhɑːrtənɪŋ | making you lose hope or confidence | moral bozucu | The first results were disheartening.
+= approach | n | əˈproʊtʃ | a way of dealing with something | yaklaşım | We need a completely new approach.
+= let loose | phr | let luːs | to allow someone or something to act freely | serbest bırakmak | They let the children loose in the garden.
+= shrug off | pv | ʃrʌɡ ɔːf | to treat something as unimportant | umursamamak, silkip atmak | She can shrug off any criticism.
+= awkward | adj | ˈɔːkwərd | difficult to deal with, embarrassing | tatsız, zor | He asked an awkward question about money.
+= resist | v | rɪˈzɪst | to fight against something, to not be affected by it | direnmek | Some plants resist the cold very well.
+? How was the model trained, and what was it asked to find?
+? Why are new antibiotics "terrible business"?
+? What does the writer compare a drug subscription to?
+! Tell the story of a time when you found a solution but nobody wanted to pay for it.
+! Imagine you have to convince a minister to pay for a drug that should hardly ever be used. What do you say?
+! Which villain from a film do you secretly like, and why?
+! How careful are people around you with antibiotics?
+* Agree or disagree: medicines that everyone needs should not depend on profit.
+* What else do we pay for in the hope of never using it?
+* If a computer finds a cure and nobody understands how it works, should we use it?
+* Who should decide which patients receive the last effective antibiotic?
+
+# 9 r-scrolls-9b | What Is the Whale Saying?
+Off the Caribbean island of Dominica, sperm whales gather near the surface after hunting in the dark, a kilometer down, and appear to have a chat. It sounds like someone tapping on a door. The clicks come in short patterns called codas, and families have their own favorites, rather as regions have accents.
+A project called CETI has collected thousands of these exchanges, and software has begun to find order in them. In 2024, researchers reported that the whales vary the rhythm and tempo of their codas, stretch them to match a partner, and add an extra click like an ornament. The known repertoire grew from about twenty patterns to more than 150. Later work described two qualities of sound that work somewhat like vowels. Headlines announced that the alphabet of the whales had been found.
+The scientists were more guarded, and it's worth seeing why. An alphabet is not a language. A computer can tell you that one pattern tends to follow another without having the faintest idea whether it means food, danger, or grandmother. We learned to read forgotten scripts because their writers were people, who paid taxes and buried their dead. What do we share with an animal that sees with its ears and sleeps standing on its tail?
+Perhaps more than we think. These whales live for decades in families led by grandmothers, and they leave a calf with a sitter while its mother dives. That's something to go on.
+Suppose that one day it works, and a device on a boat produces a sentence that a whale would understand. The difficulty will no longer be technical. Until well into the twentieth century, we hunted them for lamp oil and machine grease. Some of the older ones may have met us before. It would be wise to think carefully about the opening line.
+= gather | v | ˈɡæðər | to come together in a group | toplanmak | We gather in the garden on Sundays.
+= vary | v | ˈveri | to change something, or to be different | değiştirmek, değişmek | It is good to vary your route to work.
+= guarded | adj | ˈɡɑːrdɪd | careful not to say too much | temkinli | She gave a guarded answer.
+= the faintest idea | phr | ðə ˈfeɪntɪst aɪˈdiə | (with "not" or "without") any knowledge at all | en ufak bir fikir | I don't have the faintest idea where he is.
+= suppose | v | səˈpoʊz | to imagine that something is true | varsaymak, diyelim ki | Suppose that you win. What then?
+= wise | adj | waɪz | showing good judgment | akıllıca, bilge | It would be wise to leave early.
+? What did the researchers report about the codas in 2024?
+? Why does the writer say that an alphabet is not a language?
+? Why should people "think carefully about the opening line"?
+! Imagine you may send one sentence to a whale. What do you say, and why?
+! Tell the story of a conversation you had without sharing a language.
+! Which animal's conversations would you most like to understand?
+! What does your family say that no outsider would understand?
+* Agree or disagree: if we could talk with whales, we would have to treat them differently.
+* Could knowing what animals say make our lives uncomfortable?
+* Should scientists play sounds to wild animals before they know what they mean?
+* What do two creatures need to have in common in order to understand each other?
+
+# 10 | The Library Under the Ash
+When Vesuvius buried Herculaneum in the year 79, it destroyed everything it touched and thereby preserved it. A villa on the shore, very likely the property of Julius Caesar's father-in-law, held the only library to have come down to us from the ancient world more or less intact. Every other one was lost to damp, mice, fire, and neglect. This one was saved by catastrophe, in the form of several hundred lumps of charcoal.
+Those who dug them up in the 1750s mistook some of them for coal and burned them. Others were cut open with knives. A patient priest from the Vatican built a machine that unrolled them a few millimeters a day and, in so doing, ruined a good many. Not until our own time, with the help of particle beams and pattern-hunting software, did it become possible to read a scroll by leaving it alone. In 2026, for the first time, one was read from its beginning to its end without being opened.
+And who, after so much heroism, turns out to be speaking? Scholars had dreamed of Sappho, of the missing books of Livy, and of Aristotle on comedy. What they've mostly found is Philodemus, a philosopher of the second rank, holding forth on vices, on the gods, and on whether scarce things give more pleasure than plentiful ones.
+It would be ungracious to complain. Posterity has always been a lottery, and the tickets were never handed out by merit. We read Plato because generations of people went to the trouble of copying him. We read Philodemus because nobody could.
+One pictures him, a houseguest with firm opinions about snacks, being told that of all the voices in that glittering age, his would be fetched back from the fire by the most powerful machines on earth. He'd have been astonished. Then, I suspect, he would have asked whether they had started with volume one.
+= intact | adj | ɪnˈtækt | complete and not damaged | bozulmamış, sağlam | The old clock survived the move intact.
+= neglect | n | nɪˈɡlekt | the failure to take care of something | ihmal | The garden died of neglect.
+= mistake for | pv | mɪˈsteɪk fɔːr | to think someone or something is another | (başkasıyla) karıştırmak | People often mistake me for my brother.
+= scarce | adj | skers | difficult to find, not enough | kıt, nadir | Good apartments are scarce in this city.
+= posterity | n | pɑːˈsterəti | all the people who will live in the future | gelecek kuşaklar | He kept his letters for posterity.
+= merit | n | ˈmerɪt | the quality of being good and deserving praise | liyakat, değer | People should be promoted on merit.
+? Why does the writer say that the library was saved by catastrophe?
+? How did early attempts to open the scrolls go wrong?
+? Why do we read Philodemus today, according to the text?
+! Which three of your own documents or photos would you want to survive for two thousand years?
+! Imagine Philodemus knocks at your door today. What do you show him first?
+! Tell the story of something that survived in your family by pure luck.
+! Do scarce things give you more pleasure than plentiful ones? Give an example.
+* Agree or disagree: what survives from the past tells us more about luck than about quality.
+* Should part of the scrolls be left for future scientists with better tools?
+* Who decides today which voices will be remembered?
+* Is it a tragedy or a relief that most of what we write will disappear?
+
+# 10 r-scrolls-10b | Answers Without Understanding
+The astronomers of Babylon could tell their king, with commendable accuracy, when the moon would next go dark. Why it should do so was a question they do not seem to have found pressing. The tables worked, the king was warned, and a substitute could be put on the throne until the danger had passed. Centuries later, the Greeks asked about the mechanism, imagined spheres and shadows, and were for a long time rather worse at dates.
+I think of the Babylonians whenever a machine learning model announces a result that it cannot account for. It foretells the shape of a protein, the path of a storm, or the failure of a heart, and it's right more often than the textbooks. Asked for its reasons, it can offer only several billion numbers, all of them, in a sense, the reason.
+Two reactions are common, and both seem to me too quick. The first is contempt, as though a correct answer without a theory were a kind of cheating. Yet physicians prescribed aspirin for more than seventy years before anyone could say how it worked, and their patients' headaches vanished all the same. The second is surrender. If the oracle is right, who needs to understand?
+The trouble with oracles is not that they err but that they err in silence. A theory, when it breaks, breaks at a particular place, and the crack shows us where to dig. The planet Neptune was found because a law that people understood gave the wrong answer about Uranus. An unexplained answer that turns out to be false teaches us nothing except to be sorry.
+So I would keep both, the table and the question. Let the machine tell us when the sky will darken. But let there always be some impractical person at the back of the crowd who, while everyone else is admiring the punctuality of the eclipse, wonders what is standing in the light.
+= commendable | adj | kəˈmendəbəl | deserving praise | övgüye değer | She answered with commendable honesty.
+= pressing | adj | ˈpresɪŋ | needing attention immediately | acil, ivedi | We have more pressing problems than the curtains.
+= account for | pv | əˈkaʊnt fɔːr | to explain the reason for something | açıklamak, izah etmek | He could not account for the missing money.
+= contempt | n | kənˈtempt | the feeling that someone deserves no respect | küçümseme, hor görme | She looked at the cheap copy with contempt.
+= surrender | n | səˈrendər | the act of giving up a fight | teslimiyet | The general refused to consider surrender.
+= err | v | er | to make a mistake | yanılmak, hata etmek | It is better to err on the side of caution.
+? What could the Babylonians do, and what did they not ask?
+? Why does the writer mention aspirin?
+? What advantage does a theory have when it turns out to be wrong?
+! What do you use every day without having any idea how it works?
+! Tell the story of a time when asking "why" annoyed people but turned out to be useful.
+! Imagine a program says that you should not take a certain flight but cannot say why. What do you do?
+! As a child, which question did you ask until the adults gave up?
+* Agree or disagree: a correct answer without an explanation is only half an answer.
+* In which situations is a good prediction all we need?
+* Will future scientists spend their time explaining what machines have already found?
+* Is curiosity a luxury or a form of safety?

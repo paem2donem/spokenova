@@ -35,7 +35,7 @@ export function build() {
     }
   }
   for (const l of lessons) {
-    const text = l.article.join(' '), at = `${l.pic} ${l.n}`, bad = (m) => errors.push(`${at}: ${m}`);
+    const text = l.article.join(' '), at = l.id.slice(2), bad = (m) => errors.push(`${at}: ${m}`);
     const [min, max] = LEVELS[l.level]?.guide.match(/(\d+)-(\d+) words/).slice(1).map(Number) ?? [0, 0];
     l.words = words(text);
     if (!CATS[l.cat]) bad(`kategori ${l.cat}`);
