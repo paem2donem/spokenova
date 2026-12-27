@@ -1,0 +1,193 @@
+@ cyber | 7 | Karanlık bir lobide duvar boyu lav lambaları
+
+# 5 | The Wall of Lava Lamps
+In San Francisco, there is an office with about a hundred lava lamps on one wall. Colorful drops move slowly up and down in them, day and night. Visitors take photos and think that it is only a funny decoration. In fact, the lamps help to protect the internet.
+When you buy something online, your computer and the store need a secret number that nobody can guess. This sounds easy, but computers are bad at surprises. They follow rules, and a clever thief can sometimes find the rule.
+So a company called Cloudflare had an idea. A camera takes pictures of the lamps all the time. The drops never move in the same way twice. The computer turns each picture into a long number, and it uses this number to make its secrets. Even the visitors help. When somebody walks past the camera, the picture changes a little.
+The company's other offices have their own ideas. In London, there are strange pendulums. They swing in a way that nobody can predict.
+We often think that order keeps us safe. But here, every day, a hundred lamps from the 1960s do an important job, and they do it by never knowing what they will do next.
+= decoration | n | ˌdekəˈreɪʃən | something that you add to make a place look nice | süs | The only decoration in the room was a plant.
+= protect | v | prəˈtekt | to keep something safe | korumak | A helmet will protect your head.
+= secret | adj | ˈsiːkrət | known by only a few people | gizli | They have a secret garden behind the house.
+= thief | n | θiːf | a person who steals | hırsız | The thief ran down the street.
+= turn into | pv | tɜːrn ˈɪntuː | to change and become something different | dönüştürmek, dönüşmek | You can turn old bread into a great dessert.
+= swing | v | swɪŋ | to move from side to side through the air | sallanmak | The children swing on the gate.
+? What do visitors think about the lamps?
+? Why do computers need help from the lamps?
+? How do visitors help without knowing it?
+! Imagine you must choose something surprising for the wall of your office. What is it?
+! Tell the story of a day that was completely different from your plan.
+! Do you like surprises, or do you prefer to know everything before?
+! What is the strangest office or shop you have ever visited?
+* Agree or disagree: a little disorder is good for people.
+* Do we worry too much or too little about safety on the internet?
+* Which is better at surprising people: a machine or a child?
+* Why do old things like lava lamps become popular again?
+
+# 6 | When a Potato Was a Weapon
+In the Second World War, the American army had a serious problem. The Japanese were very good at breaking its codes. Every plan that traveled by radio was heard, understood, and answered.
+A man named Philip Johnston had an unusual idea. He had grown up among the Navajo people, and he spoke their language. It was very difficult, almost nobody outside the group understood it, and there were hardly any books about it. In 1942, 29 young Navajo men joined the Marines and made a code from it.
+They needed new words for modern war, so they looked at nature. A tank was a turtle. A submarine was an iron fish. A hand grenade was a potato. If the enemy caught a Navajo who did not know the code, even he could not explain why somebody was talking about potatoes.
+In the battle for the island of Iwo Jima, the code talkers sent more than 800 messages without a mistake. The enemy never broke the code.
+There is a sad side to this story. As children, many of these men had been punished at school for speaking their own language. Years later, that same language saved thousands of lives. Their work stayed secret until 1968, so for years, they could not tell their families.
+= army | n | ˈɑːrmi | a large group of soldiers | ordu | He was in the army for two years.
+= language | n | ˈlæŋɡwɪdʒ | the words that people use to speak and write | dil | She speaks a language that I do not know.
+= hardly any | phr | ˈhɑːrdli ˈeni | almost no | neredeyse hiç | There is hardly any milk in the fridge.
+= enemy | n | ˈenəmi | the people on the other side in a war | düşman | The enemy was on the other side of the river.
+= battle | n | ˈbætəl | a fight between two armies | çarpışma, muharebe | The battle lasted for three days.
+= punish | v | ˈpʌnɪʃ | to make someone suffer because they did something wrong | cezalandırmak | Teachers must not punish the whole class.
+? Why did the army need a new code?
+? Why did the Navajo men use words from nature?
+? What is the sad side of this story?
+! You and your best friend need a secret code. What words do you use for "danger," "food," and "let's go home"?
+! Tell the story of a secret you kept for a long time.
+! Is there a word in your language that nobody can translate?
+! What did you hear at school that hurt you or helped you?
+* Agree or disagree: when a language dies, everybody loses something.
+* Should children learn the language of their grandparents, even if few people speak it?
+* Why do schools sometimes punish people for being different?
+* Is it right to ask people for help after treating them badly?
+
+# 7 | The Message Without an L
+Mavis Lever was nineteen when she was sent to a country house called Bletchley Park to work on enemy codes. She had been studying German literature. On her first day, her boss, Dilly Knox, handed her some papers full of nonsense and said something like, "We're breaking machines. Have you got a pencil?" The machine was the Enigma, which scrambled every letter in a different way each time a key was pressed. The Italian navy used a version of it, and nobody had figured out its new wiring.
+One day in 1941, Mavis picked up an Italian message and had the odd feeling that something was missing. She went through it from beginning to end. There was not a single L in it. Now, the Enigma had one peculiar weakness. It could turn a letter into any other letter, but never into itself.
+Suddenly, she could picture the man at the other end. He had been told to send a fake message to confuse the enemy. He was bored, perhaps smoking a cigarette, and he couldn't be bothered to make anything up. So he had simply kept pressing the last key on the keyboard, over and over again. It was L.
+It was a gift. With the original message in her hands, Mavis and her colleagues could work out how the machine was wired. Soon afterward, messages of this kind gave away the plans for an attack in the Mediterranean, and the Italian navy suffered a heavy defeat at Matapan.
+Codes are designed by mathematicians, but they're used by people who are tired and want their lunch. Mavis didn't beat the machine. She understood the man who was supposed to be operating it.
+= nonsense | n | ˈnɑːnsens | words that have no meaning | anlamsız söz, saçmalık | The letter was complete nonsense.
+= go through | pv | ɡoʊ θruː | to examine something carefully | baştan sona incelemek | Let's go through the list once more.
+= make up | pv | meɪk ʌp | to invent a story or an idea | uydurmak | Did you make up that excuse?
+= over and over again | phr | ˈoʊvər ən ˈoʊvər əˈɡen | many times | tekrar tekrar | He watched the same film over and over again.
+= give away | pv | ɡɪv əˈweɪ | to let someone know a secret | (sırrı) ele vermek | Her smile might give away the surprise.
+= supposed to | phr | səˈpoʊzd tuː | expected to do something because of a rule or a plan | -mesi gereken | You are supposed to knock first.
+? What was strange about the Italian message?
+? What weakness did the Enigma machine have?
+? How did a bored man help his enemies?
+! Tell the story of a time when you noticed something that everybody else had missed.
+! What do you do when your work gets boring? Be honest.
+! Imagine you are Mavis. How do you explain your idea to your boss in three sentences?
+! Are you better at understanding machines or people?
+* Agree or disagree: the weakest part of any system is a bored person.
+* Should companies choose people for unusual jobs even if they studied something else?
+* Is it possible to make boring but important work more interesting?
+* The people at Bletchley kept silent for decades. Could you do that today?
+
+# 8 | The Queen Who Trusted Her Cipher
+By 1586, Mary, Queen of Scots, had been a prisoner in England for eighteen years. She was cut off from the world, or so it seemed, until a brewer began to smuggle letters in and out of the house in his beer barrels. Now she could write to her friends. She wrote in cipher, of course, replacing letters and names with strange little signs.
+What she didn't know was that the brewer was in on a plan set up by Queen Elizabeth's spy chief, Francis Walsingham. Every letter was read, copied, sealed again, and sent on its way. His best codebreaker, Thomas Phelippes, got through her cipher without much trouble.
+That summer, a young nobleman named Babington wrote to her about a plot to free her and kill Elizabeth. Walsingham waited. When Mary's reply arrived, giving her approval, Phelippes is said to have drawn a small gallows on it. He also added a few lines of his own, asking Babington to name his companions. She was tried, found guilty, and beheaded the following February.
+The cipher had given her something worse than no protection. It had given her confidence. Without it, she would have been careful about every word. With it, she put down on paper what she should never have said aloud.
+There's a curious sequel. In 2023, three amateur codebreakers were going through some wrongly labeled papers in a French library. They cracked the signs and discovered more than fifty lost letters by Mary herself. She writes about her health, her prison, and her son, whom she hadn't seen since he was a baby. After four and a half centuries, somebody had finally opened her mail with good intentions.
+= cut off | pv | kʌt ɔːf | to separate someone from other people or places | bağlantısını kesmek | Heavy snow can cut off the village for days.
+= smuggle | v | ˈsmʌɡəl | to take something in or out secretly | kaçırmak, gizlice sokmak | They tried to smuggle a phone into the exam.
+= in on | phr | ɪn ɑːn | knowing about a secret plan and taking part in it | (sırrın, planın) içinde | Everyone was in on the surprise except me.
+= plot | n | plɑːt | a secret plan to do something bad | gizli plan, komplo | The police discovered a plot against the king.
+= confidence | n | ˈkɑːnfɪdəns | the feeling that you can trust something or yourself | güven | The new coach gave the team confidence.
+= crack | v | kræk | to solve a difficult problem or code | (şifre) kırmak, çözmek | It took him a week to crack the code.
+? How did Mary send and receive her letters?
+? Why was the cipher worse than having no protection at all?
+? What did the three amateurs discover in 2023?
+! Tell the story of a time when you felt safe but weren't.
+! What would you never write in a message, even to a close friend?
+! Imagine a historian finds your letters in 450 years. What do you hope they say?
+! Which historical person's mail would you like to read?
+* Agree or disagree: feeling safe is sometimes more dangerous than feeling afraid.
+* Is it right to read the private letters of people who died long ago?
+* Was Walsingham protecting his queen or setting a trap?
+* Do modern apps give us real privacy or only the feeling of it?
+
+# 9 | The Discovery That Could Not Be Celebrated
+For most of history, sending a secret message required a secret meeting. Both sides needed the same key, and somebody had to carry it. In 1969, James Ellis, a shy and eccentric engineer at GCHQ, the British intelligence agency, asked a question so naive that no one had bothered with it. Was this really necessary? He managed to prove that, in principle, it was not. He couldn't find a practical method, however, and his colleagues were stumped as well.
+Four years later, a new recruit named Clifford Cocks was told about the problem over tea. He was 22, he had nothing particular to do that evening, and since employees were forbidden to write down anything about their work at home, he solved it in his head. He assumed that it was a routine exercise. It was, in fact, one of the most valuable ideas of the century.
+And there it stayed. Computers were not yet ready for it, the agency filed the papers away, and everyone was sworn to silence. In the following years, researchers in California and Massachusetts found the same thing independently, published it, founded companies, and won prizes. Today, their method protects your bank account and your messages. Ellis and Cocks read about it in the press and said nothing.
+Their secret was finally released in December 1997, in a public lecture. James Ellis had died the month before.
+It's tempting to call this a tragedy, and Cocks, for one, has always declined the invitation. You did not go into that business, he has observed, in search of public recognition. Perhaps so. But the story puts a rather uncomfortable question to the rest of us. How much of what we do would we still do, and do well, if we knew that nobody would ever be told?
+= eccentric | adj | ɪkˈsentrɪk | behaving in an unusual way | tuhaf, sıra dışı | My eccentric aunt keeps bees on her roof.
+= naive | adj | naɪˈiːv | showing a lack of experience; too simple | saf, toyca | It was a naive question, but a good one.
+= stumped | adj | stʌmpt | unable to find an answer | apışıp kalmış, çözemeyen | The last question had everyone stumped.
+= independently | adv | ˌɪndɪˈpendəntli | without help from or connection to others | birbirinden bağımsız olarak | The two teams worked independently.
+= tempting | adj | ˈtemptɪŋ | making you want to do something | cazip, çekici | It is tempting to stay in bed on Mondays.
+= recognition | n | ˌrekəɡˈnɪʃən | public respect for what someone has done | takdir, tanınma | She finally received recognition for her work.
+? What question did James Ellis ask?
+? Why did Cocks solve the problem in his head?
+? Why did the two men not protest when others became famous?
+! Tell the story of something good you did that nobody knows about. (Now somebody does.)
+! Would you accept a brilliant career on the condition that nobody may ever hear of it?
+! Whose quiet work makes your own life easier?
+! When do you get your best ideas: at work, at home, or over tea?
+* Agree or disagree: it doesn't matter who gets the credit as long as the work is done.
+* Should governments be allowed to keep useful scientific discoveries secret?
+* Why are the same things so often discovered by different people at the same time?
+* Is the wish to be recognized a weakness or a healthy motive?
+
+# 9 r-codes-9b | Harvest Now, Decrypt Later
+Suppose that someone has stolen a letter of yours and can't open it. The envelope is made of a material no known tool will cut. You might relax. Or you might ask why he took it at all, and why he's storing it so carefully.
+Security specialists believe that some governments are doing exactly this with encrypted data. The mathematics that protects most of our communication would take ordinary computers longer than the age of the universe to undo. A large quantum computer, however, could manage it in days or even hours. Such a machine doesn't exist yet. The estimates of what it would take, on the other hand, have been falling at a disconcerting rate, from twenty million of its basic units in 2019 to less than a million in 2025, and lower still in some recent papers. When experts are asked whether it will arrive within ten years, a good many now say that it might.
+The remedy exists. In 2024, American authorities published new standards that even a quantum computer should not be able to break, and browsers have quietly begun to use them. But replacing the locks of an entire civilization, down to the last satellite and hospital pump, takes a decade or more, and nothing can be done for letters that are already in the drawer.
+So the practical question is how long your secrets need to last. A credit card number goes stale in a few years. A medical history, a source's name, or a diplomatic cable from this morning may matter for fifty.
+We're used to thinking of privacy as something we either have or don't. It may be wiser to think of it as a kind of food. Everything in the refrigerator is perfectly safe tonight. The trick is to know what will still be there when it goes bad.
+= relax | v | rɪˈlæks | to become less worried | rahatlamak | You can relax now, the exam is over.
+= disconcerting | adj | ˌdɪskənˈsɜːrtɪŋ | making you feel worried or confused | tedirgin edici | His silence was disconcerting.
+= remedy | n | ˈremədi | a solution to a problem or an illness | çare | Sleep is the best remedy for a cold.
+= civilization | n | ˌsɪvələˈzeɪʃən | a large, organized human society | uygarlık | Writing changed human civilization.
+= go stale | phr | ɡoʊ steɪl | to become old and lose value or freshness | bayatlamak | Eat the bread before it goes stale.
+= privacy | n | ˈpraɪvəsi | the right to keep things about yourself secret | mahremiyet | Teenagers need privacy.
+? Why would someone steal data that they cannot read?
+? How have the estimates changed since 2019?
+? What is "the practical question," according to the writer?
+! Which information about you will still be sensitive in thirty years?
+! Tell the story of an old message or photo that came back at the wrong moment.
+! Imagine your old private messages are opened in 2040. Who laughs, and who is angry?
+! How far ahead do you usually plan: a week, a year, or a decade?
+* Agree or disagree: we should live as if everything we write will one day be public.
+* Is it reasonable to spend huge sums on a danger that may never arrive?
+* Should governments be allowed to store data they cannot read yet?
+* Which other problems do we ignore because they are ten years away?
+
+# 10 | The Last Ninety-Seven Letters
+In a courtyard at the headquarters of the CIA stands a curved screen of copper, cut through with some eighteen hundred letters that make no sense. The sculptor Jim Sanborn installed it in 1990 and called it Kryptos. He had divided his text into four parts. Three gave way before the decade was out. The fourth, a mere ninety-seven letters, has defied the agency's own analysts, several universities, and a worldwide fellowship of enthusiasts for thirty-five years.
+In the summer of 2025, Sanborn, nearing eighty, announced that he would sell the solution at auction. Some weeks before the sale, two writers sent him an e-mail. They had found the answer. They had not cracked anything; they had merely requested the right folder at the Smithsonian, where the artist, during a serious illness, had deposited his papers and, among them, by an oversight, the plain text.
+There followed a scene that no novelist would dare to invent, in which the whole weight of the law was brought to bear on two men to prevent them from telling us what a sculpture says. To their credit, they had no wish to tell. The sale went ahead.
+And how did the enthusiasts take the news? Hardly any demanded to be told. Many were appalled that they might be. An answer, one gathers, was never quite what they were after. They had wanted to arrive at it, and it's no use to a mountaineer to be informed of the view.
+We are apt to regard a riddle as a box with something in it, so that the box may be thrown away once it's open. Kryptos suggests the reverse. Somewhere there now exists a sheet of paper on which the mystery is solved, and it is the least interesting object in the entire story.
+= defy | v | dɪˈfaɪ | to be impossible to solve or explain; to refuse to obey | meydan okumak, (çözüme) direnmek | Some problems defy every solution.
+= oversight | n | ˈoʊvərsaɪt | a mistake made because you did not notice something | gözden kaçırma, dalgınlık | My name was left out by an oversight.
+= bring to bear on | phr | brɪŋ tuː ber ɑːn | to use power or influence on someone | (baskı, güç) uygulamak | Great pressure was brought to bear on the minister.
+= appalled | adj | əˈpɔːld | shocked and upset | dehşete düşmüş | We were appalled at the price.
+= gather | v | ˈɡæðər | to understand something from what you have heard | anlamak, çıkarmak | I gather that you two know each other.
+= mere | adj | mɪr | nothing more than | yalnızca, sadece | She was a mere child when it happened.
+? How did the two writers find the solution?
+? How did many enthusiasts react to the news?
+? What does the comparison with a mountaineer express?
+! Would you read the solution if someone handed you the paper? Be honest.
+! Tell the story of a problem you enjoyed so much that you were sorry to solve it.
+! How do you feel about people who tell you the end of a film?
+! Imagine you are Sanborn. To whom do you leave the secret?
+* Agree or disagree: looking for an answer is more satisfying than having it.
+* Is finding a solution in a folder a kind of cheating?
+* Does a work of art lose something once it is fully explained?
+* Which mysteries should be left alone?
+
+# 10 r-codes-10b | On Being Unreadable
+For nine and a half years, beginning on the first of January 1660, a rising young official in London recorded his days with a candor that still makes one glance over one's shoulder. Samuel Pepys wrote down his bribes, his bowels, his quarrels with his wife, and his conduct with other people's. He wrote it all in shorthand, and for the most delicate passages he retreated into a private stew of Spanish, French, and Latin that would not have deceived a schoolboy.
+One would suppose that he meant it to be hidden. Yet he had the six volumes handsomely bound, listed them in his catalog, and left them with the rest of his library to his old college, on the strict condition that not a single book be moved.
+There they stood for more than a century, until a penniless student called John Smith was hired to decipher them. He toiled over the strange little signs for the better part of three years. It seems to have occurred to no one to inform him that the shorthand was a published system, and that its manual, purchased by Pepys himself, was sitting on a shelf in the same room.
+I have come to think that this comedy contains the whole truth about secrets. The perfect secret is easily kept. One need only refrain from writing it down. But there are very few of us who really want to be unknown. What we want is to be difficult, to be found out slowly, by somebody prepared to take trouble, and forgiven by the time he gets to the end.
+So we speak in hints, and leave the drawer not quite closed, and are wounded when nobody pulls at it. The key is seldom far away. It is generally in plain view, on a nearby shelf, waiting for someone to ask.
+= candor | n | ˈkændər | the quality of being honest and open | açık sözlülük | I appreciate your candor.
+= delicate | adj | ˈdelɪkət | needing to be treated with care | hassas, nazik | Money is a delicate subject in this family.
+= toil | v | tɔɪl | to work very hard for a long time | didinmek, ter dökmek | They had to toil in the fields all summer.
+= refrain | v | rɪˈfreɪn | to stop yourself from doing something | kendini tutmak, kaçınmak | Please refrain from smoking here.
+= hint | n | hɪnt | an indirect suggestion | ima, ipucu | She gave me a hint about the present.
+= in plain view | phr | ɪn pleɪn vjuː | easy for everyone to see | göz önünde | He left his wallet in plain view.
+? How did Pepys try to hide what he wrote?
+? What did nobody tell John Smith?
+? According to the writer, what do most people really want?
+! Do you keep a diary, or did you ever? What would you never write in it?
+! Tell the story of a time when the answer was right next to you all along.
+! How long does it take people to get to know you, and what is the key?
+! Which hints of yours do other people always miss?
+* Agree or disagree: nobody writes a diary without imagining a reader.
+* Should we read private papers that the writer took care to preserve?
+* Is total honesty with another person possible, or even desirable?
+* Has social media made us easier to know or harder to know?

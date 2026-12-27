@@ -277,9 +277,11 @@ const IRREGULAR = Object.fromEntries(`begin began begun,bite bit bitten,blow ble
   .split(',').map((x) => x.split(' ')).map(([w, ...f]) => [w, f]));
 const SMALL = /^(?:a|an|the|to|of|in|on|at|by|up|off|out|for|from|with|over|down|away|back|about|into|and|no|it)$/;
 const WHOSE = /^(?:my|your|his|her|its|our|their|one's)$/;
+const SELF = /^(?:my|your|him|her|it|one)self$|^(?:our|your|them)selves$/;
 // Kelimenin çekimli hâllerini tanıyan sınayıcı: "hand" → hands, handed, handing…
 function inflected(w) {
   if (WHOSE.test(w)) return (t) => WHOSE.test(t);
+  if (SELF.test(w)) return (t) => SELF.test(t);
   if (SMALL.test(w)) return (t) => t === w;
   const all = new Set([w, `${w}s`, `${w}es`, `${w}ly`, ...(IRREGULAR[w] ?? [])]);
   const stem = w.endsWith('ie') ? [w] : /[^aeiou]y$/.test(w) ? [w, w.slice(0, -1) + 'i'] : w.endsWith('e') ? [w.slice(0, -1)] : /[^aeiou][aeiou][bdglmnprt]$/.test(w) ? [w, w + w.at(-1)] : [w];

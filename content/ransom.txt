@@ -1,0 +1,193 @@
+@ cyber | 6 | Bilgisayarları kapalı bir hastane koridorunda kâğıda not alan hemşire
+
+# 5 | The Day the Hospitals Went Back to Paper
+On a Friday morning in May 2021, hospitals all over Ireland turned off their computers. Nobody had a choice. During the night, criminals had locked the health service's files, and they wanted a lot of money for the key.
+Doctors could not see test results. Nurses could not check which medicine a patient was taking. So they went back to an older system. They took out pens and paper. People ran along the corridors with notes in their hands. Older nurses, who still remembered how to work this way, suddenly became teachers.
+The government refused to pay. Then, about a week later, something surprising happened. The criminals gave the key to Ireland for free. Perhaps the world was too angry with them. They still said that they would sell the stolen information, so nobody sent them flowers.
+Even with the key, repairing everything took about four months. And how did it all begin? Two months earlier, somebody at work had opened a file in an e-mail.
+A hospital has special machines for the heart, the lungs, and the brain. In those weeks, the most important machine in the building was a pen.
+= lock | v | lɑːk | to close something so that nobody can open it without a key | kilitlemek | Don't forget to lock the door.
+= result | n | rɪˈzʌlt | information that you get from a test | sonuç | I will get my blood test result tomorrow.
+= corridor | n | ˈkɔːrɪdər | a long hall with rooms on both sides | koridor | The nurse walked down the corridor.
+= refuse | v | rɪˈfjuːz | to say no to something | reddetmek | They refuse to talk about it.
+= for free | phr | fɔːr friː | without paying any money | bedava | Children can enter the museum for free.
+= repair | v | rɪˈper | to make something work again | onarmak | Can you repair this old radio?
+? Why did the hospitals turn off their computers?
+? What surprising thing did the criminals do?
+? How did the problem begin?
+! Imagine all the computers at your workplace stop today. What can you still do?
+! Tell the story of a day when nothing worked.
+! What did your parents or grandparents do on paper that you do on a screen?
+! What can older people teach younger people at work?
+* Agree or disagree: the government was right not to pay.
+* Should every hospital practice working without computers?
+* Why do some people attack hospitals?
+* If criminals later do one good thing, does it change your opinion of them?
+
+# 6 | One Weak Password
+The company was older than the car. It started in 1865 with a horse and a cart, and for 158 years, it carried things across England. In 2023, it had about 500 trucks and 700 workers. People knew its old name very well: Knights of Old.
+Then, one day in June, the computers stopped. There was a short message on the screen. If you are reading this, it said, part of your company is dead. The criminals wanted money. They had not used a clever trick. They had probably just guessed the password of one worker.
+The company had insurance, and it had followed the usual rules. But without its computers, nobody knew where the trucks were or who had to pay. The business had other problems, too, and now the bank did not want to wait. Three months later, the company closed, and most of its people lost their jobs.
+The boss later said that he had never told the worker whose password it was. Would you want to know, he asked?
+It is a kind answer to a hard question. A company with 700 people should not depend on one password, in the same way that a bridge should not depend on one nail.
+= company | n | ˈkʌmpəni | a business that makes or sells things | şirket | My cousin works for a big company.
+= carry | v | ˈkæri | to take something from one place to another | taşımak | Can you carry this bag for me?
+= guess | v | ɡes | to give an answer without being sure | tahmin etmek | Can you guess how old she is?
+= insurance | n | ɪnˈʃʊrəns | money you pay regularly so that you are protected if something bad happens | sigorta | Our insurance paid for the new window.
+= depend on | pv | dɪˈpend ɑːn | to need something in order to exist or work | bağlı olmak | Small towns depend on tourism.
+= nail | n | neɪl | a thin piece of metal that holds things together | çivi | Hang the picture on this nail.
+? How did the criminals probably get into the computers?
+? Why was it so difficult to work without computers?
+? What did the boss not tell his worker?
+! Would you want to know that it was your password? Explain your answer.
+! Tell the story of a very old shop or company in your town.
+! How do you choose and remember your passwords?
+! You are the boss. What do you say to 700 people on the last day?
+* Agree or disagree: the boss should tell the worker the truth.
+* Who is responsible for safety at work: the boss, the computer team, or everybody?
+* What else in our lives depends on only one nail?
+* Is it possible to forgive a mistake that costs 700 jobs?
+
+# 7 | The Negotiator
+The first rule is to be polite. The second is never to seem in a hurry. When a company's files have been locked and the criminals are asking for four million dollars, the person typing the replies is often not the terrified manager but a professional negotiator, working through a chat window with someone who may be on the other side of the world.
+It's a strange kind of conversation. The gangs run something like a customer service desk. They offer discounts for quick payment, and some get offended if they are called thieves. The negotiator plays for time, because every extra day helps the technicians figure out what can be saved. She asks the gang to unlock one or two files as proof. She talks about small budgets and slow lawyers. Very often, the price comes down.
+Everything rests on trust, oddly enough. The victim has to believe that the criminals will keep their word, and the client has to believe that the negotiator is on the right side.
+In 2026, that second kind of trust was badly shaken. Three American specialists, two of them from a company that negotiated with such gangs for a living, went to prison because they had been working with one. According to prosecutors, one of them had passed on his own clients' secrets, including how much their insurance would pay. The thieves knew exactly how high they could go.
+Most people in the business are honest and were furious. But the case brought out something uncomfortable. When you're frightened and in a hurry, you hand your secrets to whoever seems calm. It's worth asking, even then, who else they are talking to.
+= in a hurry | phr | ɪn ə ˈhɜːri | needing to do something quickly | acelesi olan | Sorry, I am in a hurry this morning.
+= offended | adj | əˈfendɪd | hurt or angry because someone was rude | gücenmiş, alınmış | She was offended by his joke.
+= play for time | phr | pleɪ fɔːr taɪm | to delay something in order to gain an advantage | zaman kazanmaya çalışmak | He asked more questions to play for time.
+= keep your word | phr | kiːp jʊr wɜːrd | to do what you promised | sözünü tutmak | You can trust her to keep her word.
+= pass on | pv | pæs ɑːn | to give information to someone else | iletmek, aktarmak | Please pass on the message to your sister.
+= bring out | pv | brɪŋ aʊt | to make something easy to see | ortaya çıkarmak | A crisis can bring out the best in people.
+? Why does the negotiator play for time?
+? What did the three specialists do wrong?
+? What does the writer suggest you should ask when you are frightened?
+! Let's try it. I'm the criminal, and I want a million dollars. What do you say to me?
+! Tell the story of the hardest negotiation of your life, even if it was with a child.
+! How do you stay calm when someone puts pressure on you?
+! What makes you trust a person you have only met online?
+* Agree or disagree: good negotiators never say everything they know.
+* Is it morally acceptable to earn a living by talking to criminals?
+* A gang keeps its promises, and a company does not. What does this say about trust?
+* Is it better to negotiate with a very emotional person or a very cold one?
+
+# 8 | The Computer in Ghana
+On June 27, 2017, screens at the headquarters of the shipping company Maersk went black one after another. People ran down the hallways shouting to colleagues to turn off their machines. It was already too late. A piece of harmful software, aimed at Ukraine, had got out of control and spread around the world in hours. Maersk moves close to a fifth of the world's containers, and now it couldn't tell what was in them. Trucks lined up for miles outside its ports. Some 45,000 computers and 4,000 servers had to be set up again from scratch.
+There was one problem that no amount of money could sort out. The company's network relied on about 150 special servers that work as its address book and its key ring. Each one kept a copy of all the others. It seemed a clever system, since at least one would always survive. Nobody had planned for losing all of them in the same morning.
+Then somebody got through to the office in Ghana. A power cut had knocked the local server offline just before the attack. The whole memory of a global company was sitting there, safe and sound, because the lights had gone out.
+The connection was too slow to send it over the internet, and nobody in the office had a British visa. So they set up a relay. An employee flew to Nigeria and met a colleague at the airport, who carried the small, priceless disk on to London.
+Within about ten days, the network was running again. Engineers still like to tell the story, though it is a difficult one to learn from. You can hardly write "bad electricity" into a security plan.
+= get out of control | phr | ɡet aʊt əv kənˈtroʊl | to become impossible to manage | kontrolden çıkmak | The party started to get out of control.
+= from scratch | phr | frʌm skrætʃ | from the very beginning, with nothing | sıfırdan | I made this soup from scratch.
+= rely on | pv | rɪˈlaɪ ɑːn | to depend on or trust something | güvenmek, bel bağlamak | You can rely on the morning train.
+= get through to | pv | ɡet θruː tuː | to reach someone by phone | (telefonla) ulaşmak | I couldn't get through to the office all day.
+= safe and sound | phr | seɪf ən saʊnd | not hurt or damaged | sağ salim | The children came home safe and sound.
+= relay | n | ˈriːleɪ | an activity in which people pass something on in turns | bayrak yarışı, nöbetleşe taşıma | They carried the water uphill in a relay.
+? Why couldn't the company rebuild its network at first?
+? How did a power cut save the company?
+? Why did two people have to carry the disk?
+! Tell the story of a piece of bad luck that turned out to be good luck.
+! Imagine you are carrying that disk through three airports. How do you feel, and where do you keep it?
+! What are you completely dependent on, with no copy anywhere?
+! Whom would you trust with something priceless?
+* Agree or disagree: luck deserves more credit than most success stories give it.
+* Is it possible to prepare for something nobody can imagine?
+* Should companies keep one important thing disconnected on purpose?
+* A weapon aimed at one country hurts the whole world. Who should pay for the damage?
+
+# 9 | Should Paying Be a Crime?
+The arithmetic looks simple enough. Ransomware exists because it pays. If nobody paid, it would stop. It follows that paying should be illegal, and in late 2026, the British government confirmed that it intended to write just such a ban into law for hospitals, schools, local councils, and those who run the country's essential services. Private companies would not be forbidden to pay but would have to report it.
+Supporters compare the policy to a rule that some states follow with kidnappers. It is cruel in the individual case and kind in the long run. A gang choosing between two targets will leave alone the one that isn't allowed to give in. Besides, paying is a poor bargain. Even victims who do pay often get only part of their data back, and a fair number are attacked again.
+The opponents are not friends of crime. They ask you to picture the week itself. A hospital's scans are locked, operations are being postponed, and somewhere in the building is a manager who could end it by the evening. Can we really tell her that the law requires her to wait? There's also a danger that payments won't stop but will merely go underground, along with the information the police need most.
+Some also doubt that criminals read legislation. They send their traps to everyone and find out later whom they've caught.
+What makes the question so hard is that both sides are right, only at different distances. From far away, a refusal protects thousands of future victims, none of whom has a name. Up close, there's one patient, and she does. A great deal of politics consists of deciding how far back to stand.
+= ban | n | bæn | an official rule that forbids something | yasak | There is a ban on cars in the old town.
+= essential | adj | ɪˈsenʃəl | extremely important and necessary | temel, zorunlu | Water and power are essential services.
+= in the long run | phr | ɪn ðə lɔːŋ rʌn | over a long period of time | uzun vadede | Good shoes are cheaper in the long run.
+= bargain | n | ˈbɑːrɡən | a good deal; an agreement | kelepir; pazarlık | This coat was a real bargain.
+= postpone | v | poʊstˈpoʊn | to move something to a later time | ertelemek | We had to postpone the wedding.
+= merely | adv | ˈmɪrli | only, and nothing more | yalnızca | It was merely a suggestion.
+? Who would be affected by the British ban, and how?
+? What are two arguments against such a ban?
+? What does the writer mean by "how far back to stand"?
+! You manage the hospital. The gang has given you 24 hours. What do you do?
+! Tell the story of a rule that made sense in general but was painful in one case.
+! Do you find it easier to decide with your head or with your heart? Give an example.
+! Did you ever pay for something unfair just to have peace? What happened?
+* Agree or disagree: a law that helps people in the long run may hurt some people today.
+* Should companies be forced to tell the public when they have been attacked?
+* Is paying a ransom ever the brave decision?
+* Who is best placed to make this choice: the victim, the police, or the lawmakers?
+
+# 9 r-ransom-9b | Five Weeks Without a Car
+A modern car factory keeps almost nothing in stock. Seats arrive a few hours before they are bolted in, in the right color and the right order, and the driver who brings them may be asked to come back in the afternoon. It is a marvel of efficiency, and it rests on the assumption that tomorrow will look a great deal like today.
+At the end of August 2025, Jaguar Land Rover discovered intruders in its network and shut its systems down. Production came to a halt in Britain and at plants abroad, and it did not begin to recover until October. One independent estimate later put the damage to the British economy at almost two billion pounds, which would make it the most expensive cyberattack the country had ever seen.
+The carmaker itself was large enough to survive. The story worth following took place farther down the chain, among firms few drivers have heard of, whose entire business consists of supplying one kind of clip, hose, or bracket. They hadn't been hacked. Their computers were in perfect order. They simply had no orders, and the smallest of them had cash for a couple of weeks.
+In September, the government stepped in to guarantee a loan of up to one and a half billion pounds, meant to help the company pay its suppliers. Critics wondered what lesson other giants would draw from this. Why buy insurance if you are too important to fail?
+We usually picture security as a wall around a building. This affair suggests a different image, that of climbers on a rope. It is hardly a comfort to the last one in line that his own boots were excellent. Perhaps the question a company should ask is not only how well it is protected, but who falls if it slips.
+= in stock | phr | ɪn stɑːk | available, kept in a store or warehouse | stokta | We don't have that size in stock.
+= assumption | n | əˈsʌmpʃən | something you accept as true without proof | varsayım | The whole plan is based on a wrong assumption.
+= intruder | n | ɪnˈtruːdər | someone who enters a place without permission | davetsiz giren, saldırgan | The dog barked at the intruder.
+= come to a halt | phr | kʌm tuː ə hɔːlt | to stop completely | durma noktasına gelmek | Traffic came to a halt after the accident.
+= guarantee | v | ˌɡærənˈtiː | to promise to pay or to make sure that something happens | garanti etmek, kefil olmak | Can you guarantee the quality?
+= supplier | n | səˈplaɪər | a company that provides goods | tedarikçi | We changed our coffee supplier last month.
+? Why was the factory so vulnerable to an interruption?
+? Why did firms that had not been hacked suffer the most?
+? What does the image of climbers on a rope express?
+! What would happen in your household if deliveries stopped for five weeks?
+! Tell the story of a time when someone else's problem became your problem.
+! Imagine you own a tiny company that makes one kind of clip. How do you protect yourself?
+! Do you like to keep extra supplies at home, or do you buy things when you need them?
+* Agree or disagree: governments should not rescue large companies.
+* What do we lose when everything is organized as efficiently as possible?
+* Should a giant company be responsible for the survival of its smallest suppliers?
+* Which industry in your country is "too important to fail"?
+
+# 10 | What Are You Worth?
+When Cilician pirates seized the young Julius Caesar and set his ransom at twenty talents of silver, he laughed at them. They evidently had no idea whom they had caught. He was worth fifty at the very least, and he insisted that they ask for it.
+Plutarch tells the story with relish. For thirty-eight days, the prisoner treated his captors as a bodyguard, sent word that they should be quiet when he wanted to sleep, and read them his poems, calling them barbarians to their faces if the applause was thin. He also mentioned, in the friendliest way, that he would have them crucified. They thought him delightful. Once the money had come, he hired some ships, returned, and kept his promise.
+One may admire this or not. What has stayed with me is the matter of the price. There are few experiences more intimate than learning what one would fetch, and few, I imagine, more mortifying than finding the figure low. The pirates had made an estimate of him. He corrected it upward, at his friends' expense, because he couldn't endure being thought cheap.
+Their successors rarely make such errors. The gang that breaks into a company today will have read the accounts, and quite possibly the insurance policy, before naming a sum. It is always painful and always just affordable. It has occurred to me that nobody else ever studies us so attentively. Our employers have only a rough notion of our value, our families are biased, and we ourselves swing between fifty talents and five.
+There's a melancholy comedy in all this. We spend our lives longing for someone to see precisely what we're worth, and when at last it happens, it turns out to be a burglar. Caesar, at least, had the wit to negotiate in the wrong direction.
+= seize | v | siːz | to take someone or something by force | ele geçirmek, yakalamak | Pirates tried to seize the ship.
+= relish | n | ˈrelɪʃ | great enjoyment | büyük zevk, keyif | He described the meal with relish.
+= mortifying | adj | ˈmɔːrtɪfaɪɪŋ | extremely embarrassing | utançtan yerin dibine geçiren | It was mortifying to forget his name.
+= endure | v | ɪnˈdʊr | to suffer something patiently | katlanmak | She could not endure the silence.
+= biased | adj | ˈbaɪəst | unfairly preferring one side | taraflı | Of course I like his songs, but I am biased.
+= notion | n | ˈnoʊʃən | an idea or an understanding | fikir, kavram | He has no notion of time.
+? Why did Caesar ask the pirates to raise his ransom?
+? How do modern criminals decide what to demand?
+? What does the writer find sad and funny at the same time?
+! Imagine you are captured by pirates. How do you spend the thirty-eight days?
+! Tell the story of a time when someone underestimated you.
+! Who, apart from your family, knows best what you are capable of?
+! When you talk about salary or price, do you aim too high or too low?
+* Agree or disagree: people treat you according to the price you put on yourself.
+* Is Caesar's behavior admirable, arrogant, or both?
+* Can the value of a person's work ever be measured fairly?
+* Why does it hurt so much to be thought cheap?
+
+# 10 r-ransom-10b | The Virtue of Paper
+It is not fashionable to praise paper. It is slow, it is heavy, it turns yellow, and it can't be searched except by the melancholy method of reading it. For thirty years, every improvement in office life has consisted of its removal. And yet, whenever the lights go out in some great institution, and the screens display nothing but a demand for money, somebody goes down to the basement and comes back with a box of forms, and for a few weeks, civilization is carried on in blue ink.
+Paper has never needed to be restarted. It has no password to forget. It cannot be altered from another continent at three in the morning, or rather it can only be altered by someone who comes in person, with a key, and leaves footprints. To steal a million files on paper, one would require a fleet of trucks and a remarkable degree of inattention on the part of the neighbors.
+Its enemies are the ancient ones, fire and flood and mice. They are destructive enough, but they work locally. No fire in Alexandria ever consumed the books of Athens on the same afternoon.
+I would not exchange my doctor's database for a filing cabinet, and I notice that those who sing the praises of the handwritten record have seldom tried to read one written by a surgeon. What I'd defend is not the material but the principle for which it happens to stand. A society ought to be able to do its most important things badly. It should know, somewhere in its muscles, how to admit a patient, count a vote, or land an aircraft with the best equipment missing.
+We call this redundancy, as though it were a fault. It's the oldest form of wisdom, and it is generally kept in a box in the basement, under the Christmas decorations, by someone about to retire.
+= alter | v | ˈɔːltər | to change something | değiştirmek | You cannot alter the past.
+= consume | v | kənˈsuːm | to destroy completely, or to use up | yakıp yok etmek, tüketmek | The fire began to consume the old barn.
+= seldom | adv | ˈseldəm | not often | nadiren | We seldom eat out on weekdays.
+= happen to | phr | ˈhæpən tuː | to do or be something by chance | tesadüfen … olmak | I happen to know the owner.
+= redundancy | n | rɪˈdʌndənsi | having extra parts or systems in case one fails | yedeklilik | The plane has redundancy in every system.
+= retire | v | rɪˈtaɪər | to stop working because of age | emekli olmak | My father wants to retire next year.
+? Why is it difficult to steal a million paper files?
+? How do the enemies of paper differ from digital threats?
+? What principle does the writer defend?
+! What do you still prefer to do on paper, and why?
+! Tell the story of the oldest document or letter in your family.
+! Your phone stops working for a month. Which three things do you write down first?
+! Who in your workplace knows how things were done before computers?
+* Agree or disagree: a society should be able to do its most important things badly.
+* Should people vote on paper or on a screen?
+* What knowledge disappears when experienced people retire?
+* Is progress possible without forgetting older skills?
