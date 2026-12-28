@@ -10,8 +10,8 @@ Parmentier is buried in Paris, in a big, quiet cemetery. Other people get flower
 = hungry | adj | ˈhʌŋɡri | wanting food | aç | The children are hungry.
 = prisoner | n | ˈprɪzənər | a person who is not free to leave a place | tutsak, mahkûm | The prisoners could not go home.
 = plant | v | plænt | to put seeds or plants in the ground | dikmek, ekmek | We planted tomatoes in the garden.
-= curious | adj | ˈkjʊriəs | wanting to know something | meraklı | Children are curious about everything.
-= valuable | adj | ˈvæljəbəl | worth a lot | değerli | This old book is very valuable.
+= at once | phr | ət ˈwʌns | immediately, without waiting | hemen, derhâl | I knew his voice at once.
+= cemetery | n | ˈseməteri | a place where dead people are buried | mezarlık | There are old trees and quiet paths in the cemetery.
 ? Why did people in France not eat potatoes?
 ? What was the trick?
 ? What do visitors leave on Parmentier's stone?
@@ -154,7 +154,7 @@ And in the schools, the children will wonder how we could have failed to see wha
 = petal | n | ˈpetəl | one of the colored parts of a flower | taç yaprağı | The petals fell on the table.
 = attendant | n | əˈtendənt | a person whose job is to help visitors | görevli, (hamamda) tellak | The parking attendant waved us in.
 = in vain | phr | ɪn veɪn | without success | boş yere, nafile | They searched in vain for the key.
-= coin | v | kɔɪn | to invent a new word or phrase | (sözcük) türetmek | He coined a word for it.
+= chronicle | n | ˈkrɑːnɪkl | a written record of events in the order in which they happened | vakayiname, kronik | The chronicle devotes one line to the war and three pages to the wedding.
 = trifle | n | ˈtraɪfəl | something of little importance | önemsiz şey, ufak tefek şey | They quarreled over a trifle.
 ? What were the parties of that time like?
 ? How did the age come to an end?

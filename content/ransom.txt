@@ -11,7 +11,7 @@ A hospital has special machines for the heart, the lungs, and the brain. In thos
 = corridor | n | ˈkɔːrɪdər | a long hall with rooms on both sides | koridor | The nurse walked down the corridor.
 = refuse | v | rɪˈfjuːz | to say no to something | reddetmek | They refuse to talk about it.
 = for free | phr | fɔːr friː | without paying any money | bedava | Children can enter the museum for free.
-= repair | v | rɪˈper | to make something work again | onarmak | Can you repair this old radio?
+= surprising | adj | sərˈpraɪzɪŋ | not expected | şaşırtıcı | It is surprising how quickly people forget.
 ? Why did the hospitals turn off their computers?
 ? What surprising thing did the criminals do?
 ? How did the problem begin?
@@ -34,7 +34,7 @@ It is a kind answer to a hard question. A company with 700 people should not dep
 = carry | v | ˈkæri | to take something from one place to another | taşımak | Can you carry this bag for me?
 = guess | v | ɡes | to give an answer without being sure | tahmin etmek | Can you guess how old she is?
 = insurance | n | ɪnˈʃʊrəns | money you pay regularly so that you are protected if something bad happens | sigorta | Our insurance paid for the new window.
-= depend on | pv | dɪˈpend ɑːn | to need something in order to exist or work | bağlı olmak | Small towns depend on tourism.
+= usual | adj | ˈjuːʒuəl | done or happening most of the time | her zamanki, alışılmış | We met at the usual place.
 = nail | n | neɪl | a thin piece of metal that holds things together | çivi | Hang the picture on this nail.
 ? How did the criminals probably get into the computers?
 ? Why was it so difficult to work without computers?
@@ -73,7 +73,7 @@ Most people in the business are honest and were furious. But the case brought ou
 * Is it better to negotiate with a very emotional person or a very cold one?
 
 # 8 | The Computer in Ghana
-On June 27, 2017, screens at the headquarters of the shipping company Maersk went black one after another. People ran down the hallways shouting to colleagues to turn off their machines. It was already too late. A piece of harmful software, aimed at Ukraine, had got out of control and spread around the world in hours. Maersk moves close to a fifth of the world's containers, and now it couldn't tell what was in them. Trucks lined up for miles outside its ports. Some 45,000 computers and 4,000 servers had to be set up again from scratch.
+On June 27, 2017, screens at the headquarters of the shipping company Maersk went black one after another. People ran down the hallways shouting to colleagues to turn off their machines. It was already too late. A piece of harmful software, aimed at Ukraine, had gotten out of control and spread around the world in hours. Maersk moves close to a fifth of the world's containers, and now it couldn't tell what was in them. Trucks lined up for miles outside its ports. Some 45,000 computers and 4,000 servers had to be set up again from scratch.
 There was one problem that no amount of money could sort out. The company's network relied on about 150 special servers that work as its address book and its key ring. Each one kept a copy of all the others. It seemed a clever system, since at least one would always survive. Nobody had planned for losing all of them in the same morning.
 Then somebody got through to the office in Ghana. A power cut had knocked the local server offline just before the attack. The whole memory of a global company was sitting there, safe and sound, because the lights had gone out.
 The connection was too slow to send it over the internet, and nobody in the office had a British visa. So they set up a relay. An employee flew to Nigeria and met a colleague at the airport, who carried the small, priceless disk on to London.
@@ -107,7 +107,7 @@ What makes the question so hard is that both sides are right, only at different 
 = in the long run | phr | ɪn ðə lɔːŋ rʌn | over a long period of time | uzun vadede | Good shoes are cheaper in the long run.
 = bargain | n | ˈbɑːrɡən | a good deal; an agreement | kelepir; pazarlık | This coat was a real bargain.
 = postpone | v | poʊstˈpoʊn | to move something to a later time | ertelemek | We had to postpone the wedding.
-= merely | adv | ˈmɪrli | only, and nothing more | yalnızca | It was merely a suggestion.
+= go underground | phr | ˌɡoʊ ˌʌndərˈɡraʊnd | to continue in secret after being forbidden | yer altına inmek, gizlice sürmek | When the bars were closed, the parties simply went underground.
 ? Who would be affected by the British ban, and how?
 ? What are two arguments against such a ban?
 ? What does the writer mean by "how far back to stand"?

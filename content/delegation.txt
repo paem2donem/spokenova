@@ -6,9 +6,9 @@ An old man was sitting on a bench in the hall. He had a small bag and a wet coat
 "Big day?" he asked. "Very big," she said. "Everything must be perfect." He looked through the open door at the table. "Your flowers are beautiful," he said, "but they are too tall. People will not see each other's faces." He was right. Together, they cut the flowers and put them in small glasses.
 At ten, five black cars arrived. An ambassador jumped out of the first one, and his face was white. "We lost him!" he said. "He was not at the hotel. He likes to walk." Then he looked past Elif and stopped. "Good morning, Minister."
 The old man stood up and gave Elif his empty glass. "I have had many welcomes," he said. "This was the best one. You gave it before you knew my name."
-= nervous | adj | ˈnɜːrvəs | worried about something that is going to happen | gergin, heyecanlı | I am always nervous before a visit.
+= ambassador | n | æmˈbæsədər | a person who speaks for their country in another country | büyükelçi | The ambassador speaks four languages.
 = bench | n | bentʃ | a long seat for two or more people | bank | We sat on a bench in the park.
-= perfect | adj | ˈpɜːrfɪkt | with nothing wrong | kusursuz | Your English is not perfect, but it is good.
+= faraway | adj | ˌfɑːrəˈweɪ | a long way from here | uzak | She likes stories about faraway places.
 = tall | adj | tɔːl | high | uzun (boylu), yüksek | The trees here are very tall.
 = empty | adj | ˈempti | with nothing inside | boş | The bottle is empty.
 = welcome | n | ˈwelkəm | the way you greet a person who arrives | karşılama | They gave us a warm welcome.
@@ -18,7 +18,7 @@ The old man stood up and gave Elif his empty glass. "I have had many welcomes," 
 ! An old man is sitting in your office. What do you say to him?
 ! Tell the story of a time when you did not know who somebody really was.
 ! Imagine you are the ambassador, and your minister is lost. What do you do?
-! What makes you feel welcome in a new place?
+! When did a stranger last make you feel welcome?
 * Agree or disagree: we should treat everybody like an important guest.
 * What is more important, a perfect table or a friendly face?
 * Should important people sometimes travel without helpers?
@@ -80,7 +80,7 @@ So when you put together a program for foreign guests, don't leave time to luck.
 = complain | v | kəmˈpleɪn | to say that you are not happy about something | şikâyet etmek | The guests complained about the noise.
 = apologize | v | əˈpɑːlədʒaɪz | to say sorry | özür dilemek | He apologized for the delay.
 = strict | adj | strɪkt | making sure that rules are followed | katı, sıkı | Our teacher was very strict.
-= put together | pv | pʊt təˈɡeðər | to make something by collecting the parts | hazırlamak, bir araya getirmek | She put together a list of hotels.
+= live by | pv | ˈlɪv baɪ | to follow a rule or an idea in everything you do | …-e göre yaşamak | That's a nice sentence, but it's a hard one to live by.
 = build in | pv | bɪld ɪn | to include something in a plan from the start | (plana) dahil etmek | Build in some time for coffee.
 = take personally | phr | teɪk ˈpɜːrsənəli | to feel hurt because you think something is about you | üstüne alınmak | Don't take it personally. He's like that with everybody.
 ? Why did the train company apologize?
@@ -120,14 +120,14 @@ For anyone who receives guests, there's a practical lesson in this. Say in good 
 
 # 9 r-delegation-9b | How to Show Someone Your City
 Most city tours fail for the same reason. The host loves the place and therefore wants to show all of it. By four in the afternoon, the guests have seen eleven monuments, and what they remember is the bus. The first rule is painful: leave out half. Nobody has ever gone home complaining about the palace they didn't see, and it gives you something to say at the airport. "Next time, I'll show you the palace."
-The second rule is to be careful with numbers. That a dome is thirty-one meters across is forgotten before you reach the door. That the architect was past eighty when he finished it, and that he's said to have called everything before it the work of an apprentice, will be told at dinner tables on another continent. People don't take home facts. They take home people.
+The second rule is to be careful with numbers. That a dome is thirty-one meters across is forgotten before you reach the door. That the architect was past eighty when he finished it, and that he's said to have called his two earlier masterpieces the work of an apprentice and of a journeyman, will be told at dinner tables on another continent. People don't take home facts. They take home people.
 Third, give them something to do with their hands or their mouths. Let them buy bread in a language they don't speak. Take the ferry instead of the car, even though it's slower, or rather because it is. A guest who has thrown a piece of simit to a seagull has done something in your city. All the others have merely looked at it.
 Finally, and this is the hardest part, stop talking. There's a moment on every tour, usually toward evening, when the light turns golden and everyone falls silent. The beginner is alarmed and quickly adds something about the Byzantine era. The master looks at the water.
 Afterward, it isn't the guide they'll praise. They'll say, "What a beautiful city," and they'll believe that they discovered it themselves. If that annoys you, you're in the wrong profession. If it makes you happy, start again tomorrow, at nine, with the next bus.
 = therefore | adv | ˈðerfɔːr | for that reason | bu yüzden, dolayısıyla | He was ill and therefore stayed at home.
 = dome | n | doʊm | a round roof | kubbe | The dome was covered with gold.
 = apprentice | n | əˈprentɪs | a person who is learning a trade from a master | çırak | He started as an apprentice at fourteen.
-= merely | adv | ˈmɪrli | only, and nothing more | yalnızca, sadece | I was merely asking.
+= fall silent | phr | ˌfɔːl ˈsaɪlənt | to stop talking or making a sound | susmak, sessizliğe bürünmek | The whole table fell silent when she walked in.
 = alarmed | adj | əˈlɑːrmd | worried or frightened | telaşlanmış, endişelenmiş | Don't be alarmed. It's only the wind.
 = praise | v | preɪz | to say that someone or something is good | övmek | Everybody praised the cook.
 ? Why do most city tours fail?

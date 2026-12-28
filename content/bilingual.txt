@@ -8,7 +8,7 @@ How did she do it? She did not believe in talent. She read books that she really
 A bad doctor is dangerous, and a bad violin player is terrible to listen to. But a language, she said, is useful even when you speak it badly. You can still ask for bread, and you can still make a friend.
 = chemistry | n | ˈkemɪstri | the science of what things are made of | kimya | Chemistry was my favorite subject.
 = novel | n | ˈnɑːvl | a long story in a book | roman | I am reading a novel about the sea.
-= guess | v | ɡes | to give an answer when you are not sure | tahmin etmek | Guess how old she is!
+= go on | pv | ɡoʊ ˈɑːn | to continue doing something | devam etmek | I made a mistake, but I smiled and went on.
 = cellar | n | ˈselər | a room under a house | bodrum, kiler | They keep the potatoes in the cellar.
 = interpreter | n | ɪnˈtɜːrprətər | a person who says in one language what somebody says in another | sözlü çevirmen | The interpreter sat behind the president.
 = talent | n | ˈtælənt | something that you can do well without learning it | yetenek | He has a talent for music.
@@ -55,9 +55,9 @@ Do we have two personalities, then? I don't think so. A language is more like a 
 There's a simpler reason, too. In a foreign language, we don't say what we want; we say what we can. By the time you've put together a good answer, the conversation has moved on. So you smile and nod, and people take you for a shy person.
 But rooms can be refurnished. Elif started watching comedy shows in English, stole a few lines, and tried them out at work. The first ones fell flat. Last month, she interrupted her boss, exaggerated wildly, and got the last word. She called me right afterward. I've never heard anyone so proud of being rude.
 = prove your point | phr | pruːv jər pɔɪnt | to show that you are right | haklılığını göstermek | You've proved your point, so please stop shouting.
-= look into | pv | lʊk ˈɪntuː | to try to find out the facts about something | araştırmak | The police are looking into the accident.
+= slam | v | slæm | to shut with a loud noise | çarparak kapatmak, çarpmak | He left the room and slammed the door.
 = pick up | pv | pɪk ʌp | to learn something without lessons | (dil, alışkanlık) kapmak | He picked up some Spanish on vacation.
-= put together | pv | pʊt təˈɡeðər | to create something from different parts | oluşturmak, bir araya getirmek | We put together a short presentation.
+= get the last word | phr | ˌɡet ðə ˌlæst ˈwɜːrd | to say the thing that ends an argument | son sözü söylemek | In our family, my grandmother always gets the last word.
 = take for | pv | teɪk fɔːr | to believe by mistake that somebody is something | sanmak | People often take me for a doctor.
 = fall flat | phr | fɔːl flæt | (of a joke) to fail to make people laugh | (espri) tutmamak | His joke about the boss fell flat.
 ? How is Elif different in English?
@@ -101,7 +101,7 @@ You put in an earphone, the man across the table says something in Japanese, and
 There's no point in pretending that nothing has changed. If all you want is to find the platform, order the fish, or understand the contract, the machine will do nicely. A good deal of what used to be called "knowing English" was really just access, and access is now cheap.
 But the voice in your ear is always slightly late. You laugh when everyone else has finished laughing. A conversation isn't an exchange of messages; it's a kind of dance, and nobody has ever learned to dance by being told, half a second later, where the other person's feet had been. And then there's the effort. When someone struggles along in your language, getting half the endings wrong, they're paying you a compliment that no device can deliver.
 Interpreters, who are admittedly biased, make another point. The most useful thing they do isn't translating at all. It's noticing that "we'll consider it" meant no. A machine that turns those words into flawless English may leave you worse off, since now you're sure that you've understood.
-So by all means, buy the earphones, and let them get you to the hotel. But notice when you'd want to take them out: at a wedding, beside a hospital bed, on the evening when you realize that you rather like this person. I doubt that anyone has ever fallen in love with a delay of half a second. But I'm told the next update is on its way.
+So by all means, buy the earphones, and let them get you to the hotel. But notice when you'd want to take them out: at a wedding, beside a hospital bed, on the evening when you realize that you rather like this person. I don't believe that anyone has ever fallen in love with a delay of half a second. The next update, no doubt, is already on its way.
 = cope with | pv | koʊp wɪð | to deal successfully with something difficult | ile başa çıkmak | How do you cope with the noise?
 = suggest itself | phr | səˈdʒest ɪtˈself | (of an idea) to come to mind easily | kendiliğinden akla gelmek | No better solution suggested itself.
 = struggle along | pv | ˈstrʌɡl əˈlɔːŋ | to continue with difficulty | zar zor idare etmek | We struggled along with one old printer.

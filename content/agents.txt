@@ -58,7 +58,7 @@ None of this is really new. It is what good managers have always done and what t
 = leave out | pv | liːv aʊt | to not include something | atlamak, dışarıda bırakmak | Don't leave out the address.
 = fill in the gaps | phr | fɪl ɪn ðə ɡæps | to add what is missing | boşlukları doldurmak | He told half the story, and I had to fill in the gaps.
 = come up with | pv | kʌm ʌp wɪð | to think of an idea or a plan | (fikir) bulmak | We need to come up with a better name.
-= assume | v | əˈsuːm | to think something is true without checking | varsaymak | I assume that you have met before.
+= intern | n | ˈɪntɜːrn | a student or a beginner who works somewhere to learn the job | stajyer | The new intern asked better questions than any of us.
 = side effect | n | saɪd ɪˈfekt | an extra result that was not planned | yan etki | Better sleep was a pleasant side effect of the walks.
 ? What does the agent do when important information is missing?
 ? What should an agent do before it sends or deletes something?

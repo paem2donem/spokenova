@@ -9,9 +9,9 @@ We often imagine the internet as something in the sky. It is not. It lies in the
 = dig | v | dɪɡ | to make a hole in the ground | kazmak | We have to dig a hole for the tree.
 = copper | n | ˈkɑːpər | a red-brown metal that is used in wires | bakır | This old pot is made of copper.
 = cable | n | ˈkeɪbəl | a thick wire that carries electricity or information | kablo | Be careful, there is a cable on the floor.
-= village | n | ˈvɪlɪdʒ | a very small town | köy | She was born in a mountain village.
+= next door | adv | ˌnekst ˈdɔːr | in the house, room, or country beside this one | yan tarafta, bitişikte | The family next door has a very loud parrot.
 = damage | v | ˈdæmɪdʒ | to hurt or break something | zarar vermek | The storm did not damage the house.
-= silence | n | ˈsaɪləns | a time when there is no sound | sessizlik | I love the silence after snow.
+= journalist | n | ˈdʒɜːrnəlɪst | a person who writes or reports the news | gazeteci | A journalist called her the next morning.
 ? What was the woman looking for?
 ? Why did many people find the story strange?
 ? What does the writer say about where the internet lies?
@@ -105,8 +105,8 @@ One hears that a few employees had disobeyed the instructions and kept private c
 = locate | v | ˈloʊkeɪt | to find the exact position of something | yerini belirlemek | They could not locate the missing boat.
 = civil servant | n | ˈsɪvəl ˈsɜːrvənt | a person who works for the government | devlet memuru | My neighbor is a retired civil servant.
 = take your chances | phr | teɪk jʊr ˈtʃænsɪz | to accept a risk and hope for the best | şansına güvenmek, riske girmek | There was no umbrella, so I decided to take my chances.
-= vague | adj | veɪɡ | not clear or exact | belirsiz, muğlak | I have only a vague memory of that day.
-= presumably | adv | prɪˈzuːməbli | probably | muhtemelen, herhâlde | She is not here, so she has presumably gone home.
+= immortality | n | ˌɪmɔːrˈtæləti | the state of living or lasting forever | ölümsüzlük | Few writers achieve immortality, and most don't live to enjoy it.
+= disobey | v | ˌdɪsəˈbeɪ | to refuse to do what you've been told to do | (emre, kurala) uymamak | He'd never disobeyed an order in his life.
 ? What started the fire, and what were its effects?
 ? Why was there no copy of the shared documents?
 ? What does the writer dislike about the word "cloud"?

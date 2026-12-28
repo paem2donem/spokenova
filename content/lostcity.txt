@@ -7,7 +7,7 @@ It goes down about eighty-five meters, floor after floor. There were kitchens, b
 For a long time, many villages used these rooms. Then they were forgotten. People cooked, slept, and got married upstairs, and nobody knew what was under the kitchen floor.
 Today, thousands of tourists walk through the city. Archaeologists have found many things down there. But nobody has ever said a word about the chickens.
 = disappear | v | ˌdɪsəˈpɪr | to go away so that nobody can see you | ortadan kaybolmak | My glasses have disappeared again.
-= tunnel | n | ˈtʌnəl | a long way under the ground | tünel | The train went through a tunnel.
+= archaeologist | n | ˌɑːrkiˈɑːlədʒɪst | a person who finds and studies very old things | arkeolog | The archaeologist cleaned the bowl with a small brush.
 = well | n | wel | a deep hole with water in it | kuyu | They got their water from a well.
 = fresh | adj | freʃ | clean and new | temiz, taze | Open the window. I need fresh air.
 = rock | n | rɑːk | the hard part of the ground, stone | kaya | They cut the rooms out of the rock.
@@ -30,11 +30,11 @@ They were afraid at first. But there was no ghost. Under their field stood an ar
 The soldiers were once very colorful, in red, green, and purple. But when they came out into the dry air, the paint curled up in seconds. After four minutes, it fell off. The archaeologists could only stand there and watch.
 They learned a hard lesson. The emperor's own grave is not far away, under a green hill. Everybody knows where it is. Perhaps the most wonderful things in the world are in there. And nobody has opened it. The archaeologists say, "We are not good enough yet. Let's wait."
 They have the key to the greatest secret in China, and for fifty years, they have kept it in their pocket. Finding something is luck. Waiting is much harder.
-= dig | v | dɪɡ | to make a hole in the ground | kazmak | The dog is digging in the garden.
+= emperor | n | ˈempərər | the ruler of a group of countries | imparator | The emperor wanted to live forever.
 = clay | n | kleɪ | heavy earth used for making pots | kil | She makes cups out of clay.
 = ghost | n | ɡoʊst | the spirit of a dead person | hayalet | My little brother is afraid of ghosts.
 = guard | v | ɡɑːrd | to keep somebody or something safe | korumak, nöbet tutmak | Two men guard the door.
-= grave | n | ɡreɪv | the place where a dead person lies | mezar | There were flowers on the grave.
+= colorful | adj | ˈkʌlərfl | full of bright colors | renkli, rengârenk | The market was noisy and colorful.
 = lesson | n | ˈlesən | something that you learn from an experience | ders | It was an expensive lesson.
 ? What were the farmers looking for, and what did they find?
 ? What happened to the colors?
@@ -54,7 +54,7 @@ He goes by the name of Ötzi, and hardly anybody has ever been examined so thoro
 We even know what he had for his last meal: wild goat, deer, and wheat. He must have felt safe, because he took his time over it.
 He wasn't safe. It took ten years before someone noticed a small shadow on an X-ray. There was an arrowhead in his shoulder. Someone had shot him from behind. Whoever it was left the copper axe lying next to him, although it was worth a fortune. So it wasn't about money. Who did it, and why? A rival? A neighbor? His own family? The trail is cold, in every sense, and nobody is going to confess.
 Still, think how much we've found out about this man: his lunch, his knees, his fear, his haircut. Then try to tell me the color of your great-grandfather's eyes.
-= assume | v | əˈsuːm | to think that something is true without proof | varsaymak, sanmak | I assumed you knew about it.
+= bald | adj | bɔːld | having little or no hair on your head | kel | My father was bald at thirty.
 = dawn on | pv | dɔːn ɑːn | to become clear to someone suddenly | kafasına dank etmek | It dawned on me that I was on the wrong train.
 = examine | v | ɪɡˈzæmɪn | to look at something carefully | incelemek, muayene etmek | The doctor examined my knee.
 = sore | adj | sɔːr | painful | ağrılı, acıyan | I have a sore throat.
@@ -83,7 +83,7 @@ What should we make of this man? He proved that you can believe in something aga
 = trench | n | trentʃ | a long narrow hole in the ground | hendek, kazı çukuru | They dug a deep trench.
 = come upon | pv | kʌm əˈpɑːn | to find something by chance | rastlamak | We came upon an old mill in the woods.
 = layer | n | ˈleɪər | an amount of something that lies over or under another | katman | There was a thick layer of dust.
-= vanish | v | ˈvænɪʃ | to disappear suddenly | ortadan kaybolmak | The cat vanished into the dark.
+= treasure | n | ˈtreʒər | a collection of valuable things such as gold and jewels | hazine | They'd been looking for the treasure in the wrong garden.
 ? Why was Schliemann right, and where was he wrong?
 ? What happened to the treasure after 1873?
 ? What does the last sentence mean?

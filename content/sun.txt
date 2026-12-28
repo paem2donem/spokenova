@@ -6,9 +6,9 @@ It is a very small one: two solar panels, a little box, and a cable with a norma
 More than a million homes in Germany have something like this. The rule is simple: not more than 800 watts. That is enough for the fridge, the radio, and the internet while the sun is shining. After a few years, the panels have paid for themselves.
 Does it change the world? One balcony does not. But it has changed Mrs. Weber. She looks at the sky like a farmer now. She waits for the sun before she turns on the washing machine. She knows how much her old oven needs, and she is angry with it.
 Her neighbor across the street has panels, too. On clear mornings, the two women stand on their balconies with their coffee and call out their numbers. Mrs. Weber usually wins. Her neighbor has a tree.
-= balcony | n | ˈbælkəni | a small place outside a window, high above the street | balkon | They have breakfast on the balcony.
+= grandson | n | ˈɡrænsʌn | the son of your son or daughter | erkek torun | Her grandson fixed the radio in five minutes.
 = plug | n | plʌɡ | the part at the end of a cable that you put into the wall | fiş | This plug does not fit.
-= fridge | n | frɪdʒ | a machine that keeps food cold | buzdolabı | The milk is in the fridge.
+= shine | v | ʃaɪn | to give light | parlamak | The sun was shining, but it was still cold.
 = pay for itself | phr | peɪ fɔːr ɪtˈself | to save as much money as it cost | kendini amorti etmek | The new heater will pay for itself in five years.
 = oven | n | ˈʌvn | the part of a kitchen where you bake things | fırın | Take the bread out of the oven.
 = call out | pv | kɔːl aʊt | to say something in a loud voice | seslenmek | She called out my name.
@@ -171,17 +171,17 @@ What I take from him is more modest: a certain wariness of anyone, myself includ
 # 10 r-sun-10b | Thirty Years Away
 Fusion power, runs the old joke, is thirty years away and always will be. It was probably funny the first time, somewhere around 1960. The physicists who are still at it have heard it at every dinner party of their lives, and have developed a special smile for the occasion.
 The idea is irresistible. Take two kinds of hydrogen, heat them until they do what hydrogen does in the sun, and you have energy for longer than there will be anyone to use it, with no smoke and comparatively little waste. All you need is a temperature of a hundred million degrees and something to keep it in. That "all" has now occupied some of the best minds on earth for more than seventy years.
-Just after one o'clock in the morning on December 5, 2022, a laboratory in California fired 192 lasers at a capsule the size of a peppercorn, and for the first time, more energy came out of the reaction than the light had put in. The press announced a new dawn. The small print mentioned that the lasers had drawn about a hundred times as much from the wall. By 2025, the yield had almost tripled. Investors say "soon." Engineers say "well."
+Just after one o'clock in the morning on December 5, 2022, a laboratory in California fired 192 lasers at a capsule the size of a peppercorn, and for the first time, more energy came out of the reaction than the light had put in. The press announced a new dawn. The fine print mentioned that the lasers had drawn about a hundred times as much from the wall. By 2025, the yield had almost tripled. Investors say "soon." Engineers say "well."
 What moves me is the patience. It's a relay race whose first runners never learned whether anybody would finish, and who ran flat out all the same. We like to complain that no one thinks beyond the next quarter. But here they are. They wear badges and grumble about the parking.
 Will it come in time to help with the climate? Probably not, and we'd be fools to wait for it. I was reading about the lasers at my kitchen table one noon when I noticed the panels on the neighbor's roof. A fusion reactor has been in operation all along, at a sensible distance, and it delivers to the door. It isn't thirty years away. It's eight minutes.
 = at it | phr | æt ɪt | busy doing something | (bir işle) uğraşmakta | It's midnight, and they're still at it.
 = irresistible | adj | ˌɪrɪˈzɪstəbl | so attractive that you cannot say no | karşı konulmaz | The smell of fresh bread was irresistible.
-= small print | n | smɔːl prɪnt | the less visible part of a text that contains important details | ince yazılar, küçük punto | Always read the small print.
+= fine print | n | ˌfaɪn ˈprɪnt | the less visible part of a text that contains important details | küçük puntolu ayrıntılar | The discount was real, but so was the fine print.
 = yield | n | jiːld | the amount of something that is produced | verim, elde edilen miktar | The yield was twice as high as last year.
 = flat out | adv | flæt aʊt | as fast or as hard as possible | var gücüyle | We've been working flat out since May.
 = grumble | v | ˈɡrʌmbl | to complain in a quiet, bad-tempered way | söylenmek, homurdanmak | They grumbled about the coffee but drank it.
 ? Why has fusion been a dream for so long?
-? What happened in December 2022, and what did the small print say?
+? What happened in December 2022, and what did the fine print say?
 ? How should we understand the last two sentences?
 ! You're a fusion physicist at a dinner party. Somebody tells the joke. React.
 ! Tell the story of someone who has worked patiently on something for years.

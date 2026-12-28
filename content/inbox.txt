@@ -7,7 +7,7 @@ Today we type it all the time, but people do not agree about what it looks like.
 When Tomlinson showed his idea to a colleague, he asked him not to tell anyone. It was not really their job, and he did not want any trouble. Fortunately, somebody told.
 = message | n | ˈmesɪdʒ | words that you send to someone | mesaj | I got your message this morning.
 = keyboard | n | ˈkiːbɔːrd | the part of a computer with letters that you press | klavye | There is coffee on my keyboard.
-= sign | n | saɪn | a mark that has a meaning | işaret | What does this sign mean?
+= fortunately | adv | ˈfɔːrtʃənətli | used for saying that it is good that something happened | neyse ki, iyi ki | Fortunately, I had a second key.
 = agree | v | əˈɡriː | to have the same opinion | aynı fikirde olmak | We agree about the price.
 = snail | n | sneɪl | a small, slow animal with a round shell | salyangoz | A snail is eating my flowers.
 = tail | n | teɪl | the long part at the end of an animal's body | kuyruk | The dog moved its tail.
@@ -32,7 +32,7 @@ There is a small lesson here, and it is not only about email. When you see a fir
 = reply | v | rɪˈplaɪ | to answer | yanıtlamak | She never replies to my messages.
 = mistake | n | mɪˈsteɪk | something that is wrong | hata | I made a mistake in the address.
 = take off | pv | teɪk ɔːf | to remove something or someone | çıkarmak | Take your name off the door.
-= report | n | rɪˈpɔːrt | a text that gives information about something | rapor | I have to finish this report today.
+= click | v | klɪk | to press a button on a computer or a phone | tıklamak | Read it once more before you click "Send."
 = wood | n | wʊd | the material that trees are made of | odun, tahta | We need more wood for the fire.
 = helpful | adj | ˈhelpfəl | giving help | yardımcı, faydalı | Thank you, that was very helpful.
 ? What did the woman want to do?
@@ -172,7 +172,7 @@ In July 1863, Abraham Lincoln was as angry as he had ever been. General Meade ha
 One would give a good deal to know what he did in the next ten minutes. Looked out of the window, I imagine.
 What strikes me is that this was no draft. Drafts are meant to be improved. This letter was finished, measured, and devastating, and it had served its purpose by the time the ink was dry. There are letters whose real address is the writer. One has to hear what one thinks at full volume before one can judge how much of it the other person needs to know. Meade, as it happened, had lost nearly a quarter of his men and had already offered to resign. A week later, Lincoln told another general that he was profoundly grateful for what had been done, and would not criticize what hadn't.
 Our own equipment isn't built for this. Between the fury and its arrival, there used to lie an envelope, a stamp, and a walk to the corner, each of them a small opportunity for wisdom. Now there's a button, and it's right under your thumb.
-So by all means write it. Leave nothing out; enjoy the adjectives. But leave the line at the top empty, and get a night's sleep. In the morning, you will find a letter from somebody rather unpleasant who has got hold of your name. You needn't answer it.
+So by all means write it. Leave nothing out; enjoy the adjectives. But leave the line at the top empty, and get a night's sleep. In the morning, you will find a letter from somebody rather unpleasant who has gotten hold of your name. You needn't answer it.
 = slip away | pv | slɪp əˈweɪ | to leave quietly, without being stopped | sıvışmak, kaçıp gitmek | He slipped away before the speeches.
 = prolong | v | prəˈlɔːŋ | to make something last longer | uzatmak | Don't prolong the argument.
 = devastating | adj | ˈdevəsteɪtɪŋ | extremely damaging or shocking | yıkıcı | The news was devastating.

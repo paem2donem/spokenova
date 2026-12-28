@@ -59,7 +59,7 @@ And the student? For a long time, nobody knew who had made that call. At least t
 = strengthen | v | ˈstreŋθən | to make something stronger | güçlendirmek | This exercise will strengthen your back.
 = joint | n | dʒɔɪnt | a place where two parts are connected | ek yeri, birleşim | Water was coming through the joint.
 = speak up | pv | spiːk ʌp | to say openly what you think | sesini çıkarmak, açıkça söylemek | Someone has to speak up about this.
-= criticize | v | ˈkrɪtɪsaɪz | to say what is bad about someone or something | eleştirmek | It is easy to criticize other people.
+= keep quiet | phr | ˌkiːp ˈkwaɪət | to say nothing about something | susmak, ses çıkarmamak | He knew about the problem, but he kept quiet.
 ? What was unusual about the tower's legs?
 ? Why was the building in danger?
 ? Why has LeMessurier been both praised and criticized?
@@ -130,7 +130,7 @@ Perhaps that's the real novelty. For a century, we've put up buildings as though
 = vast | adj | væst | extremely large | çok büyük, engin | They own vast areas of land.
 = absorb | v | əbˈzɔːrb | to take something in | emmek | Trees absorb carbon from the air.
 = add up | pv | æd ʌp | to seem correct or reasonable | tutmak, akla yatmak | His story just doesn't add up.
-= tear down | pv | ter daʊn | to destroy a building | yıkmak | They want to tear down the old cinema.
+= tear down | pv | ter daʊn | to destroy a building | yıkmak | They want to tear down the old movie theater.
 = oblige | v | əˈblaɪdʒ | to make it necessary for someone to do something | mecbur etmek | The law obliges us to keep these records.
 ? Why are thick wooden beams safer in a fire than people expect?
 ? What advantages do timber buildings have?
@@ -174,7 +174,7 @@ The profession has a term for it, "vanity height," and has measured it with the 
 It's an old game. In 1929, two architects, former partners who were no longer on speaking terms, were racing each other for the New York record. One of them had a spire assembled in secret inside his own roof. He waited until his rival had finished and celebrated, and then he had it hoisted through the hole in about an hour and a half. The loser's building is still there, a little shorter and perfectly full of people.
 Before we smile, it might be as well to go home and look around. Most of us keep something up there. There's the third language on the résumé, in which we could at a pinch order soup. There are the Russians on the shelf, at eye level, uncut. A person's occupied height is usually a good deal less than the figure in the brochure.
 I used to find this sad. Lately, I've been less certain. The spire serves no purpose, and it's what you look for from the ferry. No one ever fell in love with a skyline on account of its floor space. What is objectionable isn't the empty top but the little plaque by the elevator that counts it in. When somebody asks how high you go, give them the last floor with a chair and a lamp. The rest they can see for themselves.
-= presumably | adv | prɪˈzuːməbli | probably, as one can suppose | muhtemelen, herhâlde | Presumably, he knows about the party.
+= spire | n | ˈspaɪər | the tall, pointed top of a building | (yapının tepesindeki) sivri kule, külah | You can see the spire from any street in the city.
 = forfeit | v | ˈfɔːrfɪt | to lose something because of a rule or mistake | (hakkını) kaybetmek | You will forfeit your place if you arrive late.
 = hoist | v | hɔɪst | to lift something heavy with ropes or machines | (vinçle) yukarı çekmek | It took six men to hoist the piano.
 = rival | n | ˈraɪvəl | a person or company you compete with | rakip | The two brothers became rivals.

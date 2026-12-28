@@ -98,7 +98,7 @@ Couldn't a computer do it? There are huge collections of finished sounds, and th
 # 9 | "Number, Please"
 The first telephone operators were teenage boys. They had been borrowed from the telegraph offices, and they turned out to be a catastrophe. They wrestled, they were rude to the customers, and they cut off conversations for fun. In 1878, a company in Boston hired a young woman with a soothing voice, Emma Nutt, and the customers were enchanted. Within a few decades, connecting calls was one of the most common jobs for young women in America.
 They sat elbow to elbow in long rows and asked, thousands of times a week, "Number, please?" In small towns, they did a good deal more than that. They knew where the doctor was having dinner and which two neighbors were no longer on speaking terms.
-Then came the dial. It was introduced city by city, often overnight, and with it, hundreds of jobs would vanish by morning. Two economists recently studied what happened next, and what they found was neither a disaster nor a fairy tale. The girls who would have gone to the switchboard found work elsewhere, in offices and restaurants. Their generation did not end up with fewer jobs. The price was paid by those who were already sitting there. Ten years on, they were more likely to be in poorly paid work, or in none.
+Then came the dial. It was introduced city by city, often overnight, and with it, hundreds of jobs would vanish by morning. Two economists have studied what happened next, and what they found was neither a disaster nor a fairy tale. The girls who would have gone to the switchboard found work elsewhere, in offices and restaurants. Their generation did not end up with fewer jobs. The price was paid by those who were already sitting there. Ten years on, they were more likely to be in poorly paid work, or in none.
 One ought to bear both halves in mind when somebody declares that technology has always created new jobs. It has. It just doesn't tend to offer them to the same people.
 One of the last places with hand-cranked telephones was a village in Maine called Bryant Pond. When the dial was due to arrive in 1983, many residents fought it. They had nothing against progress. They merely wanted to go on picking up the phone and being recognized.
 = catastrophe | n | kəˈtæstrəfi | a terrible event or a complete failure | felaket | The dinner was a catastrophe.
@@ -154,7 +154,7 @@ We ask whether work is well paid, whether it's secure, whether it's safe. Try an
 = pointless | adj | ˈpɔɪntləs | having no purpose | anlamsız, boşuna | It's pointless to argue with him.
 = touch a nerve | phr | tʌtʃ ə nɜːrv | to mention something that people feel strongly about | damarına basmak | Her question had touched a nerve.
 = by a wide margin | phr | baɪ ə waɪd ˈmɑːrdʒɪn | by a large amount | büyük farkla | Our team won by a wide margin.
-= toil | v | tɔɪl | to work very hard for a long time | didinmek, çok çalışmak | They toiled in the fields from dawn to dusk.
+= confession | n | kənˈfeʃn | an admission of something one would rather hide | itiraf | It was less an apology than a confession.
 ? What did Graeber claim, and what did later research show?
 ? In which respect was he right after all?
 ? What distinguishes the prisoners' wall from the heap of earth?

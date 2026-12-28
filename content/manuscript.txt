@@ -79,9 +79,9 @@ It didn't really happen like that. A newspaperman made it up. But the building w
 The truth is better than the legend. Murray had found out by letter, and he went to see him anyway. He kept coming back for years. The two old men with white beards walked up and down together and talked about words. In the dictionary, it says nothing about where the slips came from. It only says that they were right.
 = volunteer | n | ˌvɑːlənˈtɪr | a person who works without being paid | gönüllü | The museum is run by volunteers.
 = stand out | pv | stænd aʊt | to be easy to notice because you are better or different | öne çıkmak, dikkat çekmek | One student stood out from the rest.
-= come across | pv | kʌm əˈkrɔːs | to find something by chance | rastlamak | I came across this word in an old novel.
+= quotation | n | kwoʊˈteɪʃn | words taken from a book or a speech | alıntı | He ends every speech with a quotation from Rumi.
 = in person | phr | ɪn ˈpɜːrsən | by going somewhere yourself | bizzat, yüz yüze | I'd like to thank her in person.
-= make up | pv | meɪk ʌp | to invent a story or excuse | uydurmak | He made up the whole story.
+= slip | n | slɪp | a small piece of paper | küçük kâğıt, fiş | She wrote the address on a slip of paper.
 = innocent | adj | ˈɪnəsənt | having done nothing wrong | masum, suçsuz | They sent an innocent man to prison.
 ? What made Minor different from the other volunteers?
 ? What does the legend say, and what really happened?
@@ -122,7 +122,7 @@ And what did they say, those tablets that had kept their silence for three thous
 # 9 r-manuscript-9b | Two Men and a Stone
 When the Rosetta Stone was found in 1799, it looked like a gift to scholars. The same text was carved into it three times, and one of the versions was in Greek. All you had to do was compare. It took more than twenty years.
 Two men led the race, and it would be difficult to invent a better-matched pair. Thomas Young was an English doctor who had an opinion on everything, and usually the correct one. He explained how the eye works and showed that light behaves like a wave. In the summer of 1814, he took the hieroglyphs along on vacation as others take a detective novel. He recognized that some of the signs spelled out a king's name, made several other brilliant guesses, and moved on to the next subject.
-Jean-François Champollion had only one subject. As a boy, he had fallen in love with Egypt and never recovered. He had learned Coptic, the language of the Egyptian church, so thoroughly that he is said to have talked to himself in it. That was what made the difference. Behind the signs, he heard a voice. One day in 1822, according to family legend, he ran to his brother's office, shouted that he had got it, and fell to the floor in a faint.
+Jean-François Champollion had only one subject. As a boy, he had fallen in love with Egypt and never recovered. He had learned Coptic, the language of the Egyptian church, so thoroughly that he is said to have talked to himself in it. That was what made the difference. Behind the signs, he heard a voice. One day in 1822, according to family legend, he ran to his brother's office, shouted that he had it, and fell to the floor in a faint.
 For years, the English and the French quarreled over who deserved the credit. Both did. Young had shown that the lock could be opened. But it's one thing to solve a puzzle and another to want to know what it says.
 In 1828, Champollion finally saw the Nile. He walked through temples that had been silent for more than a thousand years, and he read the walls aloud. Young, by that time, was working on tables for an insurance company, and he was enjoying it very much.
 = compare | v | kəmˈper | to look for differences between things | karşılaştırmak | Compare the two pictures.
@@ -160,7 +160,7 @@ So if you're looking for the culprit, don't look for a face distorted by hatred.
 ? Why does the writer find this version more frightening?
 ! Speak as the "pleasant man" for one minute. Explain why it can wait.
 ! Tell the story of something that you lost because you put it off.
-! What have you got at the bottom of a closet or on an old disk?
+! What do you have at the bottom of a closet or on an old disk?
 ! You can save one author, one website, and one family recipe from being forgotten. Which ones?
 * Agree or disagree: neglect does more damage than hatred.
 * Should everything on the internet be preserved?

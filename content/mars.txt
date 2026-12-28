@@ -7,10 +7,10 @@ People loved the story. Many of them still believe that the lonely robot sings e
 That is a sensible answer. But think about that day for a moment. The robot was millions of kilometers from home, and no one there could hear it. Some busy people still made a song for it, because it was a birthday.
 It was perhaps the first party on Mars. It was a little sad, and it was very human.
 = clap | v | klæp | to hit your hands together to show that you like something | alkışlamak | People clap at the end of a show.
-= exactly | adv | ɪɡˈzæktli | with no difference at all | tam olarak | It is exactly nine o'clock.
+= planet | n | ˈplænɪt | a very large, round thing in space that moves around a star | gezegen | Earth is the only planet where we have found life.
 = engineer | n | ˌendʒɪˈnɪr | a person who plans and builds machines or bridges | mühendis | My aunt is an engineer.
 = lonely | adj | ˈloʊnli | sad because you are alone | yalnız | He felt lonely in the new city.
-= save | v | seɪv | to keep something and not use it | tasarruf etmek, saklamak | Turn off the light and save energy.
+= sensible | adj | ˈsensəbl | showing good, practical thinking | mantıklı, makul | It was a sensible plan, but nobody liked it.
 = human | adj | ˈhjuːmən | like a person, with feelings and mistakes | insana özgü, insani | It is human to make mistakes.
 ? How did the robot sing?
 ? What do many people believe, and why is it wrong?
@@ -79,10 +79,10 @@ To settle the question, scientists would need the rock in a proper laboratory. T
 In January 2026, that mission was dropped from the budget. It had become too expensive and too slow.
 So the tube is still up there, inside a robot, on a cold plain. It may hold the answer to one of the oldest questions we've ever asked, or it may hold a bit of dried mud. For thousands of years, people wondered where to look. Now we know exactly where it is. It even has a label. We just haven't worked out who's going to go and get it.
 = ancient | adj | ˈeɪnʃənt | very old | çok eski, kadim | They found an ancient coin in the field.
-= come up with | pv | kʌm ʌp wɪð | to think of an idea or answer | bulmak, akıl etmek | Can you come up with a better name?
+= underline | v | ˈʌndərlaɪn | to draw a line under a word; to show that something is important | altını çizmek | She underlined the date in red.
 = settle | v | ˈsetəl | to decide or end a question or argument | çözüme bağlamak | Let's settle this matter today.
 = seal | v | siːl | to close something tightly | sıkıca kapatmak, mühürlemek | Seal the envelope before you mail it.
-= pick up | pv | pɪk ʌp | to collect someone or something | almak, alıp getirmek | I'll pick up the kids at five.
+= budget | n | ˈbʌdʒɪt | a plan of how much money can be spent | bütçe | There's no money for a new roof in this year's budget.
 = drop | v | drɑːp | to stop doing or including something | vazgeçmek, çıkarmak | They had to drop the plan for lack of money.
 ? What was unusual about the rock?
 ? Why did the scientists underline the word "possible"?
@@ -90,7 +90,7 @@ So the tube is still up there, inside a robot, on a cold plain. It may hold the 
 ! What would change in your life if we found out tomorrow that there had been life on Mars?
 ! Tell the story of something important that got stuck because of money or paperwork.
 ! You have two minutes to persuade a politician to bring the tube back. Go ahead.
-! What have you started and never finished?
+! What are you still waiting to find out?
 * Agree or disagree: governments should solve the problems on Earth before they look for life elsewhere.
 * Is it wise to announce a discovery before it's certain?
 * Should countries compete or cooperate in space?

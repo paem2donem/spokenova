@@ -30,7 +30,7 @@ A few years ago, the German airline Lufthansa noticed that its passengers were d
 The scientists put people in an old plane on the ground. It never left the building, but the air inside was dry and thin, as it is high in the sky, and the seats were shaking a little. Then they served food and drinks. In normal air, people said that tomato juice smelled old. In the "sky," the same people found it fresh and sweet.
 On a plane, your nose is dry, and you cannot taste sugar and salt very well. The noise of the engines makes it worse. But one taste stays strong. It is called umami, and you find it in meat, cheese, mushrooms, and tomatoes.
 So the food on the plane is perhaps not as bad as you think. The cook did a good job. You left your tongue at the airport.
-= passenger | n | ˈpæsəndʒər | a person who travels in a car, bus, or plane | yolcu | Every passenger must wear a seat belt.
+= airline | n | ˈerlaɪn | a company that carries people by plane | hava yolu şirketi | The airline lost my suitcase again.
 = seriously | adv | ˈsɪriəsli | in a way that shows something is important | ciddiye alarak, ciddi biçimde | She takes her work very seriously.
 = serve | v | sɜːrv | to give someone food or drink | servis yapmak | They serve breakfast until ten.
 = shake | v | ʃeɪk | to move quickly from side to side | sallanmak, titremek | The windows shake when a truck passes.
@@ -80,7 +80,7 @@ With no engines, the plane came in without a sound. People looked up from their 
 The aircraft was patched up and went on flying for almost twenty-five years. In aviation, they still call it the Gimli Glider. It's probably the most expensive way ever found of teaching people to write the unit after the number.
 = run out of | pv | rʌn aʊt əv | to have no more of something | tükenmek, bitmek | We are about to run out of milk.
 = switch over | pv | swɪtʃ ˈoʊvər | to change from one system to another | geçiş yapmak | We are going to switch over to gas heating.
-= work out | pv | wɜːrk aʊt | to calculate or find an answer | hesaplamak, çözmek | Can you work out how much we owe?
+= glider | n | ˈɡlaɪdər | a light aircraft without an engine | planör | The glider circled over the hills without a sound.
 = a stroke of luck | phr | ə stroʊk əv lʌk | something good that happens by chance | şans eseri olan güzel şey | Finding this apartment was a stroke of luck.
 = give way | phr | ɡɪv weɪ | to break under pressure | çökmek, dayanamamak | The old bridge might give way.
 = patch up | pv | pætʃ ʌp | to repair something quickly or temporarily | yamamak, onarmak | He tried to patch up the roof before winter.
@@ -109,7 +109,7 @@ Pilots are now taught to use certain words early and without embarrassment. The 
 = soften | v | ˈsɔːfən | to make something less hard or severe | yumuşatmak | He tried to soften the bad news.
 = courtesy | n | ˈkɜːrtəsi | polite behavior | nezaket | He held the door open out of courtesy.
 ? Why did the plane run out of fuel?
-? How did the crew and the controllers understand the word "priority"?
+? What did the word "priority" mean to the crew, and what did it mean to the controllers?
 ? What does the writer say about politeness in ordinary life?
 ! Tell the story of a time when someone was too polite to tell you something important.
 ! Practice it with me: tell me clearly, but not rudely, that my plan is dangerous.

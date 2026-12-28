@@ -9,8 +9,8 @@ Does he love the old man, or does he love the fish? That is a fair question. But
 = stork | n | stɔːrk | a tall white bird with long red legs | leylek | A stork is standing on the roof.
 = nest | n | nest | the place where a bird lays its eggs | yuva | There are three eggs in the nest.
 = arrive | v | əˈraɪv | to get to a place | varmak, gelmek | The train arrives at six.
-= desert | n | ˈdezərt | a large, dry place with a lot of sand | çöl | It almost never rains in the desert.
-= village | n | ˈvɪlɪdʒ | a very small town in the country | köy | My grandparents live in a village.
+= fisherman | n | ˈfɪʃərmən | a man who catches fish as his job | balıkçı | The fisherman was home before breakfast.
+= anymore | adv | ˌeniˈmɔːr | (after "not") now, when it was different before | artık | She does not live here anymore.
 = fair | adj | fer | right and reasonable | haklı, makul | That is a fair price.
 ? How did the friendship begin?
 ? What does the bird do every August, and every spring?
@@ -148,7 +148,7 @@ They're white, weigh as much as a grown man, and live behind a high fence at an 
 This is what was done. From an ancient tooth and a still more ancient skull, the genome of the vanished animal was read. It was compared with that of the gray wolf. Of the countless differences, twenty were chosen, chiefly for size and coat, and written into the cells of gray wolves. The first pups were born in the fall of 2024; two more were presented in December 2026. One is named after a wolf in a television series, which tells you roughly what was being brought back.
 One can be pedantic about this, and I intend to be. An animal isn't a costume. A dire wolf was also what its mother had taught it and what it hunted, in an America that's just as extinct as it is. Put me in a toga, and you still won't have Rome.
 But pedantry has its embarrassments, too. If twenty changes are too few, would twenty thousand do? A species isn't something that one can hold up to the light. It's an agreement among tidy people, and it has always been frayed at the edges.
-What troubles me is less the wolf than the prefix. "De-extinction" suggests an undo button. Within days of the first announcement, a member of the American government was wondering aloud how much longer a list of endangered species would be needed. So I'd like to propose a modest rule: whoever wants to wake the dead must first show that they can keep the living. In a corner of North Carolina, there are still a few red wolves, a few dozen at most. They've no fence, no television series, and no investors. They're the real thing, which seems to be their problem.
+What troubles me is less the wolf than the prefix. "De-extinction" suggests an undo button. Within days of the first announcement, a member of the American government was wondering aloud how much longer a list of endangered species would be needed. So I'd like to propose a modest rule: whoever wants to wake the dead must first show that they can keep the living. In a corner of North Carolina, there are still a few red wolves, a few dozen at most. They have no fence, no television series, and no investors. They're the real thing, which seems to be their problem.
 = disclose | v | dɪsˈkloʊz | to make secret information known | açıklamak, ifşa etmek | The company refused to disclose the price.
 = vanished | adj | ˈvænɪʃt | no longer existing | yok olmuş | They were searching for a vanished city.
 = pedantic | adj | pəˈdæntɪk | too concerned with small details or rules | kılı kırk yaran, ukalaca titiz | I don't want to be pedantic, but it's "fewer," not "less."
@@ -168,7 +168,7 @@ What troubles me is less the wolf than the prefix. "De-extinction" suggests an u
 * Who should decide what a word means: experts, companies, or the public?
 
 # 10 r-storks-10b | The Last Two
-English has a word for the last living member of a species: endling. It was suggested in a scientific journal in the 1990s, and it sounds like something from a children's book, small and in need of a blanket. The northern white rhinoceros hasn't got one yet. It has got two.
+English has a word for the last living member of a species: endling. It was suggested in a scientific journal in the 1990s, and it sounds like something from a children's book, small and in need of a blanket. The northern white rhinoceros doesn't have one yet. It has two.
 Their names are Najin and Fatu, and they're mother and daughter. They live on a stretch of grass in Kenya, and they have more bodyguards than most ministers: men with rifles who walk beside them by day and stay up with them at night. The last male, an old gentleman called Sudan, was put to sleep in March 2018, when he could no longer stand. Photographers had traveled halfway around the world to kneel beside him. In 1960, when there were still some two thousand of them, nobody had knelt.
 It isn't quite the end, or else it's an end with a laboratory attached. Eggs are taken from Fatu and joined with the frozen sperm of males long dead. By the spring of 2026, there were thirty-nine embryos, and now and then one is entrusted to a cow of a related kind. So far, not one has been carried to term. It's brilliant, patient, faintly absurd work, and those who do it know the question that comes after every lecture: for that money, how many other animals might have been saved?
 Quite a few, had anybody wanted to save them. The money isn't being taken from the frogs. It was never going to the frogs. We don't open our wallets for a species. We open them for two faces with names.

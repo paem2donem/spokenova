@@ -5,7 +5,7 @@ In San Francisco, there is an office with about a hundred lava lamps on one wall
 When you buy something online, your computer and the store need a secret number that nobody can guess. This sounds easy, but computers are bad at surprises. They follow rules, and a clever thief can sometimes find the rule.
 So a company called Cloudflare had an idea. A camera takes pictures of the lamps all the time. The drops never move in the same way twice. The computer turns each picture into a long number, and it uses this number to make its secrets. Even the visitors help. When somebody walks past the camera, the picture changes a little.
 The company's other offices have their own ideas. In London, there are strange pendulums. They swing in a way that nobody can predict.
-We often think that order keeps us safe. But here, every day, a hundred lamps from the 1960s do an important job, and they do it by never knowing what they will do next.
+We often think that order keeps us safe. But here, every day, a hundred old-fashioned lamps do an important job, and they do it by never knowing what they will do next.
 = decoration | n | ˌdekəˈreɪʃən | something that you add to make a place look nice | süs | The only decoration in the room was a plant.
 = protect | v | prəˈtekt | to keep something safe | korumak | A helmet will protect your head.
 = secret | adj | ˈsiːkrət | known by only a few people | gizli | They have a secret garden behind the house.
@@ -56,9 +56,9 @@ It was a gift. With the original message in her hands, Mavis and her colleagues 
 Codes are designed by mathematicians, but they're used by people who are tired and want their lunch. Mavis didn't beat the machine. She understood the man who was supposed to be operating it.
 = nonsense | n | ˈnɑːnsens | words that have no meaning | anlamsız söz, saçmalık | The letter was complete nonsense.
 = go through | pv | ɡoʊ θruː | to examine something carefully | baştan sona incelemek | Let's go through the list once more.
-= make up | pv | meɪk ʌp | to invent a story or an idea | uydurmak | Did you make up that excuse?
+= scramble | v | ˈskræmbl | to mix up the order of something so that it makes no sense | karıştırmak, birbirine katmak | The letters were scrambled, so the word was hard to read.
 = over and over again | phr | ˈoʊvər ən ˈoʊvər əˈɡen | many times | tekrar tekrar | He watched the same film over and over again.
-= give away | pv | ɡɪv əˈweɪ | to let someone know a secret | (sırrı) ele vermek | Her smile might give away the surprise.
+= defeat | n | dɪˈfiːt | the loss of a battle, a game, or an election | yenilgi | It was the team's worst defeat in ten years.
 = supposed to | phr | səˈpoʊzd tuː | expected to do something because of a rule or a plan | -mesi gereken | You are supposed to knock first.
 ? What was strange about the Italian message?
 ? What weakness did the Enigma machine have?
@@ -176,9 +176,9 @@ I have come to think that this comedy contains the whole truth about secrets. Th
 So we speak in hints, and leave the drawer not quite closed, and are wounded when nobody pulls at it. The key is seldom far away. It is generally in plain view, on a nearby shelf, waiting for someone to ask.
 = candor | n | ˈkændər | the quality of being honest and open | açık sözlülük | I appreciate your candor.
 = delicate | adj | ˈdelɪkət | needing to be treated with care | hassas, nazik | Money is a delicate subject in this family.
-= toil | v | tɔɪl | to work very hard for a long time | didinmek, ter dökmek | They had to toil in the fields all summer.
+= shorthand | n | ˈʃɔːrthænd | a system of quick signs that stand for words and sounds | steno | She took down the whole speech in shorthand.
 = refrain | v | rɪˈfreɪn | to stop yourself from doing something | kendini tutmak, kaçınmak | Please refrain from smoking here.
-= hint | n | hɪnt | an indirect suggestion | ima, ipucu | She gave me a hint about the present.
+= penniless | adj | ˈpeniləs | having no money at all | meteliksiz, beş parasız | He arrived penniless and died the owner of three hotels.
 = in plain view | phr | ɪn pleɪn vjuː | easy for everyone to see | göz önünde | He left his wallet in plain view.
 ? How did Pepys try to hide what he wrote?
 ? What did nobody tell John Smith?

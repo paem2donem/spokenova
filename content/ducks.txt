@@ -16,7 +16,7 @@ It is a funny story, and also a sad one. A child plays with a duck for a year or
 ? Why was the scientist happy?
 ? How had the ducks changed?
 ! You are a plastic duck. Write a postcard home from the middle of the ocean.
-! Tell the story of something interesting that you found on a beach or in the street.
+! Tell the story of something interesting that you found on a beach or on the street.
 ! You find a white plastic duck. What do you do with it?
 ! Which of your things will still exist in a hundred years?
 * Agree or disagree: we should not make toys from plastic.
@@ -43,10 +43,10 @@ One night, of course, the old lamp in Livermore will go out. All the firemen the
 ! Tell the story of the oldest thing in your home.
 ! What broke too early in your home? Were you angry?
 ! You want to sell a lamp that lives for a hundred years. How do you make money?
-* Agree or disagree: things were made better in the past.
+* Agree or disagree: new things are made to break.
 * A cheap thing for one year or an expensive thing for twenty: which do you buy?
 * Should there be a law about how long a machine must live?
-* Why do people like very old things?
+* Do you keep old things that you never use? Why?
 
 # 7 | The Elephant and the Billiard Ball
 In the 1860s, America was crazy about billiards, and that was bad news for elephants. The balls were made of ivory. Only the best part of the best tusks would do, and prices kept going up. So a billiard company in New York came up with an idea. It offered ten thousand dollars, which was a fortune, to anybody who could find something to take the place of ivory.
@@ -79,11 +79,11 @@ Usually, it's something ridiculous: a crumb, a loose wire, a part that costs thi
 Does it save the planet? One toaster at a time, hardly. But other things get fixed, too. There's an old man who comes every time with the same radio. It works perfectly. Nobody has ever pointed this out to him.
 Last week, I took my coffee grinder. The engineer listened to it, nodded, and handed me the screwdriver. It's louder than before, and I've never been so proud of a noise.
 = fed up with | adj | fed ʌp wɪð | annoyed or bored because something has gone on too long | -den bıkmış | I'm fed up with this rain.
-= set up | pv | set ʌp | to start a business or an organization | kurmak | They set up a school for adults.
+= loose | adj | luːs | not firmly fixed in its place | gevşek | One of the screws is loose.
 = catch on | pv | kætʃ ɑːn | to become popular | tutulmak, yaygınlaşmak | The game caught on very quickly.
 = drop off | pv | drɑːp ɔːf | to take something or somebody to a place and leave them there | bırakmak | I dropped off the keys at your office.
-= run out | pv | rʌn aʊt | to come to an end | süresi dolmak, bitmek | My passport runs out in May.
-= point out | pv | pɔɪnt aʊt | to tell somebody something that they have not noticed | dikkat çekmek, belirtmek | He pointed out a mistake in the bill.
+= guarantee | n | ˌɡerənˈtiː | a promise by a company to repair or replace what it sells | garanti | The phone broke a week after the guarantee ended.
+= screwdriver | n | ˈskruːdraɪvər | a tool for turning screws | tornavida | All you need is a small screwdriver and some patience.
 ? How does a Repair Café work?
 ? What makes many products hard to repair?
 ? Why does the old man really come?
@@ -155,7 +155,7 @@ The opposite mistake is just as comfortable, though: if it's all the fault of a 
 = for all | prep | fɔːr ɔːl | in spite of | -e rağmen | For all his money, he isn't happy.
 = oblige | v | əˈblaɪdʒ | to force somebody to do something by law or duty | mecbur etmek | The contract obliges us to pay in advance.
 = object | v | əbˈdʒekt | to say that you are against something | itiraz etmek | Nobody objected to the plan.
-= rinse | v | rɪns | to wash something quickly with water | durulamak | Rinse the glasses in cold water.
+= masterpiece | n | ˈmæstərpiːs | a work of extraordinary skill | başyapıt | He dismissed his masterpiece as a morning's work.
 ? What did viewers see in the advertisement, and what didn't they know?
 ? Which question was replaced by which?
 ? What does the writer say about the "opposite mistake"?
@@ -171,7 +171,7 @@ The opposite mistake is just as comfortable, though: if it's all the fault of a 
 # 10 r-ducks-10b | The Golden Crack
 According to a story that everyone tells and nobody can prove, a Japanese shogun of the fifteenth century cracked his favorite Chinese tea bowl and sent it back to China to be replaced. Nothing so fine could be found anymore. It came home with its cracks held together by iron staples. Appalled, the shogun set his own craftsmen to work, and they came up with something lovelier: they filled the cracks with lacquer and dusted them with gold.
 Today, kintsugi is everywhere, above all where there's nothing to glue. It's in management books, on yoga mats, and in speeches to people who have just been laid off: you'll be more beautiful for having been broken. I've seen a kit that includes a bowl for you to smash.
-I distrust this, not because it isn't charming but because it leaves out the lacquer. That comes from a tree related to poison ivy. It gives beginners a rash, and it has to harden for weeks, layer upon layer. And what you have at the end isn't a better bowl. It's a mended one, which mustn't go into the dishwasher. Most broken things aren't enriched by it. They're broken, and it's a poor consolation to be told how well gold would suit them.
+I distrust this, not because it isn't charming but because it leaves out the lacquer. That comes from a tree related to poison ivy. It gives beginners a rash, and it has to harden for weeks, layer upon layer. And what you have at the end isn't a better bowl. It's a mended one, which can't go into the dishwasher. Most broken things aren't enriched by it. They're broken, and it's a poor consolation to be told how well gold would suit them.
 But the legend has another half, which the posters omit. The bowl with the staples still exists, in a museum in Tokyo. Tea masters came to love it exactly as it was. To somebody, the clumsy iron clamps looked like a locust, and so it was given a name, as very few bowls ever are. No gold, no lesson. Someone had simply thought it worth the trouble.
 That, it seems to me, is the part to hang on to: not that the crack is beautiful, but that the bowl was kept. In my kitchen, there's a blue cup whose handle has been glued back on three times, each time a little more crookedly. It has taught me nothing whatsoever. It's my favorite cup.
 = appalled | adj | əˈpɔːld | shocked because something is very bad | dehşete düşmüş | I was appalled by the state of the kitchen.

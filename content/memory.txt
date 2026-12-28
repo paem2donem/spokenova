@@ -31,10 +31,10 @@ Scientists looked inside people's heads before the training and again a few year
 Now cars without drivers are learning the city, too. Such a car can take you to any restaurant in London. But can it tell you not to eat there?
 The map in your phone gets better every year, and you do not have to do anything. The map in your head is different. It only grows when you get lost.
 = by heart | adv | baɪ hɑːrt | so well that you can say it without a book | ezbere | She knows the whole song by heart.
-= corner | n | ˈkɔːrnər | the place where two streets meet | köşe | There is a bakery on the corner.
+= motorcycle | n | ˈmoʊtərˌsaɪkl | a vehicle with two wheels and an engine | motosiklet | He sold his motorcycle when his daughter was born.
 = pass | v | pæs | to be successful in a test | (sınavı) geçmek | I passed my English test.
 = grow | v | ɡroʊ | to get bigger | büyümek | The tree has grown a lot this year.
-= give up | pv | ɡɪv ʌp | to stop trying | vazgeçmek, pes etmek | Don't give up now!
+= find your way | phr | ˌfaɪnd jər ˈweɪ | to reach the place where you want to go | yolunu bulmak | I can find my way home in the dark.
 = get lost | phr | ɡet lɔːst | to not know where you are | kaybolmak | We got lost in the old town.
 ? What do London taxi drivers have to learn?
 ? How do people prepare for the test?
@@ -83,7 +83,7 @@ When they finally met, she asked him if he could ever forgive her. He already ha
 = pick out | pv | pɪk aʊt | to choose or recognize one in a group | seçip çıkarmak | Can you pick out your suitcase?
 = boast | v | boʊst | to talk about something with too much pride | övünmek | He boasts about his car all the time.
 = touch up | pv | tʌtʃ ʌp | to make small changes to a picture | rötuşlamak | The photographer touched up my portrait.
-= witness | n | ˈwɪtnəs | a person who saw a crime or an accident | tanık | The police are looking for a witness.
+= forgive | v | fərˈɡɪv | to stop being angry with somebody for something they did | affetmek | I've never quite forgiven him for selling the piano.
 ? What did Thompson try to do during the attack?
 ? How did the wrong man end up in prison?
 ? Why shouldn't the police praise a witness?
@@ -105,7 +105,7 @@ People often asked Corkin whether he had ever come to know her. In a sense, he h
 = for good | adv | fɔːr ɡʊd | forever | temelli, sonsuza dek | They've moved abroad for good.
 = distract | v | dɪˈstrækt | to take somebody's attention away | dikkatini dağıtmak | The noise distracted me for a moment.
 = trace | v | treɪs | to follow the lines of a shape with a pencil or a finger | üzerinden çizmek | The child traced the letters with her finger.
-= vague | adj | veɪɡ | not clear or exact | belli belirsiz | I have a vague memory of that house.
+= means | n | miːnz | a way of doing or achieving something | araç, yol, imkân | We had no means of contacting them.
 = touching | adj | ˈtʌtʃɪŋ | making you feel sympathy or tenderness | dokunaklı | It was a touching farewell.
 = acquaintance | n | əˈkweɪntəns | the state of knowing somebody slightly, or a person you know slightly | tanışıklık, tanıdık | I made his acquaintance on a train.
 ? What could Henry still do after his operation, and what couldn't he do?
@@ -122,7 +122,7 @@ People often asked Corkin whether he had ever come to know her. In a sense, he h
 
 # 9 r-memory-9b | It All Came Back
 At a family gathering, an uncle told Elizabeth something that she had never heard before. When her mother drowned in the pool, thirty years earlier, it was Elizabeth, then fourteen, who had found the body.
-She'd always believed that someone else had. But over the next few days, it all came back: the blue water, the nightgown, the lights of the police car, her own screams. Things that had puzzled her about herself for years fell into place. Then the phone rang. The uncle had got it wrong. It had been her aunt.
+She'd always believed that someone else had. But over the next few days, it all came back: the blue water, the nightgown, the lights of the police car, her own screams. Things that had puzzled her about herself for years fell into place. Then the phone rang. The uncle had gotten it wrong. It had been her aunt.
 It would be no more than a sad family story if Elizabeth Loftus hadn't been, by then, the world's best-known expert on false memories. In her most famous experiment, volunteers were given four stories from their childhood. Three had come from their relatives. The fourth was invented: at about five, you got lost in a shopping mall and cried, until an elderly stranger brought you back. After a few conversations, about a quarter of them remembered it. When a larger team repeated the study almost thirty years later, it was more than a third.
 Not everyone is convinced. Critics who went through the new recordings found that most of these memories were rather thin, and that getting lost for ten minutes is a far cry from the crimes that are argued over in court. The question is anything but academic. In the 1990s, families were torn apart by memories that had surfaced in therapy, and Loftus, who testified for many of the accused, was thanked by some and threatened by others.
 On one thing, both sides would probably agree. From the inside, a false memory doesn't feel like a mistake. It feels like yesterday. She knew more about this than anyone alive, and for a few days it didn't help her in the least.

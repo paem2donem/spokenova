@@ -33,7 +33,7 @@ Nobody is the boss, and nobody shouts. Perhaps we should try it at our next meet
 = bee | n | biː | an insect that makes honey | arı | A bee is sitting on the flower.
 = hive | n | haɪv | the home of bees | arı kovanı | Thousands of bees live in one hive.
 = straight | adj | streɪt | not going left or right | düz | Draw a straight line.
-= direction | n | dəˈrekʃən | the way that someone or something goes | yön | We are walking in the wrong direction.
+= from side to side | phr | frəm ˌsaɪd tə ˈsaɪd | first to the left, then to the right, again and again | bir sağa bir sola | The little boat moved from side to side.
 = insect | n | ˈɪnsekt | a small animal with six legs | böcek | I don't like insects in my room.
 = several | adj | ˈsevrəl | more than two but not many | birkaç | I have called him several times.
 ? How do the other bees "see" the dance?
@@ -56,7 +56,7 @@ Kish is quick to point out that he isn't a superhero. He has passed the skill on
 Try it tonight. Stand in front of a wall with your eyes closed, click, take a step back, and click again. You'll hear a small difference. That's the beginning.
 = bounce off | pv | baʊns ɔːf | to hit something and come back | sekmek, çarpıp geri dönmek | The ball bounced off the wall.
 = pass on | pv | pæs ɑːn | to give something to another person | aktarmak | She wants to pass on her knowledge.
-= pick up | pv | pɪk ʌp | to learn something easily | kolayca öğrenmek, kapmak | Children pick up languages quickly.
+= echo | n | ˈekoʊ | a sound that comes back to you from a wall or a mountain | yankı | We shouted into the well and waited for the echo.
 = hold back | pv | hoʊld bæk | to stop someone from making progress | geride tutmak, engellemek | Don't let fear hold you back.
 = grab | v | ɡræb | to take something suddenly and roughly | kapmak, tutmak | He tried to grab my bag.
 = make up your mind | phr | meɪk ʌp jʊr maɪnd | to decide | karar vermek | Make up your mind, tea or coffee?
@@ -75,14 +75,14 @@ Try it tonight. Stand in front of a wall with your eyes closed, click, take a st
 # 8 | The Woman Who Felt No Pain
 At sixty-five, Jo Cameron, a retired teacher from the Scottish Highlands, went into the hospital for an operation on her hand. It's extremely painful, but afterward, she turned down the painkillers. She was fine, she said. The doctor looked through her records and found that she had never asked for any, not even after they'd replaced her hip. He sent her on to a team of geneticists in London.
 They found two tiny changes in her genes, one of them never seen before. Because of them, her body holds on to a natural substance that dulls pain and lifts the mood. She'd broken an arm as a child without telling anyone. She often realizes that she's leaning on a hot stove only when she smells burning. On a test for anxiety, she got zero points out of twenty-one.
-It sounds like winning the lottery. Drug companies certainly think so, and they're looking into it. But there's a small print. Jo loses her keys and forgets words in the middle of a sentence. And pain, annoying as it is, does a job. It's the guard who wakes you up at night because there's smoke in the hallway. People who feel none at all often die young, simply because nothing tells them to stop.
+It sounds like winning the lottery. Drug companies certainly think so, and they're looking into it. But read the fine print. Jo loses her keys and forgets words in the middle of a sentence. And pain, annoying as it is, does a job. It's the guard who wakes you up at night because there's smoke in the hallway. People who feel none at all often die young, simply because nothing tells them to stop.
 She herself had never suspected anything. That's perhaps the most interesting part. None of us can look into anybody else. When you say that you're a bit tired, or a bit nervous, or that it doesn't hurt much, you're comparing yourself to someone you've made up. The person next to you may be living with twice the pain, or with none, and may assume that everybody does.
 = painkiller | n | ˈpeɪnkɪlər | a medicine that reduces pain | ağrı kesici | Take a painkiller and lie down.
 = hold on to | pv | hoʊld ɑːn tuː | to keep something | elinde tutmak, bırakmamak | Hold on to your ticket.
 = anxiety | n | æŋˈzaɪəti | a strong feeling of worry | kaygı | Exams cause a lot of anxiety.
-= small print | n | smɔːl prɪnt | the hidden conditions of an agreement | sözleşmenin küçük harfli kısmı | Always read the small print.
+= fine print | n | ˌfaɪn ˈprɪnt | the hidden conditions of an agreement | (sözleşmedeki) küçük puntolu şartlar, püf noktası | Always read the fine print before you sign.
 = suspect | v | səˈspekt | to think that something is probably true | şüphelenmek, sezmek | I suspect that he forgot the meeting.
-= make up | pv | meɪk ʌp | to invent something | uydurmak | He made up a silly excuse.
+= lean on | pv | ˈliːn ɑːn | to rest your weight against something | dayanmak, yaslanmak | Don't lean on that wall; the paint is still wet.
 ? How did doctors find out about Jo's condition?
 ? What disadvantages does it have?
 ? What does the writer say about comparing ourselves with others?

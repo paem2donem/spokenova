@@ -55,7 +55,7 @@ The mirror couldn't be replaced. But the mistake was perfectly regular, and that
 An engineer named Jim Crocker was mulling this over in a hotel bathroom in Germany when he looked up at the shower head. It could slide up and down on a rod and fold out on little arms. That was it. Small mirrors on folding arms could be pushed inside and swing into position in front of the instruments.
 In December 1993, astronauts carried out the repair in five long spacewalks. Shortly before Christmas, a group of tired people crowded around a screen as the first new picture came up. The star in the middle was a sharp white point. Someone in the room is said to have cried. For the next three decades, Hubble went on to change what we know about the universe, and it did all of it wearing glasses.
 = blurry | adj | ˈblɜːri | not clear to see | bulanık | The photo is too blurry to use.
-= put together | pv | pʊt təˈɡeðər | to build something from its parts | monte etmek, bir araya getirmek | It took me two hours to put together the shelf.
+= polish | v | ˈpɑːlɪʃ | to make something smooth and shiny by rubbing it | parlatmak, cilalamak | He polished his shoes before the interview.
 = off | adj | ɔːf | not quite right | ters, yanlış | Something is off with this milk.
 = mull over | pv | mʌl ˈoʊvər | to think about something carefully for some time | uzun uzun düşünmek | Give me a day to mull it over.
 = carry out | pv | ˈkæri aʊt | to do or complete a task | gerçekleştirmek | They will carry out the repairs tomorrow.
@@ -82,7 +82,7 @@ The empty place had never been empty. People just hadn't looked at it for long e
 = talk out of | pv | tɔːk aʊt əv | to persuade someone not to do something | vazgeçirmek, caydırmak | I tried to talk him out of selling the house.
 = cover up | pv | ˈkʌvər ʌp | to put something over a thing so that it can't be seen | üstünü örtmek | Use this cloth to cover up the hole.
 = step down | pv | step daʊn | to leave an important job | istifa etmek, görevi bırakmak | The director decided to step down.
-= faint | adj | feɪnt | very weak, hard to see or hear | soluk, belli belirsiz | There was a faint light under the door.
+= skeptic | n | ˈskeptɪk | a person who doubts that something is true or will work | şüpheci, kuşkucu | Even the skeptics had to admit that it worked.
 = free of charge | phr | friː əv tʃɑːrdʒ | without costing anything | ücretsiz | Delivery is free of charge.
 ? Why did some people think that the plan was a bad idea?
 ? What did the picture show?

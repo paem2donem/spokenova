@@ -26,7 +26,7 @@ A television presenter in Britain told him to go outside and get some fresh air.
 
 # 6 | The Machine with a Man Inside
 In 1770, a man named Wolfgang von Kempelen brought a wonderful machine to the palace in Vienna. It was a wooden figure in Turkish clothes, and it sat behind a large box with a chessboard on top. Kempelen opened the doors of the box and showed everybody the wheels inside. Then the figure lifted its arm and began to play. It played well.
-People called it the Turk. For more than eighty years, it traveled around Europe and America, and beat almost everybody. The story goes that Napoleon tried to cheat, and the machine angrily pushed the pieces off the board.
+People called it the Turk. For more than eighty years, it traveled around Europe and America, and beat almost everybody. People say that Napoleon tried to cheat, and that the machine angrily pushed the pieces off the board.
 Of course, it was a trick. A real chess player was hiding in the box. When one door opened, he moved quietly to the other side on a sliding seat. He had a candle for light, and small magnets showed him which pieces were moving above his head. It must have been a hot and lonely job.
 Today, we have the opposite problem. We write to somebody online and wonder if there is a machine inside. But the old trick is not dead. Behind some "smart" programs, thousands of people look at pictures and answer questions all day.
 Next time a machine surprises you, ask politely if you can open the other door.
@@ -154,7 +154,7 @@ There is some consolation here for anyone anxious about being outdone. Being sur
 = voluntary | adj | ˈvɑːlənteri | done because you want to, not because you must | gönüllü | The work is voluntary and unpaid.
 = obstacle | n | ˈɑːbstəkəl | something that makes it hard to go forward | engel | Money was the main obstacle.
 = at stake | phr | æt steɪk | that can be won or lost | tehlikede, söz konusu | There is a lot at stake in this meeting.
-= consolation | n | ˌkɑːnsəˈleɪʃən | something that makes you feel better after a disappointment | teselli | The free dessert was a small consolation.
+= reigning | adj | ˈreɪnɪŋ | holding a title or a throne at the moment | hüküm süren, mevcut (şampiyon) | The reigning champion went home before dessert.
 = surpass | v | sərˈpæs | to do or be better than | aşmak, geçmek | The student may soon surpass the teacher.
 ? What did people fear would happen to chess after 1997?
 ? Why does the writer mention a forklift?
@@ -179,7 +179,7 @@ It would be easy to smile at the great man, defeated by a hiccup. But he did onl
 = uncanny | adj | ʌnˈkæni | strange in a way that is hard to explain | tekinsiz, şaşırtıcı | He has an uncanny ability to guess my age.
 = resign | v | rɪˈzaɪn | to give up a game or a job | çekilmek, istifa etmek | The champion decided to resign after forty moves.
 = settle on | pv | ˈsetəl ɑːn | to finally choose something | karar kılmak | We could not settle on a name for the cat.
-= conceal | v | kənˈsiːl | to hide something | gizlemek | He could not conceal his disappointment.
+= curt | adj | kɜːrt | so brief that it seems rude | kısa ve ters | Her answer was curt but not unkind.
 ? Why did the strange move worry Kasparov so much?
 ? What did he learn soon after resigning the second game?
 ? What was the real explanation for the move?
