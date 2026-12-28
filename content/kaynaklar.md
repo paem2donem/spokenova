@@ -248,7 +248,7 @@ Bağlantılar 28 Aralık 2026’da yoklandı, ölü olanlar çıkarıldı; bazı
 - **A Snail, a Monkey, and a Dog** (B1): [Wikipedia: Ray Tomlinson](https://en.wikipedia.org/wiki/Ray_Tomlinson), [Wikipedia: At sign](https://en.wikipedia.org/wiki/At_sign)
 - **Please Take Me Off This List** (B1): [digitalhealth.net](https://www.digitalhealth.net/2016/11/whoops-i-sent-an-email-to-840000-nhs-accounts/), [theregister.com](https://www.theregister.com/2017/01/31/nhs_reply_all_email_fail_half_billion_messages/)
 - **The Slide That Hid a Warning** (B2): [edwardtufte.com](https://www.edwardtufte.com/notebook/columbia-accident-investigation-board-the-boeing-powerpoint-slide/), [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv1.pdf)
-- **For Secret Reasons** (C1): Letters of E. B. White (kitap, J. Donald Adams’a mektup)
+- **For Secret Reasons** (C1): [lettersofnote.com](https://news.lettersofnote.com/p/what-did-you-bring-that-book-that), [gregmckeown.com](https://gregmckeown.com/how-to-say-no-gracefully/)
 - **If You Are Well, It Is Well** (C2): [Wikipedia: Vindolanda tablets](https://en.wikipedia.org/wiki/Vindolanda_tablets)
 - **Never Sent, Never Signed** (C2): [Wikipedia: George Meade](https://en.wikipedia.org/wiki/George_Meade)
 
