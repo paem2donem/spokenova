@@ -786,6 +786,7 @@ function picture(l, large) {
   i.loading = large ? 'eager' : 'lazy';
   i.decoding = 'async';
   i.width = large ? 1200 : 600; i.height = large ? 800 : 400;
+  if (large) i.onerror = () => { i.onerror = null; i.src = `img/${l.pic}-s.webp`; }; // çevrimdışında yalnızca küçüğü hazırdır
   i.src = `img/${l.pic}${large ? '' : '-s'}.webp`;
   return i;
 }

@@ -13,11 +13,11 @@ Sesli İngilizce pratik PWA'sı. Derleme ve bağımlılık yok.
 - Okuma dersi: Article → Vocabulary → Comprehension → Discussion → Further Discussion. Hazır dersten açılır ya da Gemini yazar.
 
 ## Hazır dersler
-315 ders: 9 kategori × 5 konu × 7 metin. Metinlerin sıra numarası (4–10) `levelOf` ile seviyeye çevrilir: 4 → A1–A2, 5–6 → B1, 7–8 → B2, 9 → C1, 10 → C2. Hepsi bu proje için sıfırdan yazıldı; başka siteden metin veya görsel ekleme.
+675 ders, 9 kategori: 45 konu × 7 metin (4–10) ve 45 konu × 8 metin (5, 6, 7, 8, 9, 9b, 10, 10b). Sıra numarası `levelOf` ile seviyeye çevrilir: 4 → A1–A2, 5–6 → B1, 7–8 → B2, 9 → C1, 10 → C2. Hepsi bu proje için sıfırdan yazıldı; başka siteden metin veya görsel ekleme. Yeni 45 konunun dayandığı kaynaklar: [content/kaynaklar.md](content/kaynaklar.md).
 
 - Kaynak: `content/<konu>.txt` (biçim `tools/build-lessons.mjs` başında). Değişince `node tools/build-lessons.mjs` çalıştır; `public/lessons/` buradan üretilir, elle düzenleme.
-- Yeni konu: `content/x.txt`, `public/img/x.webp` (1200×800), `x-s.webp` (600×400), `sw.js` içindeki `PICS`.
-- Ders kimliği (`r-<konu>-<sıra>`) kullanıcının ilerlemesine bağlıdır, değiştirme.
+- Yeni konu: `content/x.txt`, `public/img/x.webp` (1200×800), `x-s.webp` (600×400), `sw.js` içindeki `PICS`. `@` satırındaki sırası 1–5 olan konular listede önce gelir.
+- Ders kimliği (`r-<konu>-<sıra>`, ör. `r-moon-9b`) kullanıcının ilerlemesine bağlıdır, değiştirme.
 - Görseller yapay zekâ ile üretildi (Google modeli, Higgsfield üzerinden); derste altyazıyla belirtilir.
 
 ## Hesaplar ve veri
