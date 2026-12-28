@@ -32,10 +32,10 @@ It still happens. The flags of Indonesia and Monaco are almost the same, red and
 It is a little like a party where another guest is wearing your dress. You can get angry and go home. Or you can laugh and put on a crown.
 = stadium | n | ˈsteɪdiəm | a large place for sports events | stadyum | The stadium was full of fans.
 = tiny | adj | ˈtaɪni | very small | minicik | They live in a tiny house.
-= neither of them | phr | ˈniːðər əv ðəm | not the one and not the other | ikisi de değil, hiçbiri | I have two umbrellas, and neither of them is here.
 = decide | v | dɪˈsaɪd | to choose after thinking | karar vermek | We decided to stay at home.
 = crown | n | kraʊn | what a king or queen wears on the head | taç | The queen wears a heavy crown.
 = twin | n | twɪn | one of two children born on the same day to the same mother | ikiz | My twin and I look very different.
+= neither of them | phr | ˈniːðər əv ðəm | not the one and not the other | ikisi de değil, hiçbiri | I have two umbrellas, and neither of them is here.
 ? What did the two teams notice?
 ? How did Liechtenstein solve the problem?
 ? Which other countries have almost the same flag?
@@ -54,8 +54,8 @@ In 2010, the leaders of Southeast Asia met the American president in New York. B
 So how do you get it right? Look up every flag, even the ones you think you know. Check which side is up and whether the version is still valid, because countries do change their flags. All of them have to be the same size and hang at the same height. The order needs a rule that you can explain to anyone, and the simplest one is the alphabet. But in which language? Germany is a G in English, a D at home, and an A in Turkish. Settle that first.
 The day before, take a picture and send it to the other side. That isn't a sign of weakness. It's what professionals do. And when everything is up, go outside and come in again as if you were the guest. You'll look at one flag only. So will everybody else.
 = embarrassing | adj | ɪmˈberəsɪŋ | making you feel ashamed or awkward in front of others | utandırıcı, mahcup edici | It was embarrassing to forget her name.
-= tight | adj | taɪt | very strict | sıkı | Security at the airport is tight.
 = point out | pv | pɔɪnt aʊt | to tell someone about something they didn't notice | dikkat çekmek, belirtmek | She pointed out two mistakes in the letter.
+= tight | adj | taɪt | very strict | sıkı | Security at the airport is tight.
 = look up | pv | lʊk ʌp | to find information in a book or online | (bilgiye) bakmak, araştırmak | I looked up the address.
 = valid | adj | ˈvælɪd | officially acceptable | geçerli | Is your passport still valid?
 = settle | v | ˈsetəl | to make a final decision about something | karara bağlamak, çözmek | Let's settle the question of the price.
@@ -126,8 +126,8 @@ It would be easy to feel sorry for them. But consider what those of us with word
 The Spaniards can't do that. With no text to lean on, each of them stands there for the better part of a minute with their own thoughts about their own country. Some will be thinking of a valley, some of a grandfather, and some, no doubt, of the first corner kick. There are worse ways to begin a game. Perhaps every nation should try it once a year: only the tune, and everybody supplies the words in silence.
 = hum | v | hʌm | to sing a tune with your lips closed | mırıldanmak | She hums while she cooks.
 = launch | v | lɔːntʃ | to start something new officially | başlatmak | They launched a new website.
-= bland | adj | blænd | without strong features, boring | yavan, renksiz | The speech was polite but bland.
 = in chorus | phr | ɪn ˈkɔːrəs | all together at the same time | hep bir ağızdan | "Good morning!" they answered in chorus.
+= bland | adj | blænd | without strong features, boring | yavan, renksiz | The speech was polite but bland.
 = without turning a hair | phr | wɪˈðaʊt ˈtɜːrnɪŋ ə her | without showing any emotion | kılı kıpırdamadan | He told the lie without turning a hair.
 = lean on | pv | liːn ɑːn | to depend on something for support | dayanmak, yaslanmak | She had nobody to lean on.
 ? Why were the new lyrics withdrawn so quickly?

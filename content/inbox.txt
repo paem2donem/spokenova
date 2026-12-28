@@ -7,10 +7,10 @@ Today we type it all the time, but people do not agree about what it looks like.
 When Tomlinson showed his idea to a colleague, he asked him not to tell anyone. It was not really their job, and he did not want any trouble. Fortunately, somebody told.
 = message | n | ˈmesɪdʒ | words that you send to someone | mesaj | I got your message this morning.
 = keyboard | n | ˈkiːbɔːrd | the part of a computer with letters that you press | klavye | There is coffee on my keyboard.
-= fortunately | adv | ˈfɔːrtʃənətli | used for saying that it is good that something happened | neyse ki, iyi ki | Fortunately, I had a second key.
 = agree | v | əˈɡriː | to have the same opinion | aynı fikirde olmak | We agree about the price.
 = snail | n | sneɪl | a small, slow animal with a round shell | salyangoz | A snail is eating my flowers.
 = tail | n | teɪl | the long part at the end of an animal's body | kuyruk | The dog moved its tail.
+= fortunately | adv | ˈfɔːrtʃənətli | used for saying that it is good that something happened | neyse ki, iyi ki | Fortunately, I had a second key.
 ? Why did Tomlinson choose this sign?
 ? What does the sign look like in different languages?
 ? Why did he not want his colleague to talk about it?
@@ -29,10 +29,10 @@ It was not a big problem yet. Everybody could just delete it. But many people wr
 In about an hour, the system had to send five hundred million emails. For hours, doctors and nurses could not get important messages. In the end, somebody turned the button off.
 Later, a report said that the woman had done nothing wrong. It was the system's mistake. That is good to know. But nobody forced all the others to answer.
 There is a small lesson here, and it is not only about email. When you see a fire, do not bring more wood. Sometimes the most helpful answer is no answer.
-= reply | v | rɪˈplaɪ | to answer | yanıtlamak | She never replies to my messages.
-= mistake | n | mɪˈsteɪk | something that is wrong | hata | I made a mistake in the address.
-= take off | pv | teɪk ɔːf | to remove something or someone | çıkarmak | Take your name off the door.
 = click | v | klɪk | to press a button on a computer or a phone | tıklamak | Read it once more before you click "Send."
+= mistake | n | mɪˈsteɪk | something that is wrong | hata | I made a mistake in the address.
+= reply | v | rɪˈplaɪ | to answer | yanıtlamak | She never replies to my messages.
+= take off | pv | teɪk ɔːf | to remove something or someone | çıkarmak | Take your name off the door.
 = wood | n | wʊd | the material that trees are made of | odun, tahta | We need more wood for the fire.
 = helpful | adj | ˈhelpfəl | giving help | yardımcı, faydalı | Thank you, that was very helpful.
 ? What did the woman want to do?

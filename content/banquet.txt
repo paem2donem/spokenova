@@ -32,8 +32,8 @@ In the next months, Chinese restaurants in America were full.
 There were long, difficult talks during that week. Hardly anybody remembers them. But people remember the chopsticks. When you eat your host's food in your host's way, you say something without words. You say, "I prepared for you."
 = chopsticks | n | ˈtʃɑːpstɪks | two thin sticks for eating | yemek çubukları | Can you eat rice with chopsticks?
 = practice | v | ˈpræktɪs | to do something many times to get better | alıştırma yapmak, çalışmak | I practice my English every day.
-= pick up | pv | pɪk ʌp | to take something with your hand | eline almak, kaldırmak | Pick up your coat from the floor.
 = serious | adj | ˈsɪriəs | not joking or laughing | ciddi | Why do you look so serious?
+= pick up | pv | pɪk ʌp | to take something with your hand | eline almak, kaldırmak | Pick up your coat from the floor.
 = hall | n | hɔːl | a very large room | salon | The hall was full of people.
 = prepare | v | prɪˈper | to make yourself or something ready | hazırlanmak, hazırlamak | We prepared for the visit for weeks.
 ? Why was the whole world interested in this dinner?
@@ -55,11 +55,11 @@ Then stick to three steps. Thank them for something specific, not "for coming" b
 Above all, make sure you know where you are. In December 1982, President Reagan stood up at a dinner in Brazil and raised his glass to the people of Bolivia. He noticed it at once and explained that Bolivia was where he was going next. It wasn't. He was on his way to Colombia.
 The Brazilians got over it. A slip of the tongue is quickly forgiven if the rest is warm. What people don't forgive is the man who pulls five pages out of his pocket. So keep it short, get their name right, and sit down while they're still smiling.
 = toast | n | toʊst | a short speech before people drink to someone | kadeh kaldırma konuşması | He gave a toast to the happy couple.
-= specific | adj | spəˈsɪfɪk | clear and exact | belirli, somut | Can you give me a specific example?
 = stick to | pv | stɪk tuː | to continue to follow a plan or rule | -e bağlı kalmak | Let's stick to the plan.
+= specific | adj | spəˈsɪfɪk | clear and exact | belirli, somut | Can you give me a specific example?
 = leave out | pv | liːv aʊt | to not include something | dışarıda bırakmak, atlamak | You left out the best part of the story.
-= slip of the tongue | phr | slɪp əv ðə tʌŋ | a small mistake when speaking | dil sürçmesi | Sorry, that was a slip of the tongue.
 = get over | pv | ɡet ˈoʊvər | to stop feeling upset about something | atlatmak, unutmak | She got over the bad news quickly.
+= slip of the tongue | phr | slɪp əv ðə tʌŋ | a small mistake when speaking | dil sürçmesi | Sorry, that was a slip of the tongue.
 ? What are the three steps of a good toast?
 ? What mistake did President Reagan make?
 ? What do guests not forgive, according to the writer?
@@ -78,12 +78,12 @@ The club was set up in Paris in 1977, when a businessman named Gilles Bragard br
 But they do help each other out. When a state visit is coming up, one chef can simply call another and ask what the guest really likes. The official list may say "no shellfish." The friend in the other kitchen says, "Give him soup when he's tired."
 Politics divides people, says the club's motto, but a good table brings them back together. You could make fun of that. Wars have been planned at excellent tables. Still, think of your own family. Who gets everybody talking again after a quarrel? It's usually the person who puts their head around the door and says, "Dinner's ready."
 And if a host has found out that you miss your grandmother's lentil soup, and it's suddenly there in front of you, five time zones from home, it's very difficult to be difficult.
-= time zone | n | ˈtaɪm zoʊn | a part of the world in which all the clocks show the same time | saat dilimi | We work in three different time zones.
 = compare notes | phr | kəmˈper noʊts | to exchange information and opinions | deneyimlerini paylaşmak | After the exam, we compared notes.
-= motto | n | ˈmɑːtoʊ | a short sentence that says what a group or a person believes in | slogan, düstur | "Eat first, argue later" is our family motto.
 = course | n | kɔːrs | one part of a meal | (yemekte) tabak, servis | Fish was the second course.
 = come up | pv | kʌm ʌp | to be going to happen soon | yaklaşmak (tarih, olay) | My birthday is coming up.
+= motto | n | ˈmɑːtoʊ | a short sentence that says what a group or a person believes in | slogan, düstur | "Eat first, argue later" is our family motto.
 = quarrel | n | ˈkwɔːrəl | an angry argument | kavga, tartışma | We had a silly quarrel about money.
+= time zone | n | ˈtaɪm zoʊn | a part of the world in which all the clocks show the same time | saat dilimi | We work in three different time zones.
 ? Who can be a member of this club?
 ? How do the chefs help each other?
 ? What does the example of the family show?
@@ -127,10 +127,10 @@ A dinner is the ideal place for it. Everything on the table can be explained as 
 So whoever plans a menu for foreign guests should read it twice, once as a cook and once as the ambassador of a country that hasn't been invited.
 = claim | v | kleɪm | to say that something belongs to you | hak iddia etmek | Both families claim the land.
 = lodge | v | lɑːdʒ | to make an official complaint or protest | (şikâyet, protesto) sunmak | They lodged a complaint with the ministry.
-= consent | n | kənˈsent | permission or agreement | rıza, onay | You need your parents' consent.
-= make a fuss | phr | meɪk ə fʌs | to complain or become excited about something small | mesele yapmak | He made a fuss about the cold soup.
 = occasion | n | əˈkeɪʒən | a particular time when something happens | vesile, durum | I've met her on several occasions.
 = object | v | əbˈdʒekt | to say that you are against something | itiraz etmek | Nobody objected to the plan.
+= consent | n | kənˈsent | permission or agreement | rıza, onay | You need your parents' consent.
+= make a fuss | phr | meɪk ə fʌs | to complain or become excited about something small | mesele yapmak | He made a fuss about the cold soup.
 ? What was the problem with the dessert?
 ? Why does Japan have to protest each time?
 ? What advice does the writer give to people who plan menus?

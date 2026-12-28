@@ -9,8 +9,8 @@ In 2015, a spacecraft flew past it. On board was a small instrument with the nam
 = breakfast | n | ˈbrekfəst | the first meal of the day | kahvaltı | We eat breakfast in the kitchen.
 = aloud | adv | əˈlaʊd | so that other people can hear | yüksek sesle | Please read the letter aloud.
 = god | n | ɡɑːd | a powerful being that people pray to | tanrı | Zeus was a Greek god.
-= vote | v | voʊt | to choose by raising your hand or marking a paper | oy vermek | We will vote on the color of the wall.
 = list | n | lɪst | names or things written one below the other | liste | Is milk on your list?
+= vote | v | voʊt | to choose by raising your hand or marking a paper | oy vermek | We will vote on the color of the wall.
 = fly past | pv | flaɪ pæst | to go by something in the air | yanından uçup geçmek | A bird flew past the window.
 ? Why did Venetia think that Pluto was a good name?
 ? How did her idea reach America?
@@ -30,10 +30,10 @@ In 2015, a young astronomer named Emily Petroff and her team decided to find the
 Then the team went into the kitchen. There was a microwave oven there. When people heated their food and waited for the "ping," nothing happened. But when somebody was hungry and opened the door too early, the oven sent out a tiny wave. The telescope, which can hear the other side of the galaxy, heard the soup, too.
 Everybody laughed, and the scientists laughed the loudest. They had been listening to the whole universe, and it was a colleague with a cold lunch.
 But the story also shows good science. A less honest team could have written about aliens and become famous for a week. This team went and looked in the kitchen.
-= signal | n | ˈsɪɡnəl | a sound, light, or wave that gives information | sinyal | The phone signal is weak here.
 = from time to time | phr | frʌm taɪm tuː taɪm | sometimes, but not often | ara sıra | I see her from time to time.
-= heat | v | hiːt | to make something warm | ısıtmak | Can you heat the milk for me?
+= signal | n | ˈsɪɡnəl | a sound, light, or wave that gives information | sinyal | The phone signal is weak here.
 = oven | n | ˈʌvən | a machine in the kitchen for cooking food | fırın | The bread is still in the oven.
+= heat | v | hiːt | to make something warm | ısıtmak | Can you heat the milk for me?
 = wave | n | weɪv | a movement of energy, light, sound, or water | dalga | Radio waves travel very fast.
 = honest | adj | ˈɑːnɪst | telling the truth | dürüst | Give me an honest answer.
 ? What was strange about the times of the signals?
@@ -81,8 +81,8 @@ The empty place had never been empty. People just hadn't looked at it for long e
 = precious | adj | ˈpreʃəs | very valuable | değerli | Our time together is precious.
 = talk out of | pv | tɔːk aʊt əv | to persuade someone not to do something | vazgeçirmek, caydırmak | I tried to talk him out of selling the house.
 = cover up | pv | ˈkʌvər ʌp | to put something over a thing so that it can't be seen | üstünü örtmek | Use this cloth to cover up the hole.
-= step down | pv | step daʊn | to leave an important job | istifa etmek, görevi bırakmak | The director decided to step down.
 = skeptic | n | ˈskeptɪk | a person who doubts that something is true or will work | şüpheci, kuşkucu | Even the skeptics had to admit that it worked.
+= step down | pv | step daʊn | to leave an important job | istifa etmek, görevi bırakmak | The director decided to step down.
 = free of charge | phr | friː əv tʃɑːrdʒ | without costing anything | ücretsiz | Delivery is free of charge.
 ? Why did some people think that the plan was a bad idea?
 ? What did the picture show?

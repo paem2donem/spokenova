@@ -10,8 +10,8 @@ In 2021, a court finally cleared her name. It had all started with one simple id
 = double | v | ˈdʌbəl | to become two times as much | iki katına çıkmak | Prices can double in ten years.
 = pay back | pv | peɪ bæk | to return money that you owe | geri ödemek | I will pay you back on Friday.
 = steal | v | stiːl | to take something that is not yours | çalmak | Somebody tried to steal my bike.
-= guilty | adj | ˈɡɪlti | having done something wrong or against the law | suçlu | The man was guilty, and he knew it.
 = support | v | səˈpɔːrt | to help someone in a difficult time | desteklemek | My friends always support me.
+= guilty | adj | ˈɡɪlti | having done something wrong or against the law | suçlu | The man was guilty, and he knew it.
 ? What happened while Jo was on the phone with the help line?
 ? Why did she say that her accounts were wrong?
 ? What did many people hear when they asked for help?
@@ -33,9 +33,9 @@ His daughters still remember that afternoon. A machine can forget its mistake in
 = handcuffs | n | ˈhændkʌfs | metal rings that hold a person's hands together | kelepçe | The officer took off the handcuffs.
 = cell | n | sel | a small room in a prison | hücre | There was only a bed in the cell.
 = detective | n | dɪˈtektɪv | a police officer who tries to find out who did a crime | dedektif | The detective asked her the same question three times.
+= driver's license | n | ˈdraɪvərz ˌlaɪsns | the card that shows you are allowed to drive | ehliyet, sürücü belgesi | The officer asked to see my driver's license.
 = proof | n | pruːf | something that shows that a thing is true | kanıt | Do you have any proof?
 = arrest | v | əˈrest | to take someone to the police station | tutuklamak, gözaltına almak | The police did not arrest anybody.
-= driver's license | n | ˈdraɪvərz ˌlaɪsns | the card that shows you are allowed to drive | ehliyet, sürücü belgesi | The officer asked to see my driver's license.
 ? How did the computer come to suggest Robert Williams?
 ? What did he do with the photo?
 ? What changed in the city's rules?
@@ -154,8 +154,8 @@ I don't propose that we go back to hanging livestock. But I would like to see on
 = superstition | n | ˌsuːpərˈstɪʃən | a belief that is not based on reason | batıl inanç | Walking under a ladder is an old superstition.
 = confront | v | kənˈfrʌnt | to face something difficult | karşı karşıya getirmek, yüzleşmek | Sooner or later, we must confront the problem.
 = refuge | n | ˈrefjuːdʒ | a place or thing that gives protection | sığınak | The library was my refuge as a child.
-= blank | adj | blæŋk | empty, showing nothing | boş, ifadesiz | He gave me a blank look.
 = innocent | adj | ˈɪnəsənt | not guilty of a crime | masum | Everyone is innocent until proven guilty.
+= blank | adj | blæŋk | empty, showing nothing | boş, ifadesiz | He gave me a blank look.
 ? How did the lawyer in Autun explain the absence of the rats?
 ? What, in the writer's view, did the townspeople of Falaise understand?
 ? Why does the writer want an empty chair in the courtroom?
@@ -177,9 +177,9 @@ It's just here, I think, that the machine is at a disadvantage. We can teach it 
 = consistency | n | kənˈsɪstənsi | the quality of always being the same | tutarlılık | Children need consistency from their parents.
 = sway | v | sweɪ | to influence someone's opinion | etkilemek, fikrini çelmek | Don't let his charm sway you.
 = discretion | n | dɪˈskreʃən | the freedom to decide what should be done | takdir yetkisi | The fine is at the discretion of the judge.
+= mercy | n | ˈmɜːrsi | kindness toward someone you could punish | merhamet | She begged the king for mercy.
 = offender | n | əˈfendər | a person who has broken the law | suç işleyen kişi | The young offender was sent home with a warning.
 = foresee | v | fɔːrˈsiː | to know that something will happen in the future | öngörmek | Nobody could foresee such a result.
-= mercy | n | ˈmɜːrsi | kindness toward someone you could punish | merhamet | She begged the king for mercy.
 ? Why might poor people vote for a perfectly consistent machine?
 ? Why can mercy not be turned into a rule?
 ? What does the writer mean by calling mercy "a kind of memory"?

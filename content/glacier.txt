@@ -6,11 +6,11 @@ A glacier is not just old snow. It is a river of ice, and it moves very slowly b
 Ok was the first glacier that Iceland lost in this way. If the world keeps getting warmer, all the others may be gone in two hundred years.
 The words on the sign were written by an Icelandic author. They are a letter to the future. We know what is happening, they say, and we know what we have to do. Only you can know if we did it.
 It is a strange letter. The people who will read it are not born yet, and the end of the story has to come from us.
+= sign | n | saɪn | a piece of metal or wood with words on it | tabela, levha | The sign says "No swimming."
 = funeral | n | ˈfjuːnərəl | the ceremony after somebody has died | cenaze töreni | Many people came to his funeral.
 = heavy | adj | ˈhevi | weighing a lot | ağır | This box is too heavy for me.
-= expert | n | ˈekspɜːrt | a person who knows a lot about something | uzman | She is an expert on old cars.
 = enough | adv | ɪˈnʌf | as much as you need | yeterli, yeterince | We have enough bread for everybody.
-= sign | n | saɪn | a piece of metal or wood with words on it | tabela, levha | The sign says "No swimming."
+= expert | n | ˈekspɜːrt | a person who knows a lot about something | uzman | She is an expert on old cars.
 = author | n | ˈɔːθər | a person who writes books | yazar | Who is your favorite author?
 ? What did the people do on the mountain?
 ? When is a glacier not a glacier anymore?
@@ -29,9 +29,9 @@ On an island between Norway and the North Pole, there is a door in a mountain. I
 It is minus eighteen degrees in there. Most of the time, nobody is home. The place works like a bank: a country can take out only what it has put in. And everybody hopes that they will never need it.
 But some people did. There was another seed bank near Aleppo, in Syria, with very old kinds of wheat. Then the war came, and the scientists had to leave. Luckily, they had sent boxes to the north before. In 2015, they asked for some of them. They planted the seeds in Lebanon and Morocco and waited for the harvest. Two years later, new boxes went back into the mountain.
 Today, there are more than 1.4 million samples in the cold room. Countries that do not talk to each other keep their seeds there, side by side on the same shelf. The beans have no problem with that.
+= shelf | n | ʃelf | a long, flat board for books or other things | raf | The cups are on the top shelf.
 = seed | n | siːd | the small part of a plant from which a new plant grows | tohum | She planted the seeds in April.
 = wheat | n | wiːt | a plant that we use to make flour and bread | buğday | This bread is made from wheat.
-= shelf | n | ʃelf | a long, flat board for books or other things | raf | The cups are on the top shelf.
 = luckily | adv | ˈlʌkɪli | it is good that | neyse ki, şans eseri | Luckily, nobody was in the car.
 = harvest | n | ˈhɑːrvɪst | the time when farmers bring in the food from the fields | hasat | The whole family helps with the harvest.
 = side by side | adv | saɪd baɪ saɪd | next to each other | yan yana | They sat side by side on the bench.
@@ -149,9 +149,9 @@ The publishers replied with the patience of people who are in the right. A dicti
 For it works in both directions. We name what we notice, but we also notice what we can name. To somebody who has only the word "bird," a hedge in spring is background noise. Give them six names, and it's a street full of neighbors, with quarrels, affairs, and irregular working hours. Take the names away again, one at a time, and nothing happens. That's the uncanny part. You can't miss what you couldn't have named.
 New words are being coined as well, admittedly. An Australian philosopher has supplied one for the homesickness that you feel without ever having left home, because it's the home that is leaving: solastalgia. It's a useful word. I wish it weren't.
 There was a happy ending of sorts. A writer and a painter made a book of spells to call twenty of the lost words back, and it was a great success. I mentioned all this to my niece, who's seven, and asked with some anxiety whether she knew what an acorn was. Of course she did; her coat pockets were full of them. She had only one question. What was voicemail?
-= hedge | n | hedʒ | a row of bushes along a garden or field | çalı çit | A cat came out of the hedge.
 = prescribe | v | prɪˈskraɪb | to say officially what must be done | buyurmak, kural koymak | The law prescribes how the food must be stored.
 = signpost | n | ˈsaɪnpoʊst | a sign on a pole that shows the way | yol levhası | The signpost had fallen over in the storm.
+= hedge | n | hedʒ | a row of bushes along a garden or field | çalı çit | A cat came out of the hedge.
 = uncanny | adj | ʌnˈkæni | strange in a way that makes you uncomfortable | tekinsiz, ürkütücü derecede tuhaf | She bears an uncanny resemblance to my sister.
 = coin | v | kɔɪn | to invent a new word | (yeni sözcük) türetmek | Who coined the word "robot"?
 = of sorts | phr | əv sɔːrts | of a not very good or typical kind | bir çeşit, sayılır | It was an apology of sorts.

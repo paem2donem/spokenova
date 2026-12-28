@@ -55,8 +55,8 @@ When researchers looked into the brains of people like him, they found something
 Kish is quick to point out that he isn't a superhero. He has passed the skill on to hundreds of blind students, and sighted people can pick up the basics in a few weeks. What really holds blind children back, he believes, isn't blindness. It's other people running up to them, grabbing them by the arm, and saying, "Watch out!" He climbed trees as a boy. Now and then, he fell out of one. His parents had made up their minds to be afraid quietly.
 Try it tonight. Stand in front of a wall with your eyes closed, click, take a step back, and click again. You'll hear a small difference. That's the beginning.
 = bounce off | pv | baʊns ɔːf | to hit something and come back | sekmek, çarpıp geri dönmek | The ball bounced off the wall.
-= pass on | pv | pæs ɑːn | to give something to another person | aktarmak | She wants to pass on her knowledge.
 = echo | n | ˈekoʊ | a sound that comes back to you from a wall or a mountain | yankı | We shouted into the well and waited for the echo.
+= pass on | pv | pæs ɑːn | to give something to another person | aktarmak | She wants to pass on her knowledge.
 = hold back | pv | hoʊld bæk | to stop someone from making progress | geride tutmak, engellemek | Don't let fear hold you back.
 = grab | v | ɡræb | to take something suddenly and roughly | kapmak, tutmak | He tried to grab my bag.
 = make up your mind | phr | meɪk ʌp jʊr maɪnd | to decide | karar vermek | Make up your mind, tea or coffee?
@@ -79,10 +79,10 @@ It sounds like winning the lottery. Drug companies certainly think so, and they'
 She herself had never suspected anything. That's perhaps the most interesting part. None of us can look into anybody else. When you say that you're a bit tired, or a bit nervous, or that it doesn't hurt much, you're comparing yourself to someone you've made up. The person next to you may be living with twice the pain, or with none, and may assume that everybody does.
 = painkiller | n | ˈpeɪnkɪlər | a medicine that reduces pain | ağrı kesici | Take a painkiller and lie down.
 = hold on to | pv | hoʊld ɑːn tuː | to keep something | elinde tutmak, bırakmamak | Hold on to your ticket.
+= lean on | pv | ˈliːn ɑːn | to rest your weight against something | dayanmak, yaslanmak | Don't lean on that wall; the paint is still wet.
 = anxiety | n | æŋˈzaɪəti | a strong feeling of worry | kaygı | Exams cause a lot of anxiety.
 = fine print | n | ˌfaɪn ˈprɪnt | the hidden conditions of an agreement | (sözleşmedeki) küçük puntolu şartlar, püf noktası | Always read the fine print before you sign.
 = suspect | v | səˈspekt | to think that something is probably true | şüphelenmek, sezmek | I suspect that he forgot the meeting.
-= lean on | pv | ˈliːn ɑːn | to rest your weight against something | dayanmak, yaslanmak | Don't lean on that wall; the paint is still wet.
 ? How did doctors find out about Jo's condition?
 ? What disadvantages does it have?
 ? What does the writer say about comparing ourselves with others?
@@ -104,8 +104,8 @@ She wasn't slow. She'd looked up and reported what she saw. The rest of us have 
 = govern | v | ˈɡʌvərn | to rule a country | yönetmek (ülke) | It is difficult to govern a divided country.
 = bewildering | adj | bɪˈwɪldərɪŋ | very confusing | kafa karıştırıcı | There is a bewildering choice of cheeses.
 = stumble on | pv | ˈstʌmbəl ɑːn | to find something by chance | tesadüfen bulmak | We stumbled on a lovely café.
-= shade | n | ʃeɪd | a particular type of a color | (renk) ton | I like this shade of green.
 = tell apart | pv | tel əˈpɑːrt | to see the difference between two things | ayırt etmek | I can't tell the twins apart.
+= shade | n | ʃeɪd | a particular type of a color | (renk) ton | I like this shade of green.
 = make a point of | phr | meɪk ə pɔɪnt əv | to be sure to do something deliberately | özellikle yapmaya özen göstermek | She makes a point of greeting everyone.
 ? What surprised Gladstone about Homer?
 ? Why does the word for blue usually appear late?
@@ -173,10 +173,10 @@ And ours? We've got more furniture. But birds steer by a magnetic field that pas
 I sometimes think of her, on her twig, in the sort of evening light for which people stop their cars. The sun goes down in eleven colors behind her. She is missing nothing. If you asked her, she'd say that it was dark, and quiet, and that the world was very nearly complete.
 = tenderness | n | ˈtendərnəs | gentle care and affection | şefkat | He spoke of his village with tenderness.
 = twig | n | twɪɡ | a small, thin branch | ince dal | A twig snapped under my foot.
+= furnished | adj | ˈfɜːrnɪʃt | containing furniture or other things | döşeli, donatılmış | We rented a furnished apartment.
 = meadow | n | ˈmedoʊ | a field with grass and flowers | çayır | Cows were standing in the meadow.
 = steer | v | stɪr | to control the direction of movement | yön vermek, dümen tutmak | Sailors used to steer by the stars.
 = leash | n | liːʃ | a line for holding a dog | tasma kayışı | Keep your dog on a leash.
-= furnished | adj | ˈfɜːrnɪʃt | containing furniture or other things | döşeli, donatılmış | We rented a furnished apartment.
 ? Which three signals make up the world of the tick?
 ? What does Uexküll mean by a "bubble"?
 ? What is the point of the final image?

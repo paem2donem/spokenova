@@ -8,10 +8,10 @@ How did she do it? She did not believe in talent. She read books that she really
 A bad doctor is dangerous, and a bad violin player is terrible to listen to. But a language, she said, is useful even when you speak it badly. You can still ask for bread, and you can still make a friend.
 = chemistry | n | ˈkemɪstri | the science of what things are made of | kimya | Chemistry was my favorite subject.
 = novel | n | ˈnɑːvl | a long story in a book | roman | I am reading a novel about the sea.
-= go on | pv | ɡoʊ ˈɑːn | to continue doing something | devam etmek | I made a mistake, but I smiled and went on.
 = cellar | n | ˈselər | a room under a house | bodrum, kiler | They keep the potatoes in the cellar.
 = interpreter | n | ɪnˈtɜːrprətər | a person who says in one language what somebody says in another | sözlü çevirmen | The interpreter sat behind the president.
 = talent | n | ˈtælənt | something that you can do well without learning it | yetenek | He has a talent for music.
+= go on | pv | ɡoʊ ˈɑːn | to continue doing something | devam etmek | I made a mistake, but I smiled and went on.
 ? Why did Kató start to learn English?
 ? How did she learn it?
 ? Why is it not a problem to speak a language badly?
@@ -54,10 +54,10 @@ Many people who live in two languages feel like this, and researchers have looke
 Do we have two personalities, then? I don't think so. A language is more like a room. You pick up the first one at the kitchen table, among aunts and jokes and slamming doors. You pick up the second one in a classroom, so it's still wearing a jacket. When you switch, you walk into a different room and behave the way people do in there.
 There's a simpler reason, too. In a foreign language, we don't say what we want; we say what we can. By the time you've put together a good answer, the conversation has moved on. So you smile and nod, and people take you for a shy person.
 But rooms can be refurnished. Elif started watching comedy shows in English, stole a few lines, and tried them out at work. The first ones fell flat. Last month, she interrupted her boss, exaggerated wildly, and got the last word. She called me right afterward. I've never heard anyone so proud of being rude.
-= prove your point | phr | pruːv jər pɔɪnt | to show that you are right | haklılığını göstermek | You've proved your point, so please stop shouting.
-= slam | v | slæm | to shut with a loud noise | çarparak kapatmak, çarpmak | He left the room and slammed the door.
-= pick up | pv | pɪk ʌp | to learn something without lessons | (dil, alışkanlık) kapmak | He picked up some Spanish on vacation.
 = get the last word | phr | ˌɡet ðə ˌlæst ˈwɜːrd | to say the thing that ends an argument | son sözü söylemek | In our family, my grandmother always gets the last word.
+= prove your point | phr | pruːv jər pɔɪnt | to show that you are right | haklılığını göstermek | You've proved your point, so please stop shouting.
+= pick up | pv | pɪk ʌp | to learn something without lessons | (dil, alışkanlık) kapmak | He picked up some Spanish on vacation.
+= slam | v | slæm | to shut with a loud noise | çarparak kapatmak, çarpmak | He left the room and slammed the door.
 = take for | pv | teɪk fɔːr | to believe by mistake that somebody is something | sanmak | People often take me for a doctor.
 = fall flat | phr | fɔːl flæt | (of a joke) to fail to make people laugh | (espri) tutmamak | His joke about the boss fell flat.
 ? How is Elif different in English?
@@ -153,8 +153,8 @@ I suspect that we love these lists for a less linguistic reason. They hold out t
 = specimen | n | ˈspesəmən | an example of something, collected for study | örnek, numune | The museum has a rare specimen of this butterfly.
 = do without | pv | duː wɪˈðaʊt | to manage although you don't have something | -siz idare etmek | We can do without a car in the city.
 = sentimental | adj | ˌsentɪˈmentl | showing too much soft feeling | aşırı duygusal | He gets sentimental about his old school.
-= hold out | pv | hoʊld aʊt | to offer a hope or a chance | (umut) vermek | The doctors held out little hope.
 = linguistic | adj | lɪŋˈɡwɪstɪk | connected with language | dilsel, dille ilgili | It was a linguistic misunderstanding, not a quarrel.
+= hold out | pv | hoʊld aʊt | to offer a hope or a chance | (umut) vermek | The doctors held out little hope.
 = consoling | adj | kənˈsoʊlɪŋ | making you feel better when you are sad | teselli edici | He found a few consoling words for her.
 ? Why does the writer make fun of the lists?
 ? What makes "kolay gelsin" harder to translate than it looks?

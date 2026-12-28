@@ -10,8 +10,8 @@ A hospital has special machines for the heart, the lungs, and the brain. In thos
 = result | n | rɪˈzʌlt | information that you get from a test | sonuç | I will get my blood test result tomorrow.
 = corridor | n | ˈkɔːrɪdər | a long hall with rooms on both sides | koridor | The nurse walked down the corridor.
 = refuse | v | rɪˈfjuːz | to say no to something | reddetmek | They refuse to talk about it.
-= for free | phr | fɔːr friː | without paying any money | bedava | Children can enter the museum for free.
 = surprising | adj | sərˈpraɪzɪŋ | not expected | şaşırtıcı | It is surprising how quickly people forget.
+= for free | phr | fɔːr friː | without paying any money | bedava | Children can enter the museum for free.
 ? Why did the hospitals turn off their computers?
 ? What surprising thing did the criminals do?
 ? How did the problem begin?
@@ -154,8 +154,8 @@ There's a melancholy comedy in all this. We spend our lives longing for someone 
 = relish | n | ˈrelɪʃ | great enjoyment | büyük zevk, keyif | He described the meal with relish.
 = mortifying | adj | ˈmɔːrtɪfaɪɪŋ | extremely embarrassing | utançtan yerin dibine geçiren | It was mortifying to forget his name.
 = endure | v | ɪnˈdʊr | to suffer something patiently | katlanmak | She could not endure the silence.
-= biased | adj | ˈbaɪəst | unfairly preferring one side | taraflı | Of course I like his songs, but I am biased.
 = notion | n | ˈnoʊʃən | an idea or an understanding | fikir, kavram | He has no notion of time.
+= biased | adj | ˈbaɪəst | unfairly preferring one side | taraflı | Of course I like his songs, but I am biased.
 ? Why did Caesar ask the pirates to raise his ransom?
 ? How do modern criminals decide what to demand?
 ? What does the writer find sad and funny at the same time?

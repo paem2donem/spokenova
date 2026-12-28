@@ -79,10 +79,10 @@ Later, psychologists worked out a way to tell the two types apart, and they foll
 That doesn't mean that you should stop caring. Nobody wants a surgeon who believes in "good enough." The trick is to decide beforehand which things deserve the full search. For most of us, it's a very short list: the person, the work, the place. It probably doesn't include the toaster. For everything else, write down what you need, take the first thing that fits, and close the other tabs.
 By ten past nine, every kitchen in the neighborhood had closed. They ate sandwiches, standing up, in their coats. Daniel had to admit that they were excellent.
 = settle for | pv | ˈsetl fɔːr | to accept something that is not the best | -e razı olmak | We wanted a house but settled for an apartment.
-= apply for | pv | əˈplaɪ fər | to ask for a job or a place, usually in writing | başvurmak | She applied for the job on the last possible day.
 = tell apart | pv | tel əˈpɑːrt | to see the difference between two people or things | ayırt etmek | I can't tell the twins apart.
-= get over | pv | ɡet ˈoʊvər | to stop feeling bad about something | atlatmak, unutmak | It took her a year to get over it.
 = graduate | v | ˈɡrædʒueɪt | to finish your studies at a school or a university | mezun olmak | He graduated in June and started work in July.
+= get over | pv | ɡet ˈoʊvər | to stop feeling bad about something | atlatmak, unutmak | It took her a year to get over it.
+= apply for | pv | əˈplaɪ fər | to ask for a job or a place, usually in writing | başvurmak | She applied for the job on the last possible day.
 = deserve | v | dɪˈzɜːrv | to be good or important enough for something | hak etmek | You deserve a long vacation.
 ? Why doesn't Daniel choose a restaurant?
 ? What did Herbert Simon say about how people decide?
@@ -102,8 +102,8 @@ The animal is named after Jean Buridan, a French philosopher of the fourteenth c
 You'd think that this was a game for philosophers. Then engineers discovered that they had donkeys of their own. A computer constantly has to decide which of two signals arrived first, and if they come at very nearly the same instant, a circuit may hover between yes and no, like a coin standing on its edge. In 1984, the computer scientist Leslie Lamport showed that no design can get rid of this altogether. You can make the hesitation wildly unlikely. You can't make it impossible.
 In our own lives, I suspect, we tend to get it backward. When two options are hard to tell apart, we conclude that the decision must be a difficult one. It's the other way around. If two apartments, two candidates, or two summers are really that close, it can't matter very much which one we take.
 What does cost something is the standing there. The donkey didn't die of a wrong decision. There wasn't one to be had.
-= weigh up | pv | weɪ ʌp | to think carefully about advantages and disadvantages | tartmak, ölçüp biçmek | She weighed up the two offers for a week.
 = identical | adj | aɪˈdentɪkl | exactly the same | tıpatıp aynı | The two rooms are identical.
+= weigh up | pv | weɪ ʌp | to think carefully about advantages and disadvantages | tartmak, ölçüp biçmek | She weighed up the two offers for a week.
 = presumably | adv | prɪˈzuːməbli | very probably, though not certainly | herhâlde, muhtemelen | Presumably, he missed his train.
 = hover | v | ˈhʌvər | to stay in an uncertain place between two things | arada kalmak, asılı durmak | The price hovered around ten dollars.
 = altogether | adv | ˌɔːltəˈɡeðər | completely | tamamen | He gave up sugar altogether.

@@ -6,11 +6,11 @@ In August, the storks flew away to Africa. That was the end of the story, he tho
 Adem called him Yaren, which is an old word for a friend. In 2026, Yaren came back for the fifteenth year. People all over the country wait for the news: Is he here yet? There is a film about the two of them, and a camera shows the nest. The bird has a wife, too. She travels alone and arrives a little later.
 Nobody taught Yaren to do this. He flies thousands of kilometers, over deserts and mountains, and finds one small village and one small boat.
 Does he love the old man, or does he love the fish? That is a fair question. But would all of our own friends still visit us if we never cooked dinner?
+= fisherman | n | ˈfɪʃərmən | a man who catches fish as his job | balıkçı | The fisherman was home before breakfast.
+= anymore | adv | ˌeniˈmɔːr | (after "not") now, when it was different before | artık | She does not live here anymore.
 = stork | n | stɔːrk | a tall white bird with long red legs | leylek | A stork is standing on the roof.
 = nest | n | nest | the place where a bird lays its eggs | yuva | There are three eggs in the nest.
 = arrive | v | əˈraɪv | to get to a place | varmak, gelmek | The train arrives at six.
-= fisherman | n | ˈfɪʃərmən | a man who catches fish as his job | balıkçı | The fisherman was home before breakfast.
-= anymore | adv | ˌeniˈmɔːr | (after "not") now, when it was different before | artık | She does not live here anymore.
 = fair | adj | fer | right and reasonable | haklı, makul | That is a fair price.
 ? How did the friendship begin?
 ? What does the bird do every August, and every spring?
@@ -30,11 +30,11 @@ There was a plan, and there was money. But there were also papers. Who owned the
 Then eight new workers arrived. They did not ask for permission. They worked at night, and they used mud, stones, and trees. When the people from the office came back, the dams were finished, and they were in exactly the right places. The workers were beavers. They had saved the country more than a million dollars.
 The experts were not even surprised. A beaver knows water better than an engineer does, and it repairs its dam every night.
 It is not always so nice. Beavers also cut down fruit trees and put fields under water, and many farmers do not laugh about this story. But the river is clean now, and the rare animals are safe. Everything is perfect. Only the signatures are missing.
+= rare | adj | rer | not seen very often | nadir | This is a very rare bird.
 = dam | n | dæm | a wall that stops or slows a river | baraj, set | They built a dam across the river.
 = sign | v | saɪn | to write your name on a paper | imzalamak | Please sign here.
 = permission | n | pərˈmɪʃn | when somebody says that you may do something | izin | You need permission to take pictures here.
 = mud | n | mʌd | wet, soft earth | çamur | There was mud on his boots.
-= rare | adj | rer | not seen very often | nadir | This is a very rare bird.
 = cut down | pv | kʌt daʊn | to make a tree fall by cutting it | (ağaç) kesmek | They cut down the old tree in the garden.
 ? Why did the river need dams?
 ? Why did the project wait for seven years?
@@ -55,8 +55,8 @@ What's wrong with a hotel? The light. When baby turtles hatch, they head for the
 Haimoff wasn't a scientist, and she didn't represent anybody. What she had was time, a lot of stubborn friends, and no talent for giving up. They wrote to ministers and newspapers, in Turkey and abroad, until a beach that few people had ever heard of was a question of international politics. In 1988, the project was called off, and the area came under protection.
 She stayed on in Dalyan and died there in 2022, at the age of ninety-nine. At night, the beach is still closed to people. The ladies from the sea have never heard of her. They only find, year after year, that nobody is in the way.
 = crawl | v | krɔːl | to move slowly, close to the ground | sürünmek, emeklemek | A beetle was crawling up the wall.
-= head for | pv | hed fɔːr | to move toward a place | -e doğru gitmek, yönelmek | We headed for the nearest café.
 = hatch | v | hætʃ | to come out of an egg | yumurtadan çıkmak | The chicks hatched this morning.
+= head for | pv | hed fɔːr | to move toward a place | -e doğru gitmek, yönelmek | We headed for the nearest café.
 = stubborn | adj | ˈstʌbərn | not willing to change your mind or give up | inatçı | My grandfather is as stubborn as a donkey.
 = call off | pv | kɔːl ɔːf | to decide that a planned thing will not happen | iptal etmek | They called off the match because of the rain.
 = in the way | phr | ɪn ðə weɪ | blocking somebody's path | yolu tıkayan, ayak altında | Your suitcase is in the way.
@@ -105,8 +105,8 @@ None of this is an argument against wolves, only against expecting miracles of t
 = fence off | pv | fens ɔːf | to separate an area with a fence | çitle ayırmak | They fenced off part of the garden for the hens.
 = credit | v | ˈkredɪt | to say that somebody is responsible for something good | (başarıyı) birine bağlamak | She credits her grandmother with her love of books.
 = cling to | pv | klɪŋ tuː | to hold on to something and not want to let go | -e sıkı sıkı tutunmak | He clings to the hope that she'll call.
-= at a stroke | phr | æt ə stroʊk | all at once, with a single action | bir hamlede, bir çırpıda | The new law solved the problem at a stroke.
 = presumably | adv | prɪˈzuːməbli | probably | muhtemelen, herhalde | Presumably, they've missed the train.
+= at a stroke | phr | æt ə stroʊk | all at once, with a single action | bir hamlede, bir çırpıda | The new law solved the problem at a stroke.
 ? How does the popular version of the story go?
 ? What did the researchers with the fenced plots find out?
 ? What does the writer mean by "the hole has changed as well"?

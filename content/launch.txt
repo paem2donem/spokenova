@@ -7,10 +7,10 @@ Then he told them where he came from. That morning, he had flown into space. He 
 A few hours later, the whole world knew that name. There were parties in the streets and pictures in every newspaper. Presidents sent him messages. But the first people who welcomed him back to Earth were a woman with dirty hands and a small girl.
 What do you say at home on an evening like that? "A man fell from the sky today. He was very polite."
 = plant | v | plænt | to put seeds or young plants in the ground | dikmek, ekmek | We plant tomatoes every spring.
+= granddaughter | n | ˈɡrændɔːtər | the daughter of your son or daughter | kız torun | She taught her granddaughter to swim.
 = suddenly | adv | ˈsʌdənli | quickly, when you do not expect it | aniden | Suddenly, the lights went out.
 = spy | n | spaɪ | a person who secretly gets information | casus | The spy had three passports.
 = run away | pv | rʌn əˈweɪ | to leave quickly because you are afraid | kaçmak | The cat will run away if you shout.
-= granddaughter | n | ˈɡrændɔːtər | the daughter of your son or daughter | kız torun | She taught her granddaughter to swim.
 = welcome | v | ˈwelkəm | to greet someone in a friendly way | karşılamak | They came to the door to welcome us.
 ? Why was Anna afraid of the man?
 ? What had Gagarin done that morning?
@@ -56,10 +56,10 @@ Now she sat down at a mechanical calculator and went over every equation for the
 Hardly anyone outside the building knew what she'd done. Recognition came late. She was ninety-seven when a president hung a medal around her neck, and she lived to be a hundred and one. By then, computers had taken over nearly everything. It's worth remembering that one of the first had to be checked by a computer who'd learned to count on the church steps.
 = break down | pv | breɪk daʊn | (of a machine) to stop working | bozulmak | Our car might break down again.
 = stand for | pv | stænd fɔːr | to mean or represent something | anlamına gelmek, temsil etmek | What does this letter stand for?
-= equation | n | ɪˈkweɪʒn | a line of mathematics that says two things are equal | denklem | The board was covered with equations.
 = go over | pv | ɡoʊ ˈoʊvər | to check something carefully | gözden geçirmek | Let's go over the figures once more.
-= recognition | n | ˌrekəɡˈnɪʃən | praise and respect for someone's work | takdir, tanınma | She finally got the recognition she deserved.
+= equation | n | ɪˈkweɪʒn | a line of mathematics that says two things are equal | denklem | The board was covered with equations.
 = figure | n | ˈfɪɡjər | an amount that is given as a number | rakam, sayı | Check the figures again before you send the report.
+= recognition | n | ˌrekəɡˈnɪʃən | praise and respect for someone's work | takdir, tanınma | She finally got the recognition she deserved.
 ? What did Glenn ask for before his flight, and why?
 ? What did the word "computer" mean in those days?
 ? How did Johnson deal with unfair rules?
@@ -177,8 +177,8 @@ Perhaps nothing can be done except to refuse the shortened version. A ladder doe
 = repulsive | adj | rɪˈpʌlsɪv | extremely unpleasant, disgusting | iğrenç | The smell in the cellar was repulsive.
 = handcuffs | n | ˈhændkʌfs | metal rings that the police put on a prisoner's wrists | kelepçe | They led him away in handcuffs.
 = inheritance | n | ɪnˈherɪtəns | something you receive from people who lived before you | miras | The house was part of her inheritance.
-= rung | n | rʌŋ | one of the steps of a ladder | merdiven basamağı | He slipped on the last rung.
 = shorten | v | ˈʃɔːrtən | to make something shorter | kısaltmak | Could you shorten this letter a little?
+= rung | n | rʌŋ | one of the steps of a ladder | merdiven basamağı | He slipped on the last rung.
 ? What did von Braun build before the Moon rocket, and under what conditions?
 ? What does the writer mean by "too useful to be guilty"?
 ? Why does the writer reject the idea of a balance?

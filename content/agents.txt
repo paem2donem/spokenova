@@ -54,11 +54,11 @@ The first two facts are easy to appreciate. The eleven seconds are easier to for
 People who work with agents every day have come up with a few habits. They explain why they need something, not only what they need. They describe what a finished job looks like. They point out what must not be touched, and they ask the agent to stop and check before it sends, pays for, or deletes anything.
 They also start small. Nobody gives an intern the company credit card on the first morning. Trust is built up through little jobs done well, and someone still looks over the results.
 None of this is really new. It is what good managers have always done and what the rest of us skip, because we assume that other people can read our minds. So there may be a welcome side effect to all this practice. Learn to give clear instructions to a machine, and one day your colleagues might understand you, too.
+= intern | n | ˈɪntɜːrn | a student or a beginner who works somewhere to learn the job | stajyer | The new intern asked better questions than any of us.
 = hand over | pv | hænd ˈoʊvər | to give something to someone else so that they are responsible for it | devretmek | She had to hand over the project before her vacation.
 = leave out | pv | liːv aʊt | to not include something | atlamak, dışarıda bırakmak | Don't leave out the address.
 = fill in the gaps | phr | fɪl ɪn ðə ɡæps | to add what is missing | boşlukları doldurmak | He told half the story, and I had to fill in the gaps.
 = come up with | pv | kʌm ʌp wɪð | to think of an idea or a plan | (fikir) bulmak | We need to come up with a better name.
-= intern | n | ˈɪntɜːrn | a student or a beginner who works somewhere to learn the job | stajyer | The new intern asked better questions than any of us.
 = side effect | n | saɪd ɪˈfekt | an extra result that was not planned | yan etki | Better sleep was a pleasant side effect of the walks.
 ? What does the agent do when important information is missing?
 ? What should an agent do before it sends or deletes something?

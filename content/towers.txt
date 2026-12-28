@@ -56,10 +56,10 @@ Neither the people in the tower nor the thousands who lived around it were told 
 And the student? For a long time, nobody knew who had made that call. At least two people have since realized that it might've been them. So if you've got a question that sounds stupid, ask it.
 = call up | pv | kɔːl ʌp | to telephone someone | telefon etmek | I'll call up the bank tomorrow.
 = bring down | pv | brɪŋ daʊn | to make something fall | yıkmak, devirmek | The storm could bring down the old tree.
+= keep quiet | phr | ˌkiːp ˈkwaɪət | to say nothing about something | susmak, ses çıkarmamak | He knew about the problem, but he kept quiet.
 = strengthen | v | ˈstreŋθən | to make something stronger | güçlendirmek | This exercise will strengthen your back.
 = joint | n | dʒɔɪnt | a place where two parts are connected | ek yeri, birleşim | Water was coming through the joint.
 = speak up | pv | spiːk ʌp | to say openly what you think | sesini çıkarmak, açıkça söylemek | Someone has to speak up about this.
-= keep quiet | phr | ˌkiːp ˈkwaɪət | to say nothing about something | susmak, ses çıkarmamak | He knew about the problem, but he kept quiet.
 ? What was unusual about the tower's legs?
 ? Why was the building in danger?
 ? Why has LeMessurier been both praised and criticized?
@@ -106,8 +106,8 @@ It's an admirable standard. There's a tendency among people who repair things, i
 = topple over | pv | ˈtɑːpəl ˈoʊvər | to become unsteady and fall | devrilmek | The pile of books might topple over.
 = prop up | pv | prɑːp ʌp | to stop something from falling by putting something under it | desteklemek, payanda koymak | We had to prop up the old fence.
 = reassuring | adj | ˌriːəˈʃʊrɪŋ | making you feel less worried | güven verici | Her calm voice was reassuring.
-= tendency | n | ˈtendənsi | a way in which something usually happens or develops | eğilim | He has a tendency to talk too much.
 = altogether | adv | ˌɔːltəˈɡeðər | completely | büsbütün | He gave up smoking altogether.
+= tendency | n | ˈtendənsi | a way in which something usually happens or develops | eğilim | He has a tendency to talk too much.
 ? Why was the tower closed in 1990?
 ? How did the engineers finally solve the problem?
 ? Why was the tower not made completely straight?
@@ -174,10 +174,10 @@ The profession has a term for it, "vanity height," and has measured it with the 
 It's an old game. In 1929, two architects, former partners who were no longer on speaking terms, were racing each other for the New York record. One of them had a spire assembled in secret inside his own roof. He waited until his rival had finished and celebrated, and then he had it hoisted through the hole in about an hour and a half. The loser's building is still there, a little shorter and perfectly full of people.
 Before we smile, it might be as well to go home and look around. Most of us keep something up there. There's the third language on the résumé, in which we could at a pinch order soup. There are the Russians on the shelf, at eye level, uncut. A person's occupied height is usually a good deal less than the figure in the brochure.
 I used to find this sad. Lately, I've been less certain. The spire serves no purpose, and it's what you look for from the ferry. No one ever fell in love with a skyline on account of its floor space. What is objectionable isn't the empty top but the little plaque by the elevator that counts it in. When somebody asks how high you go, give them the last floor with a chair and a lamp. The rest they can see for themselves.
-= spire | n | ˈspaɪər | the tall, pointed top of a building | (yapının tepesindeki) sivri kule, külah | You can see the spire from any street in the city.
 = forfeit | v | ˈfɔːrfɪt | to lose something because of a rule or mistake | (hakkını) kaybetmek | You will forfeit your place if you arrive late.
-= hoist | v | hɔɪst | to lift something heavy with ropes or machines | (vinçle) yukarı çekmek | It took six men to hoist the piano.
+= spire | n | ˈspaɪər | the tall, pointed top of a building | (yapının tepesindeki) sivri kule, külah | You can see the spire from any street in the city.
 = rival | n | ˈraɪvəl | a person or company you compete with | rakip | The two brothers became rivals.
+= hoist | v | hɔɪst | to lift something heavy with ropes or machines | (vinçle) yukarı çekmek | It took six men to hoist the piano.
 = at a pinch | phr | æt ə pɪntʃ | only if really necessary | zorda kalınca, idareten | The room sleeps four, or five at a pinch.
 = on account of | phr | ɑːn əˈkaʊnt əv | because of | yüzünden, nedeniyle | The game was canceled on account of rain.
 ? What is "vanity height"?

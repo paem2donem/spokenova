@@ -6,9 +6,9 @@ It was a family business. Every Monday morning, she took her old pocket watch, w
 In 1908, a man made a speech about her. His company also sold the time, but with electricity, through long wires. Her method was old and funny, he said, and perhaps some customers only liked her because she was a woman. The newspapers wrote about it. Everybody wanted to know who this woman was, and after that, she had more customers than before.
 Then came the radio, and later a clock that spoke on the telephone. Time was suddenly free. Ruth did not stop. She walked through the streets with Arnold until 1940, when she was over eighty.
 Her customers could get the time from a machine for nothing. But a machine never asks about your children.
-= customer | n | ˈkʌstəmər | a person who buys something | müşteri | The customer is waiting at the door.
 = pocket watch | n | ˈpɑːkɪt wɑːtʃ | a small clock that you carry in your pocket | cep saati | He still uses his father's pocket watch.
 = compare | v | kəmˈper | to look at two things and see the difference | karşılaştırmak | Compare the prices before you buy.
+= customer | n | ˈkʌstəmər | a person who buys something | müşteri | The customer is waiting at the door.
 = correct | v | kəˈrekt | to make something right | düzeltmek | Please correct my mistakes.
 = speech | n | spiːtʃ | a talk that you give to a group of people | konuşma | His speech was too long.
 = wire | n | ˈwaɪər | a long, thin piece of metal for electricity | tel, kablo | Don't touch that wire!
@@ -78,8 +78,8 @@ The first drop fell after eight years. Since then, there have been only eight mo
 Nobody has ever seen one fall there with their own eyes. It's not for lack of trying. John Mainstone looked after the experiment for more than fifty years. In 1979, he sat by it all Saturday, took Sunday off, and found the drop lying there on Monday. In 1988, he stepped out for a cold drink. Five minutes were enough. In 2000, he was abroad but not worried, since a camera had been set up. The camera broke down. He passed away in 2013. The next drop came down eight months later.
 Today, several cameras are pointed at the funnel, and people all over the world log in to watch nothing happen. The tenth drop has been growing since 2014.
 Is it still science? Hardly anyone expects to learn anything new. But most of us get annoyed when a page takes three seconds to load, and there's something soothing about a thing that doesn't care about us in the least. Look it up and see for yourself. You'll have a strong feeling that it's just about to fall. Everybody does.
-= in a rush | phr | ɪn ə rʌʃ | needing to do something quickly | acelesi olan | Sorry, I'm in a rush this morning.
 = liquid | n | ˈlɪkwɪd | something that flows, like water | sıvı | This liquid is used for cleaning.
+= in a rush | phr | ɪn ə rʌʃ | needing to do something quickly | acelesi olan | Sorry, I'm in a rush this morning.
 = take off | pv | teɪk ɔːf | to have time away from work | izin yapmak | I'm going to take Friday off.
 = pass away | pv | pæs əˈweɪ | to die | vefat etmek | Her grandfather passed away last winter.
 = in the least | phr | ɪn ðə liːst | at all (in negative sentences) | hiç, zerre kadar | I was not in the least surprised.
@@ -128,8 +128,8 @@ It's a sensible decision, and I can't help feeling a slight pang. From the first
 = wobble | v | ˈwɑːbəl | to move from side to side in an unsteady way | sallanmak, yalpalamak | This table wobbles.
 = insert | v | ɪnˈsɜːrt | to put something into something else | eklemek, yerleştirmek | Insert the key and turn it.
 = knock out | pv | nɑːk aʊt | to stop something from working | devre dışı bırakmak | The storm knocked out the power.
-= pang | n | pæŋ | a sudden, sharp feeling of sadness or pain | ani sızı, burukluk | I felt a pang of guilt.
 = descendant | n | dɪˈsendənt | a person who comes after you in your family | torun, soyundan gelen | He is a descendant of a famous poet.
+= pang | n | pæŋ | a sudden, sharp feeling of sadness or pain | ani sızı, burukluk | I felt a pang of guilt.
 ? Why were leap seconds necessary?
 ? What trouble did they cause?
 ? What has changed, in the writer's view, with the decision of 2026?

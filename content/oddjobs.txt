@@ -5,11 +5,11 @@ Today, your phone wakes you up. A hundred years ago, in the cities of England, i
 Work in the factories began very early. If you were late, you lost money, or even your job. But clocks were expensive, and many workers did not have one. So they paid a few pennies a week, and every morning, somebody came to their window. Some knocker-ups had a very long stick and knocked on the glass upstairs. In London, a woman called Mary Smith had a better idea. She had a long tube, and she shot small, dry peas at the windows. She did not go away before somebody looked out.
 It was not an easy job. You had to be loud, but not too loud. If the neighbors woke up too, they got a free service, and that was bad for business.
 When clocks became cheaper, the job slowly disappeared. But one question is still funny. If the knocker-up wakes up everybody, who wakes up the knocker-up? The answer is simple. Many of them stayed awake all night. They went to bed when the whole street was up.
-= wake up | pv | weɪk ʌp | to stop sleeping, or to make someone stop sleeping | uyanmak, uyandırmak | Please wake me up at seven.
 = knock | v | nɑːk | to hit a door or window to make a sound | (kapıya, cama) vurmak | Someone is knocking on the door.
 = tube | n | tuːb | something long, round, and empty inside | boru, tüp | He looked through a paper tube.
 = loud | adj | laʊd | making a lot of noise | gürültülü, yüksek sesli | The music is too loud.
 = neighbor | n | ˈneɪbər | a person who lives next to you | komşu | Our neighbor has three cats.
+= wake up | pv | weɪk ʌp | to stop sleeping, or to make someone stop sleeping | uyanmak, uyandırmak | Please wake me up at seven.
 = awake | adj | əˈweɪk | not sleeping | uyanık | Are you still awake?
 ? Why did workers need a knocker-up?
 ? How did Mary Smith do her job?
@@ -151,10 +151,10 @@ Dostoevsky, who had done four years' hard labor in Siberia, considered how one m
 We ask whether work is well paid, whether it's secure, whether it's safe. Try another question. Forget your title and think of last week. Who would have missed it?
 = dread | v | dred | to be very afraid of something that will happen | ödü kopmak, çok korkmak | I dread Monday mornings.
 = abolish | v | əˈbɑːlɪʃ | to officially end a law, system, or job | kaldırmak, lağvetmek | The country abolished the death penalty.
+= confession | n | kənˈfeʃn | an admission of something one would rather hide | itiraf | It was less an apology than a confession.
 = pointless | adj | ˈpɔɪntləs | having no purpose | anlamsız, boşuna | It's pointless to argue with him.
 = touch a nerve | phr | tʌtʃ ə nɜːrv | to mention something that people feel strongly about | damarına basmak | Her question had touched a nerve.
 = by a wide margin | phr | baɪ ə waɪd ˈmɑːrdʒɪn | by a large amount | büyük farkla | Our team won by a wide margin.
-= confession | n | kənˈfeʃn | an admission of something one would rather hide | itiraf | It was less an apology than a confession.
 ? What did Graeber claim, and what did later research show?
 ? In which respect was he right after all?
 ? What distinguishes the prisoners' wall from the heap of earth?

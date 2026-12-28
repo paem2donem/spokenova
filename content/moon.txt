@@ -6,12 +6,12 @@ Neil Armstrong and Buzz Aldrin came back into their small spacecraft after the w
 It was a very important switch. Without it, they could not start the engine, and without the engine, they could not go home. They told the people on Earth about it and tried to sleep. That cannot have been easy.
 In the morning, Aldrin had an idea. He did not want to put his finger or a piece of metal into the hole, because there was electricity inside. But he had a pen with a plastic end in his pocket. He pushed it into the hole. The switch stayed in, and a little later, the engine started.
 He kept the pen, of course. The trip to the Moon cost billions of dollars, and at the end, it was saved by something from an office drawer.
+= spacecraft | n | ˈspeɪskræft | a machine that carries people or things through space | uzay aracı | The spacecraft was not much bigger than a car.
 = narrow | adj | ˈneroʊ | not wide | dar | The streets in the old town are narrow.
 = switch | n | swɪtʃ | a small thing that you press to turn something on or off | düğme, anahtar | Where is the light switch?
 = break off | pv | breɪk ɔːf | to come away from something because of force | kopmak | The handle broke off this morning.
 = electricity | n | ɪˌlekˈtrɪsəti | the power that we use for lights and machines | elektrik | The electricity went off for an hour.
 = push | v | pʊʃ | to move something away from you with your hand | itmek, bastırmak | Push the door gently.
-= spacecraft | n | ˈspeɪskræft | a machine that carries people or things through space | uzay aracı | The spacecraft was not much bigger than a car.
 ? What did Aldrin find on the floor?
 ? Why did he not use his finger?
 ? How did he solve the problem?
@@ -30,8 +30,8 @@ There is no air on the Moon, so you cannot smell anything while you are walking 
 They did not enjoy that dust. There is no wind or water on the Moon, so the tiny stones never become round. Each piece is as sharp as broken glass. It cut into their gloves, and it stuck to everything. One astronaut, Harrison Schmitt, started to sneeze. He joked that he had hay fever from the Moon.
 Strangely, the dust here on Earth does not smell of anything. Nobody is completely sure why. Perhaps the smell came from the first meeting of the dust with air and water, and it happened only once.
 Today, engineers are working on this problem again, because people want to stay on the Moon for longer. They need better doors, suits, and brushes. It is a beautiful dream, but first, somebody has to do the cleaning.
-= dust | n | dʌst | very small dry pieces of dirt | toz | There is dust on all the shelves.
 = helmet | n | ˈhelmɪt | a hard hat that protects your head | kask | Always wear a helmet on your bike.
+= dust | n | dʌst | very small dry pieces of dirt | toz | There is dust on all the shelves.
 = sharp | adj | ʃɑːrp | able to cut easily | keskin | This knife is not sharp enough.
 = sneeze | v | sniːz | to blow air out of your nose suddenly | hapşırmak | Flowers make me sneeze.
 = completely | adv | kəmˈpliːtli | totally, in every way | tamamen | I completely forgot your birthday.
@@ -54,11 +54,11 @@ The mission was called Artemis II. It took off from Florida on April 1, a date t
 On April 6, they passed the point where the crew of Apollo 13 had turned around in 1970, and they went on. At more than 252,000 miles from home, no human beings had ever been so far away. Then they slipped behind the Moon, and for about forty minutes, they were cut off from everyone. No radio, no news, no advice. Just four people and an old, battered landscape rolling past.
 One small moment got around the world faster than any of the numbers. The crew had picked out a bright crater and asked for it to be called Carroll. That was the name of Wiseman's wife, who had died of cancer in 2020. For a while, nobody on the radio could speak.
 Ten days after takeoff, they came down in the Pacific. At the welcome ceremony, they didn't talk much about engines. They talked about each other. Going that far, it seems, does something to people, and it isn't easy to put into words. But somewhere on the edge of the near side, on clear nights, a small bright spot now has a woman's name.
-= landscape | n | ˈlændskeɪp | everything you see when you look across an area of land | manzara, arazi | The landscape looked like the surface of another planet.
 = in one piece | phr | ɪn wʌn piːs | safe and not hurt or damaged | sapasağlam | The vase arrived in one piece.
 = battered | adj | ˈbætərd | old and damaged | yıpranmış, hırpalanmış | He carried a battered suitcase.
-= crater | n | ˈkreɪtər | a large round hole made by something that fell from the sky | krater | The crater is so big that a city would fit into it.
+= landscape | n | ˈlændskeɪp | everything you see when you look across an area of land | manzara, arazi | The landscape looked like the surface of another planet.
 = pick out | pv | pɪk aʊt | to choose or recognize among many things | seçmek | Can you pick out a present for her?
+= crater | n | ˈkreɪtər | a large round hole made by something that fell from the sky | krater | The crater is so big that a city would fit into it.
 = put into words | phr | pʊt ˈɪntuː wɜːrdz | to express in language | sözcüklere dökmek | It is hard to put my feelings into words.
 ? What was the purpose of the mission?
 ? What happened while they were behind the Moon?
@@ -172,12 +172,12 @@ Twenty-four men went to the Moon in the first age of its exploration, and nearly
 It's customary to regret that no poet was sent. I'm not so sure. A poet would have come equipped with the word silver. He would have been obliged to say something on the ladder, and every subsequent visitor would've had to look at the place through it. What we have instead is a set of honest men defeated in public, year after year, by an adjective.
 Now and then, something got through. Buzz Aldrin, stepping onto that plain of ash, called it magnificent desolation, two words at odds with each other, and it's hard to see how they could be bettered. Alan Bean, who had walked on the Ocean of Storms, resigned from NASA and spent the rest of his days painting it. He mixed in a little dust from the patches of his old space suit, and he put in blues and violets nobody had photographed. A scientist, he used to say, would have painted the place gray.
 All of us have some small Moon of this kind, a hospital corridor at dawn, the first hour of a child, to which we've been and others haven't. Asked about it, we say that it was quite something. The failure isn't one of vocabulary. Words are made for sharing what is common, and we had been, for once, somewhere that was not. The decent response, from a listener, is not to ask again but to notice the pause.
+= remainder | n | rɪˈmeɪndər | the part that is left | geri kalan | He slept for the remainder of the trip.
 = witness | n | ˈwɪtnəs | a person who sees an event | tanık | There was no witness to the accident.
 = customary | adj | ˈkʌstəmeri | usual, normally done | alışılmış, âdet olan | It is customary to leave a tip here.
 = subsequent | adj | ˈsʌbsɪkwənt | coming after something else | sonraki | The first attempt failed, but subsequent ones worked.
 = desolation | n | ˌdesəˈleɪʃən | the state of being empty and without life | ıssızlık, terk edilmişlik | The desolation of the winter beach surprised us.
 = at odds with | phr | æt ɑːdz wɪð | in disagreement or conflict with | çelişen, uyuşmayan | His words are at odds with his actions.
-= remainder | n | rɪˈmeɪndər | the part that is left | geri kalan | He slept for the remainder of the trip.
 ? Why does the writer think that sending a poet might have been a mistake?
 ? What did Alan Bean do after leaving NASA?
 ? How should a listener react, according to the final sentence?

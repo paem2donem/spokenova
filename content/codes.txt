@@ -55,8 +55,8 @@ Suddenly, she could picture the man at the other end. He had been told to send a
 It was a gift. With the original message in her hands, Mavis and her colleagues could work out how the machine was wired. Soon afterward, messages of this kind gave away the plans for an attack in the Mediterranean, and the Italian navy suffered a heavy defeat at Matapan.
 Codes are designed by mathematicians, but they're used by people who are tired and want their lunch. Mavis didn't beat the machine. She understood the man who was supposed to be operating it.
 = nonsense | n | ˈnɑːnsens | words that have no meaning | anlamsız söz, saçmalık | The letter was complete nonsense.
-= go through | pv | ɡoʊ θruː | to examine something carefully | baştan sona incelemek | Let's go through the list once more.
 = scramble | v | ˈskræmbl | to mix up the order of something so that it makes no sense | karıştırmak, birbirine katmak | The letters were scrambled, so the word was hard to read.
+= go through | pv | ɡoʊ θruː | to examine something carefully | baştan sona incelemek | Let's go through the list once more.
 = over and over again | phr | ˈoʊvər ən ˈoʊvər əˈɡen | many times | tekrar tekrar | He watched the same film over and over again.
 = defeat | n | dɪˈfiːt | the loss of a battle, a game, or an election | yenilgi | It was the team's worst defeat in ten years.
 = supposed to | phr | səˈpoʊzd tuː | expected to do something because of a rule or a plan | -mesi gereken | You are supposed to knock first.
@@ -150,12 +150,12 @@ In the summer of 2025, Sanborn, nearing eighty, announced that he would sell the
 There followed a scene that no novelist would dare to invent, in which the whole weight of the law was brought to bear on two men to prevent them from telling us what a sculpture says. To their credit, they had no wish to tell. The sale went ahead.
 And how did the enthusiasts take the news? Hardly any demanded to be told. Many were appalled that they might be. An answer, one gathers, was never quite what they were after. They had wanted to arrive at it, and it's no use to a mountaineer to be informed of the view.
 We are apt to regard a riddle as a box with something in it, so that the box may be thrown away once it's open. Kryptos suggests the reverse. Somewhere there now exists a sheet of paper on which the mystery is solved, and it is the least interesting object in the entire story.
+= mere | adj | mɪr | nothing more than | yalnızca, sadece | She was a mere child when it happened.
 = defy | v | dɪˈfaɪ | to be impossible to solve or explain; to refuse to obey | meydan okumak, (çözüme) direnmek | Some problems defy every solution.
 = oversight | n | ˈoʊvərsaɪt | a mistake made because you did not notice something | gözden kaçırma, dalgınlık | My name was left out by an oversight.
 = bring to bear on | phr | brɪŋ tuː ber ɑːn | to use power or influence on someone | (baskı, güç) uygulamak | Great pressure was brought to bear on the minister.
 = appalled | adj | əˈpɔːld | shocked and upset | dehşete düşmüş | We were appalled at the price.
 = gather | v | ˈɡæðər | to understand something from what you have heard | anlamak, çıkarmak | I gather that you two know each other.
-= mere | adj | mɪr | nothing more than | yalnızca, sadece | She was a mere child when it happened.
 ? How did the two writers find the solution?
 ? How did many enthusiasts react to the news?
 ? What does the comparison with a mountaineer express?
@@ -175,10 +175,10 @@ There they stood for more than a century, until a penniless student called John 
 I have come to think that this comedy contains the whole truth about secrets. The perfect secret is easily kept. One need only refrain from writing it down. But there are very few of us who really want to be unknown. What we want is to be difficult, to be found out slowly, by somebody prepared to take trouble, and forgiven by the time he gets to the end.
 So we speak in hints, and leave the drawer not quite closed, and are wounded when nobody pulls at it. The key is seldom far away. It is generally in plain view, on a nearby shelf, waiting for someone to ask.
 = candor | n | ˈkændər | the quality of being honest and open | açık sözlülük | I appreciate your candor.
-= delicate | adj | ˈdelɪkət | needing to be treated with care | hassas, nazik | Money is a delicate subject in this family.
 = shorthand | n | ˈʃɔːrthænd | a system of quick signs that stand for words and sounds | steno | She took down the whole speech in shorthand.
-= refrain | v | rɪˈfreɪn | to stop yourself from doing something | kendini tutmak, kaçınmak | Please refrain from smoking here.
+= delicate | adj | ˈdelɪkət | needing to be treated with care | hassas, nazik | Money is a delicate subject in this family.
 = penniless | adj | ˈpeniləs | having no money at all | meteliksiz, beş parasız | He arrived penniless and died the owner of three hotels.
+= refrain | v | rɪˈfreɪn | to stop yourself from doing something | kendini tutmak, kaçınmak | Please refrain from smoking here.
 = in plain view | phr | ɪn pleɪn vjuː | easy for everyone to see | göz önünde | He left his wallet in plain view.
 ? How did Pepys try to hide what he wrote?
 ? What did nobody tell John Smith?

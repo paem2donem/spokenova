@@ -53,11 +53,11 @@ Let's start with the talks. If they were "friendly," either everybody agreed or 
 Next come the warnings. A country that is "following events closely" isn't going to do anything. A country that is "concerned" would like you to know that it has noticed. "Deeply concerned" means that somebody had to work on a Sunday. But when it "reserves the right to act," turn up the volume. That one is serious.
 Why don't they simply say what they mean? It has nothing to do with being afraid. A plain word is hard to take back. If a minister calls another one a liar on Monday, she can hardly sit down to lunch with him on Thursday. The careful words leave a door open for both of them, and nobody has to climb out of a window.
 You speak this language, too. "We should have lunch sometime" means that you won't. "I'll think about it" means no. And if somebody comes home late and hears the words "I'm not angry," he'd better have flowers with him. That's not a statement. It's a full and frank exchange of views that hasn't started yet.
-= liar | n | ˈlaɪər | a person who doesn't tell the truth | yalancı | You don't have to believe me, but I'm not a liar.
 = carry on | pv | ˈkæri ɑːn | to continue doing something | devam etmek | Please carry on with your work.
 = frank | adj | fræŋk | honest and direct | açık sözlü, samimi | Let me be frank with you.
 = concerned | adj | kənˈsɜːrnd | worried | endişeli, kaygılı | We're concerned about his health.
 = take back | pv | teɪk bæk | to say that something you said was wrong | (sözünü) geri almak | I take it back. You were right.
+= liar | n | ˈlaɪər | a person who doesn't tell the truth | yalancı | You don't have to believe me, but I'm not a liar.
 = statement | n | ˈsteɪtmənt | something that you say or write officially | açıklama, beyan | The minister read out a statement.
 ? What does "a full and frank exchange of views" probably mean?
 ? Why don't diplomats use plain words?
@@ -76,11 +76,11 @@ On Christmas Eve 1914, British soldiers in Belgium heard something strange from 
 In the morning, a man climbed out, held up his empty hands, and set off across the frozen mud. Nobody shot him. Somebody came toward him from the other side. Before long, there were hundreds of them. They swapped cigarettes and buttons, passed around pictures of their children, and buried the dead, who had been lying there for weeks. In some places, they kicked a ball around.
 No general had ordered it, and the generals were furious. What if the men refused to go back to shooting at people whose names they knew? So it had to end, and it did. Later that week, on one part of the front, a British captain fired three shots into the air and put up a flag that said "Merry Christmas." The Germans held up a sheet with "Thank you" on it. The two captains bowed to each other and climbed down, and the war was on again. It went on for almost four more years.
 You can read this as a sad story, because it didn't change anything. But think about what those men had been told about each other for months, and how long it took to forget it. One song, a few candles, and a night. After that, the officers on both sides made very sure that it never happened again. They knew exactly how dangerous it was.
-= before long | phr | bɪˌfɔːr ˈlɔːŋ | soon, after a short time | çok geçmeden | Before long, everyone in the office was doing it.
+= candle | n | ˈkændl | a stick of wax that gives light when it burns | mum | We ate by the light of a single candle.
 = set off | pv | set ɔːf | to start a journey | yola çıkmak | They set off early in the morning.
+= before long | phr | bɪˌfɔːr ˈlɔːŋ | soon, after a short time | çok geçmeden | Before long, everyone in the office was doing it.
 = pass around | pv | pæs əˈraʊnd | to give something from one person to the next | elden ele dolaştırmak | She passed around a box of cookies.
 = bury | v | ˈberi | to put a dead person in the ground | gömmek | He was buried in his village.
-= candle | n | ˈkændl | a stick of wax that gives light when it burns | mum | We ate by the light of a single candle.
 = sheet | n | ʃiːt | a large piece of cloth that you put on a bed | çarşaf | They used an old sheet as a movie screen.
 ? How did the truce begin?
 ? Why were the generals so angry?
@@ -150,10 +150,10 @@ So we don't know. I find that this makes him greater rather than smaller. A cata
 Presumably, there have been others: at desks, in cockpits, in kitchens, late at night, somebody who said, "Let's wait until morning." We're walking about in the world that they left standing, and we complain about the weather.
 = beside yourself | phr | bɪˈsaɪd jərˈself | extremely upset or angry | kendinden geçmiş, çılgına dönmüş | She was beside herself with worry.
 = talk out of | phr | tɔːk aʊt əv | to persuade someone not to do something | vazgeçirmek, caydırmak | I talked him out of selling the house.
+= hesitant | adj | ˈhezɪtənt | not sure enough to act or speak quickly | tereddütlü, çekingen | She gave a hesitant smile and sat down.
 = earshot | n | ˈɪrʃɑːt | the distance within which you can hear something | duyma mesafesi | Wait until the children are out of earshot.
 = play down | pv | pleɪ daʊn | to make something seem less important | önemsiz göstermek | The company played down the problem.
 = prevent | v | prɪˈvent | to stop something from happening | önlemek, engellemek | Seat belts prevent serious injuries.
-= hesitant | adj | ˈhezɪtənt | not sure enough to act or speak quickly | tereddütlü, çekingen | She gave a hesitant smile and sat down.
 ? What was happening on board, according to the witness?
 ? Why are the historians cautious?
 ? Why can't there be a monument to Arkhipov, in the writer's view?

@@ -6,10 +6,10 @@ An old man was sitting on a bench in the hall. He had a small bag and a wet coat
 "Big day?" he asked. "Very big," she said. "Everything must be perfect." He looked through the open door at the table. "Your flowers are beautiful," he said, "but they are too tall. People will not see each other's faces." He was right. Together, they cut the flowers and put them in small glasses.
 At ten, five black cars arrived. An ambassador jumped out of the first one, and his face was white. "We lost him!" he said. "He was not at the hotel. He likes to walk." Then he looked past Elif and stopped. "Good morning, Minister."
 The old man stood up and gave Elif his empty glass. "I have had many welcomes," he said. "This was the best one. You gave it before you knew my name."
-= ambassador | n | æmˈbæsədər | a person who speaks for their country in another country | büyükelçi | The ambassador speaks four languages.
-= bench | n | bentʃ | a long seat for two or more people | bank | We sat on a bench in the park.
 = faraway | adj | ˌfɑːrəˈweɪ | a long way from here | uzak | She likes stories about faraway places.
+= bench | n | bentʃ | a long seat for two or more people | bank | We sat on a bench in the park.
 = tall | adj | tɔːl | high | uzun (boylu), yüksek | The trees here are very tall.
+= ambassador | n | æmˈbæsədər | a person who speaks for their country in another country | büyükelçi | The ambassador speaks four languages.
 = empty | adj | ˈempti | with nothing inside | boş | The bottle is empty.
 = welcome | n | ˈwelkəm | the way you greet a person who arrives | karşılama | They gave us a warm welcome.
 ? Why was Elif nervous?
@@ -79,8 +79,8 @@ Neither side is lazy or rude. Some people live by the clock, and others live by 
 So when you put together a program for foreign guests, don't leave time to luck. Say it out loud: "The bus leaves at nine. Nine means nine." Build in half an hour that nobody knows about. And when someone turns up late with a big smile, don't take it personally. He isn't telling you that you're unimportant. Very probably, he met somebody on the way and thought that people come before clocks.
 = complain | v | kəmˈpleɪn | to say that you are not happy about something | şikâyet etmek | The guests complained about the noise.
 = apologize | v | əˈpɑːlədʒaɪz | to say sorry | özür dilemek | He apologized for the delay.
-= strict | adj | strɪkt | making sure that rules are followed | katı, sıkı | Our teacher was very strict.
 = live by | pv | ˈlɪv baɪ | to follow a rule or an idea in everything you do | …-e göre yaşamak | That's a nice sentence, but it's a hard one to live by.
+= strict | adj | strɪkt | making sure that rules are followed | katı, sıkı | Our teacher was very strict.
 = build in | pv | bɪld ɪn | to include something in a plan from the start | (plana) dahil etmek | Build in some time for coffee.
 = take personally | phr | teɪk ˈpɜːrsənəli | to feel hurt because you think something is about you | üstüne alınmak | Don't take it personally. He's like that with everybody.
 ? Why did the train company apologize?

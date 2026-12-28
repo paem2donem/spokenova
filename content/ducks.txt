@@ -32,9 +32,9 @@ But there is a second answer. In the 1920s, the big lamp companies of the world 
 One night, of course, the old lamp in Livermore will go out. All the firemen there have the same wish: not on my shift.
 = ceiling | n | ˈsiːlɪŋ | the top part of a room, over your head | tavan | There is a spider on the ceiling.
 = bulb | n | bʌlb | the glass part of a lamp that gives light | ampul | We need a new bulb for the kitchen.
+= weak | adj | wiːk | not strong | zayıf | The light is too weak for reading.
 = boots | n | buːts | strong shoes that cover your feet and ankles | bot, çizme | Take off your boots, please.
 = turn off | pv | tɜːrn ɔːf | to stop a machine or a light | kapatmak, söndürmek | Turn off the light, please.
-= weak | adj | wiːk | not strong | zayıf | The light is too weak for reading.
 = shift | n | ʃɪft | the hours that you work before other people take your place | vardiya | My shift ends at eight.
 ? What is special about the bulb in Livermore?
 ? Why does it live so long?
@@ -79,11 +79,11 @@ Usually, it's something ridiculous: a crumb, a loose wire, a part that costs thi
 Does it save the planet? One toaster at a time, hardly. But other things get fixed, too. There's an old man who comes every time with the same radio. It works perfectly. Nobody has ever pointed this out to him.
 Last week, I took my coffee grinder. The engineer listened to it, nodded, and handed me the screwdriver. It's louder than before, and I've never been so proud of a noise.
 = fed up with | adj | fed ʌp wɪð | annoyed or bored because something has gone on too long | -den bıkmış | I'm fed up with this rain.
-= loose | adj | luːs | not firmly fixed in its place | gevşek | One of the screws is loose.
 = catch on | pv | kætʃ ɑːn | to become popular | tutulmak, yaygınlaşmak | The game caught on very quickly.
 = drop off | pv | drɑːp ɔːf | to take something or somebody to a place and leave them there | bırakmak | I dropped off the keys at your office.
-= guarantee | n | ˌɡerənˈtiː | a promise by a company to repair or replace what it sells | garanti | The phone broke a week after the guarantee ended.
 = screwdriver | n | ˈskruːdraɪvər | a tool for turning screws | tornavida | All you need is a small screwdriver and some patience.
+= loose | adj | luːs | not firmly fixed in its place | gevşek | One of the screws is loose.
+= guarantee | n | ˌɡerənˈtiː | a promise by a company to repair or replace what it sells | garanti | The phone broke a week after the guarantee ended.
 ? How does a Repair Café work?
 ? What makes many products hard to repair?
 ? Why does the old man really come?
@@ -154,8 +154,8 @@ The opposite mistake is just as comfortable, though: if it's all the fault of a 
 = grave | adj | ɡreɪv | very serious | ağırbaşlı, ciddi | She listened with a grave expression.
 = for all | prep | fɔːr ɔːl | in spite of | -e rağmen | For all his money, he isn't happy.
 = oblige | v | əˈblaɪdʒ | to force somebody to do something by law or duty | mecbur etmek | The contract obliges us to pay in advance.
-= object | v | əbˈdʒekt | to say that you are against something | itiraz etmek | Nobody objected to the plan.
 = masterpiece | n | ˈmæstərpiːs | a work of extraordinary skill | başyapıt | He dismissed his masterpiece as a morning's work.
+= object | v | əbˈdʒekt | to say that you are against something | itiraz etmek | Nobody objected to the plan.
 ? What did viewers see in the advertisement, and what didn't they know?
 ? Which question was replaced by which?
 ? What does the writer say about the "opposite mistake"?

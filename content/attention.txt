@@ -10,8 +10,8 @@ Something walked through your day today, too, and you did not notice it. It was 
 = chest | n | tʃest | the front of your body, under your neck | göğüs | The doctor listened to my chest.
 = lung | n | lʌŋ | one of the two parts of the body that you breathe with | akciğer | Smoking is bad for your lungs.
 = spot | n | spɑːt | a small round mark | nokta, leke | There is a red spot on your shirt.
-= flashlight | n | ˈflæʃlaɪt | a small light that you carry in your hand | el feneri | Take a flashlight; it is dark outside.
 = straight | adv | streɪt | in a direct line | doğrudan, dümdüz | He looked straight into my eyes.
+= flashlight | n | ˈflæʃlaɪt | a small light that you carry in your hand | el feneri | Take a flashlight; it is dark outside.
 ? What did people have to do while they watched the video?
 ? What happened in the test with the doctors?
 ? Why does the writer talk about a flashlight?
@@ -31,10 +31,10 @@ Then the door closed. After fifteen minutes, the scientists looked at the number
 Why? Maybe they were bored. Maybe they only wanted to know if it still hurt. It seems that for many of us, something bad is better than nothing at all.
 Nobody puts us in a room like that. But many of us have a button in our pocket, and we press it at the bus stop, in the elevator, and in bed. So try it today. Sit down for fifteen minutes with a cup of tea, without your phone. First, you will hear the clock, and then the neighbors. And after a while, you may hear somebody who has been waiting a long time to talk to you.
 = alone | adj | əˈloʊn | without other people | yalnız | I was alone in the house.
+= electric | adj | ɪˈlektrɪk | working with electricity or made by it | elektrikli, elektrik | He got a small electric shock from the old lamp.
 = shock | n | ʃɑːk | a sudden pain from electricity | elektrik çarpması | I got a shock from the old lamp.
 = press | v | pres | to push something with your finger | basmak | Press the green button to start.
 = bored | adj | bɔːrd | feeling that something is not interesting | canı sıkılmış | The children were bored in the car.
-= electric | adj | ɪˈlektrɪk | working with electricity or made by it | elektrikli, elektrik | He got a small electric shock from the old lamp.
 = after a while | adv | ˈæftər ə waɪl | when some time has passed | bir süre sonra | After a while, the rain stopped.
 ? What were the rules in the room?
 ? What did many people do, and why?
@@ -54,8 +54,8 @@ Within weeks, about 4.7 million accounts had been shut down. And yet the share o
 Critics feel that they were right all along. You only drive kids into corners where nobody is watching, they say, and you take away the one place where a lonely fifteen-year-old in a small town has found friends. Supporters point out that some children get hold of alcohol, too, and nobody wants to do away with that age limit. A rule doesn't have to work perfectly. It has to be there when a daughter says, "But everybody has one!"
 A single family can hardly opt out alone. If your child is the only one without an account, you haven't protected her; you've left her out. A law lets everybody stop at the same time.
 Other countries are following. They're all watching Australia as if it were an experiment, which it is. Meanwhile, there's a question that no law mentions. If it's so bad for us at fifteen, what does it do to us at forty-five?
-= fine | v | faɪn | to make someone pay money as a punishment | para cezası kesmek | He was fined for driving too fast.
 = keep out | pv | kiːp aʊt | to stop somebody from entering | dışarıda tutmak, sokmamak | The fence keeps the dogs out.
+= fine | v | faɪn | to make someone pay money as a punishment | para cezası kesmek | He was fined for driving too fast.
 = critic | n | ˈkrɪtɪk | a person who says what is wrong with an idea or a plan | eleştirmen, karşı çıkan | Critics say that the law came ten years too late.
 = do away with | pv | duː əˈweɪ wɪð | to end something, such as a rule | kaldırmak, son vermek | The school did away with uniforms.
 = opt out | pv | ɑːpt aʊt | to choose not to take part in something | dışında kalmayı seçmek | You can opt out of these emails.
