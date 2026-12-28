@@ -283,7 +283,7 @@ function inflected(w) {
   if (WHOSE.test(w)) return (t) => WHOSE.test(t);
   if (SELF.test(w)) return (t) => SELF.test(t);
   if (SMALL.test(w)) return (t) => t === w;
-  const all = new Set([w, `${w}s`, `${w}es`, `${w}ly`, ...(IRREGULAR[w] ?? [])]);
+  const all = new Set([w, `${w}s`, `${w}es`, `${w}ly`, ...(w.endsWith('ie') ? [`${w}d`, `${w.slice(0, -2)}ying`] : []), ...(IRREGULAR[w] ?? [])]);
   const stem = w.endsWith('ie') ? [w] : /[^aeiou]y$/.test(w) ? [w, w.slice(0, -1) + 'i'] : w.endsWith('e') ? [w.slice(0, -1)] : /[^aeiou][aeiou][bdglmnprt]$/.test(w) ? [w, w + w.at(-1)] : [w];
   for (const x of stem) for (const end of ['ed', 'ing', 'er', 'est', 'es']) all.add(x + end);
   return (t) => all.has(t) || all.has(t.replace(/'s$/, ''));
