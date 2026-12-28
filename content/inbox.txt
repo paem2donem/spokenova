@@ -1,0 +1,192 @@
+@ work | 10 | Bir ofis masasına yığılmış yüzlerce beyaz zarf
+
+# 5 | A Snail, a Monkey, and a Dog
+In 1971, an American engineer called Ray Tomlinson was sitting in a room with two big computers. They stood next to each other, and he sent a message from one to the other. It was the first email of this kind. What did it say? Later, he could not remember. It was nothing important, maybe just some letters from the top of the keyboard.
+He had one small problem. The computer had to know two things, the name of the person and the name of the machine. He needed a sign between them. He looked at his keyboard and chose @. Nobody has this sign in their name, and in those days, almost nobody used it.
+Today we type it all the time, but people do not agree about what it looks like. In Italy, it is a snail. In the Netherlands, it is a little monkey's tail. Russians call it a dog, Danes see an elephant, and Hungarians see a worm. English is the most boring language of all. It just says "at."
+When Tomlinson showed his idea to a colleague, he asked him not to tell anyone. It was not really their job, and he did not want any trouble. Fortunately, somebody told.
+= message | n | ˈmesɪdʒ | words that you send to someone | mesaj | I got your message this morning.
+= keyboard | n | ˈkiːbɔːrd | the part of a computer with letters that you press | klavye | There is coffee on my keyboard.
+= sign | n | saɪn | a mark that has a meaning | işaret | What does this sign mean?
+= agree | v | əˈɡriː | to have the same opinion | aynı fikirde olmak | We agree about the price.
+= snail | n | sneɪl | a small, slow animal with a round shell | salyangoz | A snail is eating my flowers.
+= tail | n | teɪl | the long part at the end of an animal's body | kuyruk | The dog moved its tail.
+? Why did Tomlinson choose this sign?
+? What does the sign look like in different languages?
+? Why did he not want his colleague to talk about it?
+! What do people call this sign in your language? What does it look like to you?
+! Tell the story of the first message, letter, or email that you remember.
+! Imagine you can send one short message to your great-grandchildren. What do you write?
+! How many messages do you write in a day, and who gets the most?
+* Agree or disagree: a phone call is better than an email.
+* Did email make our lives easier or harder?
+* Do great ideas come more often from work or from play?
+* When is it right to break a rule at work?
+
+# 6 | Please Take Me Off This List
+One Monday morning in November 2016, a woman who worked for the health service in England wanted to send a short test message. She thought it was going to fewer than twenty people. She clicked "Send." But something was wrong with the system, and the message went to everybody. That was 840,000 people.
+It was not a big problem yet. Everybody could just delete it. But many people wrote back. "I think this is a mistake," they said, and they clicked "Reply All." So their message went to 840,000 people, too. Then others got angry. "Please stop replying to everybody!" they wrote, to everybody. "Take me off this list!" asked hundreds more.
+In about an hour, the system had to send five hundred million emails. For hours, doctors and nurses could not get important messages. In the end, somebody turned the button off.
+Later, a report said that the woman had done nothing wrong. It was the system's mistake. That is good to know. But nobody forced all the others to answer.
+There is a small lesson here, and it is not only about email. When you see a fire, do not bring more wood. Sometimes the most helpful answer is no answer.
+= reply | v | rɪˈplaɪ | to answer | yanıtlamak | She never replies to my messages.
+= mistake | n | mɪˈsteɪk | something that is wrong | hata | I made a mistake in the address.
+= take off | pv | teɪk ɔːf | to remove something or someone | çıkarmak | Take your name off the door.
+= report | n | rɪˈpɔːrt | a text that gives information about something | rapor | I have to finish this report today.
+= wood | n | wʊd | the material that trees are made of | odun, tahta | We need more wood for the fire.
+= helpful | adj | ˈhelpfəl | giving help | yardımcı, faydalı | Thank you, that was very helpful.
+? What did the woman want to do?
+? Why did the problem become so big?
+? What is the lesson of the story?
+! What do you do with messages that are not for you?
+! Tell the story of a message that you sent to the wrong person.
+! You are the boss of the health service on that morning. Write one short message to everybody.
+! Which group chat would you like to leave today, and why don't you?
+* Agree or disagree: most emails are not necessary.
+* Why do people do silly things in big groups?
+* Is it impolite not to answer a message?
+* When is saying nothing the wrong answer?
+
+# 7 | A Short Dictionary of Polite Emails
+If you've learned English at school, you may believe that words mean what they say. Then you start working with the British, or with people who've picked up their habits, and you get an email that begins, "With all due respect." You feel respected. That's a mistake. What comes next is going to hurt.
+Office English has its own dictionary, and nobody hands it out. "Quite good" may mean "a bit disappointing." "I'll bear it in mind" means that it has already been forgotten. If somebody wonders whether you might possibly have a moment to look at something, they needed it yesterday. And "As I mentioned in my last email" is the closest a polite person ever gets to shouting.
+There's a reason for this. Directness saves time, but it can cost you a relationship. In many countries, people would rather live with a misunderstanding than make somebody lose face. A Dutch colleague once told us at a meeting that all this politeness was wasting his time. He was right. Nobody had lunch with him for a week.
+So how do you read between the lines? First, look for a date. If there's no date, there's no plan. Second, ask a question that can only be answered with a name: "Great, so who's going to take care of it?" Third, don't write like this yourself until you're sure of it. Irony in a foreign language is like somebody else's car. It's fun to drive, but you don't know where the brakes are.
+And if an Englishman tells you that your English is "quite good," well, now you know.
+= hand out | pv | hænd aʊt | to give something to each person in a group | dağıtmak | She handed out the tickets.
+= misunderstanding | n | ˌmɪsʌndərˈstændɪŋ | a situation in which someone doesn't understand correctly | yanlış anlama | It was just a misunderstanding.
+= lose face | phr | luːz feɪs | to be embarrassed in front of others | mahcup olmak, itibarı zedelenmek | He apologized in private and didn't lose face.
+= read between the lines | phr | riːd bɪˈtwiːn ðə laɪnz | to find a meaning that isn't said openly | satır arasını okumak | You have to read between the lines of his letter.
+= take care of | phr | teɪk ker əv | to deal with something | ilgilenmek, halletmek | I'll take care of the hotel.
+= brake | n | breɪk | the part of a car that makes it stop | fren | The brakes on this bike are bad.
+? Why does the writer call "With all due respect" a warning?
+? Why do people avoid being direct?
+? Which three tips does the writer give?
+! Which polite sentences in your language mean the opposite of what they say?
+! Tell the story of a misunderstanding between people from two cultures.
+! Tell me politely that my idea is terrible. Then tell me again, like the Dutch colleague.
+! Write a friendly email to somebody who hasn't answered you for two weeks.
+* Agree or disagree: honesty is more important than politeness.
+* Is indirect language a form of respect or a form of lying?
+* Who should adapt, the direct person or the indirect one?
+* Do people become more or less polite when they write instead of talking?
+
+# 8 | The Slide That Hid a Warning
+In January 2003, a piece of foam the size of a suitcase came off the space shuttle Columbia just after the launch and hit its left wing. On the ground, engineers had only a few days to work out how bad it was. Then they presented their results to the managers, as usual, on slides.
+One of these slides has become famous. Its title sounded good, as if the tests had shown that there was no danger. Under it came a lot of text, in small print and full of abbreviations. The word "significant" turned up five times and meant something different each time. And right at the bottom, you could find out that the tests had been done with pieces of foam hundreds of times smaller than the one that had hit the wing.
+In other words: we don't know. But nobody put it that way. The managers looked at the title, nodded, and moved on. Some engineers were still worried and asked for photos of the wing. They were turned down. On February 1, Columbia broke apart on its way home. Seven people died.
+The board that looked into the accident came back to this slide in its report. It was easy to understand, it said, how a senior manager could read it without realizing that lives were in danger. Nobody had lied. The truth was on the page. It just hadn't been said.
+Most of us will never send anybody into space, but we all write updates. So put the bad news in the first line, in a whole sentence. And when a title makes you feel calm, start reading at the bottom.
+= foam | n | foʊm | a light material full of small bubbles | köpük, sünger | The box was filled with foam.
+= come off | pv | kʌm ɔːf | to become separated from something | kopmak, yerinden çıkmak | The handle came off in my hand.
+= abbreviation | n | əˌbriːviˈeɪʃən | a short form of a word | kısaltma | "Dr." is an abbreviation for "doctor."
+= move on | pv | muːv ɑːn | to go to the next subject | (sonraki konuya) geçmek | Let's move on to the next question.
+= break apart | pv | breɪk əˈpɑːrt | to break into pieces | parçalanmak | The old boat broke apart in the storm.
+= senior | adj | ˈsiːnjər | having a high position | kıdemli, üst düzey | A senior officer signed the letter.
+? What had happened to the shuttle?
+? Why was the slide dangerous?
+? What advice does the writer give for updates?
+! Give me some bad news about your work or your week, in one clear sentence.
+! Tell the story of a warning that nobody heard.
+! Explain something complicated from your job without a single abbreviation.
+! You're an engineer, and your request has been turned down. What do you do now?
+* Agree or disagree: slides make people stupid.
+* Who is responsible when a warning isn't understood, the writer or the reader?
+* Why do we hide bad news at the bottom?
+* How should a boss react to the words "we don't know"?
+
+# 9 | Let's Circle Back
+Let's take a step back and leverage our synergies. There's some low-hanging fruit here, and once the stakeholders are aligned, we can circle back and do a deep dive into the deliverables. If you understood that, you have my condolences. If you've said it this week, please read on.
+Everybody makes fun of business jargon, and nobody gives it up. One explanation is that it was never meant to inform. A group of psychologists went through the titles of tens of thousands of dissertations and found that students at less prestigious universities used more jargon than those at the famous ones. Their experiments pointed the same way. The lower people feel in the hierarchy, the more they reach for long words. Those at the top can afford to say, "We lost money."
+Still, it would be unfair to tar all special language with the same brush. When a nurse calls out three letters, it saves seconds, and possibly a life. Sailors, lawyers, and plumbers have words of their own because they need to be exact. That's the test. Good jargon is shorter and more precise than ordinary language. Bad jargon is longer and vaguer. Nobody invented "rightsizing" because "firing people" was so hard to pronounce.
+And this is where the real damage lies. A sentence with no people in it has no one to blame. Mistakes were made. A decision was taken. By whom? Before long, the speaker can't tell either. Thinking is largely a matter of noticing what you don't know, and fog is a comfortable place in which not to notice.
+There's a simple cure, and you can try it at home. Say your sentence to a ten-year-old. When the child asks what you mean, listen carefully to your own answer. That's your text.
+= condolences | n | kənˈdoʊlənsɪz | words that show sadness when someone has died | başsağlığı | Please accept my condolences.
+= prestigious | adj | preˈstɪdʒəs | respected and admired | saygın, prestijli | She works for a prestigious museum.
+= hierarchy | n | ˈhaɪərɑːrki | a system in which people are ranked by importance | hiyerarşi | There is a strict hierarchy in the army.
+= tar with the same brush | phr | tɑːr wɪð ðə seɪm brʌʃ | to think that all members of a group are equally bad | aynı kefeye koymak | Don't tar all politicians with the same brush.
+= vague | adj | veɪɡ | not clear or exact | belirsiz, muğlak | He gave a vague answer.
+= cure | n | kjʊr | something that makes a problem or illness go away | çare, tedavi | There is no cure for a broken heart.
+? What does the study of dissertations suggest?
+? How can you tell good jargon from bad jargon?
+? Why are sentences without people dangerous?
+! Translate the first two sentences of the text into plain English.
+! Which words from your own work would nobody else understand? Explain two of them to me.
+! Tell the story of a speech or a meeting after which nobody knew what had been said.
+! Say honestly what your company, office, or school does, as if I were ten years old.
+* Agree or disagree: if you can't say it simply, you don't understand it.
+* Why do insecure people hide behind long words?
+* Should official letters be tested on ordinary citizens before they are sent?
+* Does every group need a language that outsiders don't understand?
+
+# 9 r-inbox-9b | For Secret Reasons
+In 1956, the American writer E. B. White was invited to join a committee in support of the president. His answer consisted of two sentences. In the first, he said thank you. In the second, he explained that he had to decline, for secret reasons.
+Most of us need a page. We're terribly sorry, it's a wonderful idea, and if only it weren't for the deadline, the dentist, and our mother's birthday. Then, worn down by our own regrets, we add, "But perhaps another time!" Three weeks later, the invitation is back, with a date.
+Why is it so hard? Partly because of an error in our calculations. When psychologists compared both sides, those who had turned down an invitation consistently overestimated how annoyed the other person would be. The people who had been refused were, on the whole, fine. They had assumed that we had a life. We also forget that a yes isn't free either. It's merely paid for by someone who isn't in the room: the family, the project, or ourselves in November.
+A good refusal has three qualities. It comes quickly, for nothing is ruder than hope. It's short, because every reason you supply is a problem that the other person will offer to solve. If you plead the dentist, they will move the meeting. And it turns down the request without turning down the person. It is perfectly possible to say no in such a way that the other walks away feeling appreciated.
+Naturally, it can be overdone. If you refuse everything, you'll have a tidy calendar and no one to put in it. But those who can never say no have a deeper problem. After a while, nobody knows what their yes is worth.
+= decline | v | dɪˈklaɪn | to politely refuse | (nazikçe) geri çevirmek | She declined the offer with a smile.
+= overestimate | v | ˌoʊvərˈestɪmeɪt | to think that something is greater than it is | gözünde büyütmek | We overestimated the cost of the trip.
+= annoyed | adj | əˈnɔɪd | slightly angry | sinirlenmiş, canı sıkılmış | He was annoyed about the noise.
+= refusal | n | rɪˈfjuːzəl | the act of saying no | ret, geri çevirme | Her refusal surprised everyone.
+= plead | v | pliːd | to give something as an excuse | mazeret olarak öne sürmek | He pleaded a headache and left early.
+= tidy | adj | ˈtaɪdi | neat and in good order | derli toplu | His desk is always tidy.
+? What is remarkable about White's answer?
+? What did the psychologists find out?
+? What are the three qualities of a good refusal?
+! Practice! I'll ask you for three favors, and you decline each of them in one friendly sentence.
+! Tell the story of a yes that you regretted for months.
+! Who pays when you say yes? Think of a recent example.
+! How do people say no in your culture without using the word?
+* Agree or disagree: you don't owe anyone a reason for saying no.
+* Is it more honest to give a false excuse or no excuse at all?
+* Why do some people find it easier to say no than others?
+* When is it wrong to refuse?
+
+# 10 | If You Are Well, It Is Well
+The Romans used to open their letters with six capitals, S.V.B.E.E.V., for a sentence so worn that hardly anyone troubled to spell it out. If you are well, it is well; I too am well. Seneca, writing in the first century, already speaks of it as a habit of his ancestors. One pictures the clerks of an empire, from Spain to Syria, hoping that this found people well, and hoping nothing of the sort.
+Clever people despise such formulas, and they have a point. No heart was ever warmed by "warm regards," nor is it obvious who is supposed to be touched by the "Dear" in "Dear Customer." One could strike out the first and last lines of nine-tenths of the world's correspondence, and the world would know exactly as much as before.
+Try it, however. Send a colleague whom you like an email consisting solely of the information. By noon, he'll be at your door, asking whether he has done something wrong. The formula says nothing, and its absence speaks volumes. It's much like a handshake, which conveys only that the hand is not holding a knife.
+Near Hadrian's Wall, on a slip of wood the size of a postcard, archaeologists found a letter written around the year 100. An officer's wife invites her friend to her birthday. The body of it is in a practiced hand, evidently a clerk's. At the bottom, the writing changes. The lines are clumsy, and they say that she is expecting her, her dearest, her sister. She had taken the pen herself. There are few older examples of a woman's handwriting in Latin.
+So that's how it works. The formulas are the road, worn smooth by everyone. What matters is whether, at the end of it, somebody gets out and walks a few steps. Nowadays, a machine will gladly write the whole thing for you, hopes and regards included. By all means let it. But keep the last line for yourself.
+= despise | v | dɪˈspaɪz | to feel no respect for someone or something | hor görmek | She despises people who lie.
+= strike out | pv | straɪk aʊt | to draw a line through something written | üstünü çizmek | He struck out the last sentence.
+= solely | adv | ˈsoʊlli | only | yalnızca | I am solely responsible for this mistake.
+= speak volumes | phr | spiːk ˈvɑːljuːmz | to express something very clearly without words | çok şey anlatmak | Her silence spoke volumes.
+= convey | v | kənˈveɪ | to communicate an idea or feeling | iletmek, ifade etmek | Words can't convey how sorry I am.
+= clumsy | adj | ˈklʌmzi | awkward, without skill | beceriksiz, acemi | He made a clumsy attempt to help.
+? What does the Roman formula tell us about our own letters?
+? Why does the writer defend empty phrases?
+? What makes the letter from Hadrian's Wall so moving?
+! How do you usually begin and end your messages, and what does it say about you?
+! Tell the story of a letter, a card, or a note that you've kept.
+! Dictate a short invitation to me. Then add the last line in your own words.
+! What would you be sad to find out had been written by a machine?
+* Agree or disagree: politeness is a kind of music, and the words hardly matter.
+* Is it rude to let a machine write a birthday message?
+* Do young people express affection differently from their parents?
+* What will archaeologists of the future be able to find out from our messages?
+
+# 10 r-inbox-10b | Never Sent, Never Signed
+In July 1863, Abraham Lincoln was as angry as he had ever been. General Meade had won at Gettysburg, the bloodiest battle of the war, and had then let the beaten army slip away across the river. The president sat down and told him so. The war might have been ended, he wrote; now it would be prolonged indefinitely, and he was distressed beyond measure. He put the letter in an envelope and noted on the outside that it had never been sent, or signed. It was found among his papers.
+One would give a good deal to know what he did in the next ten minutes. Looked out of the window, I imagine.
+What strikes me is that this was no draft. Drafts are meant to be improved. This letter was finished, measured, and devastating, and it had served its purpose by the time the ink was dry. There are letters whose real address is the writer. One has to hear what one thinks at full volume before one can judge how much of it the other person needs to know. Meade, as it happened, had lost nearly a quarter of his men and had already offered to resign. A week later, Lincoln told another general that he was profoundly grateful for what had been done, and would not criticize what hadn't.
+Our own equipment isn't built for this. Between the fury and its arrival, there used to lie an envelope, a stamp, and a walk to the corner, each of them a small opportunity for wisdom. Now there's a button, and it's right under your thumb.
+So by all means write it. Leave nothing out; enjoy the adjectives. But leave the line at the top empty, and get a night's sleep. In the morning, you will find a letter from somebody rather unpleasant who has got hold of your name. You needn't answer it.
+= slip away | pv | slɪp əˈweɪ | to leave quietly, without being stopped | sıvışmak, kaçıp gitmek | He slipped away before the speeches.
+= prolong | v | prəˈlɔːŋ | to make something last longer | uzatmak | Don't prolong the argument.
+= devastating | adj | ˈdevəsteɪtɪŋ | extremely damaging or shocking | yıkıcı | The news was devastating.
+= resign | v | rɪˈzaɪn | to give up a job or position | istifa etmek | The minister had to resign.
+= fury | n | ˈfjʊri | extreme anger | öfke, hiddet | Her face was white with fury.
+= by all means | phr | baɪ ɔːl miːnz | certainly, please do | elbette, hiç çekinmeden | By all means, take another piece.
+? Why was Lincoln angry, and what did he do with his anger?
+? What does the writer mean by letters "whose real address is the writer"?
+? Who has written the letter that you find in the morning?
+! Dictate the angry message that you never sent. Leave nothing out!
+! Now say the same thing the next morning, in two calm sentences.
+! Tell the story of a message that you would give a lot to take back.
+! What do you do in the ten minutes after you've been furious?
+* Agree or disagree: anger is a poor adviser but a good secretary.
+* Should Meade have been told how disappointed the president was?
+* Has it become too easy to reach other people?
+* Is it dishonest to hide your anger from someone you work with?
