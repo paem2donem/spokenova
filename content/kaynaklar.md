@@ -361,7 +361,7 @@ Bağlantılar 28 Aralık 2026’da yoklandı, ölü olanlar çıkarıldı; bazı
 - **Where Everyone Was Sitting** (C2): [Wikipedia: Simonides of Ceos](https://en.wikipedia.org/wiki/Simonides_of_Ceos), [Wikipedia: Method of loci](https://en.wikipedia.org/wiki/Method_of_loci)
 
 ### crossroads
-- **The Coin in the Air** (B1): [nber.org](https://www.nber.org/papers/w22487)
+- **The Coin in the Air** (B1): [nber.org](https://www.nber.org/papers/w22487), [academic.oup.com](https://academic.oup.com/restud/article-abstract/88/1/378/5834495)
 - **Twenty-Four Jams** (B1): [bps.org.uk](https://www.bps.org.uk/research-digest/less-always-more-testing-limits-choice-paradox), [pbs.org](https://www.pbs.org/newshour/economy/is-the-famous-paradox-of-choic)
 - **Three Doors and Ten Thousand Letters** (B2): [scientificamerican.com](https://www.scientificamerican.com/article/why-almost-everyone-gets-the-monty-hall-probability-puzzle-wrong/), [sciencefriday.com](https://www.sciencefriday.com/articles/proof-book-monty-hall-problem/)
 - **Good Enough** (B2): [Wikipedia: Satisficing](https://en.wikipedia.org/wiki/Satisficing)
@@ -386,7 +386,7 @@ Bağlantılar 28 Aralık 2026’da yoklandı, ölü olanlar çıkarıldı; bazı
 - **Rotting Since 1854** (B2): [oup.com](https://corp.oup.com/news/brain-rot-n), [npr.org](https://www.npr.org/2024/12/02/nx-s1-5213682/writer-thoreau-warned-of-brain-rot-in-1854-now-its-the-oxford-word-of-2024)
 - **A Word from the Machine Room** (C1): [Wikipedia: Human multitasking](https://en.wikipedia.org/wiki/Human_multitasking)
 - **The Key and the Plate** (C1): [pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC8654287)
-- **One Cent** (C2): [Wikipedia: The Sun (New York City)](https://en.wikipedia.org/wiki/The_Sun_%28New_York_City%29), [nybooks.com](https://www.nybooks.com/online/2020/12/15/popular-journalisms-day-in-the-sun/), [daily.jstor.org](https://daily.jstor.org/how-the-sun-conned-the-world-with-the-moon-hoax)
+- **One Cent** (C2): [Wikipedia: The Sun (New York City)](https://en.wikipedia.org/wiki/The_Sun_%28New_York_City%29), [Wikipedia: Great Moon Hoax](https://en.wikipedia.org/wiki/Great_Moon_Hoax), [nybooks.com](https://www.nybooks.com/online/2020/12/15/popular-journalisms-day-in-the-sun/), [daily.jstor.org](https://daily.jstor.org/how-the-sun-conned-the-world-with-the-moon-hoax)
 
 ### bilingual
 - **The Girl Who Was Bad at Languages** (B1): [Wikipedia: Kató Lomb](https://en.wikipedia.org/wiki/Kat%C3%B3_Lomb), [multilingual.com](https://multilingual.com/?p=227804)
@@ -414,7 +414,7 @@ Bağlantılar 28 Aralık 2026’da yoklandı, ölü olanlar çıkarıldı; bazı
 - **A Power Station on the Balcony** (B1): [strom-report.com](https://strom-report.com/balkonkraftwerk/)
 - **The Last Piece of Coal** (B1): [pbs.org](https://www.pbs.org/newshour/world/britains-last-coal-fired-electricity-plant-closes-ending-142-years-of-coal-power-in-the-uk), [itv.com](https://www.itv.com/news/central/2024-10-01/ratcliffe-on-soar-end-of-an-era-as-uks-last-coal-fired-power-station-shuts-down)
 - **The Reactor That Nobody Built** (B2): [scientificamerican.com](https://www.scientificamerican.com/article/ancient-nuclear-reactor/), [Wikipedia: Oklo](https://en.wikipedia.org/wiki/Oklo)
-- **Dear People of the Year 12,000** (B2): [wipp.energy.gov](https://www.wipp.energy.gov/pdfs/How-Will-Future-Generations-Be-Warned.pdf), [sciencehistory.org](https://www.sciencehistory.org/stories/magazine/speaking-to-the-future), [aljazeera.com](https://www.aljazeera.com/amp/news/2026/10/23/finland-nearing-opening-of-worlds-first-permanent-nuclear-waste-repository)
+- **Dear People of the Year 12,000** (B2): [wipp.energy.gov](https://www.wipp.energy.gov/pdfs/How-Will-Future-Generations-Be-Warned.pdf), [sciencehistory.org](https://www.sciencehistory.org/stories/magazine/speaking-to-the-future), [nationalgeographic.com](https://www.nationalgeographic.com/premium/article/nuclear-waste-repository-ray-cat-wipp-hitf-fabbri), [aljazeera.com](https://www.aljazeera.com/amp/news/2026/10/23/finland-nearing-opening-of-worlds-first-permanent-nuclear-waste-repository)
 - **Something to Plug It Into** (C1): [iea.org](https://www.iea.org/news/data-centre-electricity-use-surged-in-2025-even-with-tightening-bottlenecks-driving-a-scramble-for-solutions), [utilitydive.com](https://www.utilitydive.com/news/constellation-three-mile-island-nuclear-power-plant-microsoft-/727652/)
 - **A Graph That Looks Like a Duck** (C1): [gcn.com](https://gcn.com/california-s-grid-batteries-unleashed-record-2/20601/)
 - **The Candlemakers’ Complaint** (C2): [Wikipedia: Economic Sophisms](https://en.wikipedia.org/wiki/Economic_Sophisms)
@@ -423,7 +423,7 @@ Bağlantılar 28 Aralık 2026’da yoklandı, ölü olanlar çıkarıldı; bazı
 ### storks
 - **The Guest from Africa** (B1): [Wikipedia: Yaren (stork)](https://en.wikipedia.org/wiki/Yaren_%28stork%29), [ntv.com.tr](https://www.ntv.com.tr/yerel-haberler/galeri-yaren-leylek-esi-nazliya-5-yil-sonra-kavustu-1728713)
 - **Eight Workers Without Papers** (B1): [nationalgeographic.com](https://www.nationalgeographic.com/animals/article/beaver-dam-czech-republic), [Wikipedia: Beaver-engineered dam in the Czech Republic](https://en.wikipedia.org/wiki/Beaver-engineered_dam_in_the_Czech_Republic)
-- **The Captain and the Turtles** (B2): [Wikipedia: June Haimoff](https://en.wikipedia.org/wiki/June_Haimoff), [dailysabah.com](https://www.dailysabah.com/life/2019/10/23/captain-june-a-life-dedicated-to-caretta-carettas)
+- **The Captain and the Turtles** (B2): [Wikipedia: June Haimoff](https://en.wikipedia.org/wiki/June_Haimoff), [Wikipedia: İztuzu Beach](https://en.wikipedia.org/wiki/%C4%B0ztuzu_Beach), [dailysabah.com](https://www.dailysabah.com/life/2019/10/23/captain-june-a-life-dedicated-to-caretta-carettas)
 - **Nobody Puts a Vulture on a T-Shirt** (B2): [epic.uchicago.edu](https://epic.uchicago.edu/news/how-decline-of-indian-vultures-led-to-500000-human-deaths/)
 - **The Wolves and the River** (C1): [nps.gov](https://www.nps.gov/articles/the-big-scientific-debate-trophic-cascades.htm), [sciencealert.com](https://www.sciencealert.com/yellowstone-wolves-forest-revival-was-overstated-scientists-say)
 - **A Cent a Tail** (C1): [atlasobscura.com](https://www.atlasobscura.com/articles/hanoi-rat-massacre-1902), [Wikipedia: Great Hanoi Rat Massacre](https://en.wikipedia.org/wiki/Great_Hanoi_Rat_Massacre)
