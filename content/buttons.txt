@@ -1,4 +1,4 @@
-@ ai | 10 | Kumanda masasında kırmızı düğmenin üzerinde bekleyen bir parmak
+@ ai | 5 | Kumanda masasında kırmızı düğmenin üzerinde bekleyen bir parmak
 
 # 5 | The Man Who Hated Modes
 In the early 1970s, computers were not friendly. To write a text, you had to choose the right "mode" first. In one mode, the keys wrote letters. In another mode, the same keys gave orders. If you forgot which mode you were in, anything could happen.

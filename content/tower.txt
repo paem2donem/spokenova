@@ -1,4 +1,4 @@
-@ space | 9 | Alacakaranlıkta ışıkları yanan bir hava trafik kontrol kulesi
+@ space | 4 | Alacakaranlıkta ışıkları yanan bir hava trafik kontrol kulesi
 
 # 5 | The Girl Who Fell from the Sky
 On December 24, 1971, Juliane Koepcke and her mother were flying home for Christmas. Juliane was seventeen. They were over the rainforest in Peru when the plane flew into a storm. There was a bright light, and the plane broke apart. Juliane fell three kilometers, still in her seat.

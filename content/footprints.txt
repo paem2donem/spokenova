@@ -1,4 +1,4 @@
-@ cyber | 9 | Islak kumda uzanan taze ayak izleri
+@ cyber | 4 | Islak kumda uzanan taze ayak izleri
 
 # 5 | The Map That Glowed in the Desert
 Many people run or ride a bike with an app that draws their path on a map. The app company Strava had millions of these paths. In November 2017, it put them all together and made one beautiful map of the world. Where many people ran, the lines were bright. Where nobody ran, the map was black. Big cities looked like stars. Nobody saw a problem.

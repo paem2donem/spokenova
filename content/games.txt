@@ -1,4 +1,4 @@
-@ ai | 7 | Go tahtasına beklenmedik bir yere konan siyah taş
+@ ai | 2 | Go tahtasına beklenmedik bir yere konan siyah taş
 
 # 5 | The Boy Who Beat Tetris
 For more than thirty years, people believed that nobody could beat Tetris. The blocks fall faster and faster, and sooner or later, the player loses. That is simply how the game ends.

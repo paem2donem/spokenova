@@ -1,4 +1,4 @@
-@ green | 1 | Akşam vakti sokakta şarj olan elektrikli bir otomobil
+@ green | 6 | Akşam vakti sokakta şarj olan elektrikli bir otomobil
 
 # 4 | The Quiet Car
 Mrs. Green has a new electric car. It is small and blue. On the first morning, she sits in it and pushes the button. She hears nothing. She pushes it again. Nothing. She calls her son. "The car is broken," she says. "Mom," he laughs, "it is on!"

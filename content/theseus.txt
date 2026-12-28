@@ -1,4 +1,4 @@
-@ mind | 5 | Tersanede eski tahtaları yenileriyle değiştirilen ahşap bir gemi
+@ mind | 10 | Tersanede eski tahtaları yenileriyle değiştirilen ahşap bir gemi
 
 # 10 r-theseus | The Ship That Would Not Stay the Same
 According to an ancient puzzle, the Athenians preserved the ship of their hero Theseus for generations. Whenever a plank rotted, they replaced it with a sound one, until, eventually, not a single original timber remained. Was it still the ship of Theseus, or merely an excellent copy of itself? And if somebody had painstakingly gathered the discarded planks and reassembled them, which of the two vessels would have had the stronger claim to the name?

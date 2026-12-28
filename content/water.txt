@@ -1,4 +1,4 @@
-@ green | 4 | Suyu çekilmiş bir baraj gölünün kurumuş kıyısı
+@ green | 9 | Suyu çekilmiş bir baraj gölünün kurumuş kıyısı
 
 # 4 | The Day Without Water
 On Saturday morning, Tim turns on the tap, but no water comes out. Not one drop. There is a message on his phone: "We are repairing a pipe. No water until six o'clock."

@@ -54,8 +54,10 @@ export function build() {
   }
   const ids = new Set(lessons.map((l) => l.id));
   if (ids.size !== lessons.length) errors.push('kimlik tekrarı');
-  const cats = Object.keys(CATS);
-  lessons.sort((a, b) => a.n - b.n || a.order - b.order || cats.indexOf(a.cat) - cats.indexOf(b.cat));
+  const cats = Object.keys(CATS), levels = Object.keys(LEVELS);
+  // Her seviyede önce sırası 1–5 olan konular (son eklenenler), sonra 6–10; bir konunun iki metni yan yana gelmesin diye metin sırası konudan önce gelir.
+  const rank = (l) => [levels.indexOf(l.level), Math.ceil(l.order / 5), l.n, /\db$/.test(l.id) ? 1 : 0, l.order, cats.indexOf(l.cat)];
+  lessons.sort((a, b) => { const x = rank(a), y = rank(b), i = x.findIndex((v, k) => v !== y[k]); return i < 0 ? 0 : x[i] - y[i]; });
   // Aynı seviyede aynı görseli kullanan ikinci ders listede yakın çekimle gösterilir.
   const used = new Set();
   for (const l of lessons) { const k = `${l.level} ${l.pic}`; if (used.has(k)) l.close = true; used.add(k); }

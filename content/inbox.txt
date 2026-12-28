@@ -1,4 +1,4 @@
-@ work | 10 | Bir ofis masasına yığılmış yüzlerce beyaz zarf
+@ work | 5 | Bir ofis masasına yığılmış yüzlerce beyaz zarf
 
 # 5 | A Snail, a Monkey, and a Dog
 In 1971, an American engineer called Ray Tomlinson was sitting in a room with two big computers. They stood next to each other, and he sent a message from one to the other. It was the first email of this kind. What did it say? Later, he could not remember. It was nothing important, maybe just some letters from the top of the keyboard.

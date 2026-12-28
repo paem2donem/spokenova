@@ -1,4 +1,4 @@
-@ protocol | 3 | Konferans salonuna bakan kabinde çalışan bir tercüman
+@ protocol | 8 | Konferans salonuna bakan kabinde çalışan bir tercüman
 
 # 4 | The Person in the Middle
 Mr. Tanaka speaks Japanese. Mrs. Kaya speaks Turkish. They are sitting at the same table, and they want to talk about new machines. But they do not understand each other.

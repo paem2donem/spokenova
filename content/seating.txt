@@ -1,4 +1,4 @@
-@ protocol | 4 | Resmî bir yemek için hazırlanmış uzun masa
+@ protocol | 9 | Resmî bir yemek için hazırlanmış uzun masa
 
 # 4 | Where Do I Sit?
 Nora is a guest at a big dinner. The room is beautiful. There is one long table with thirty chairs, white plates, and small lamps. But Nora has a problem. Where does she sit?

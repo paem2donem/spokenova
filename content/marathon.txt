@@ -1,4 +1,4 @@
-@ history | 5 | Gün doğarken koşan maratoncuların bacakları ve gölgeleri
+@ history | 10 | Gün doğarken koşan maratoncuların bacakları ve gölgeleri
 
 # 5 r-marathon | The Strange Length of a Marathon
 A marathon is 42.195 kilometers long. It is a strange number. Why is it not simply forty kilometers?

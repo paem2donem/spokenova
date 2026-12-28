@@ -1,4 +1,4 @@
-@ space | 8 | Kızıl çölde uzaklaşan keşif aracı izleri
+@ space | 3 | Kızıl çölde uzaklaşan keşif aracı izleri
 
 # 5 | Happy Birthday, Dear Rover
 On August 5, 2013, somebody sang "Happy Birthday" on Mars. There was no cake, and nobody clapped. The singer was a robot, and it was singing to itself.

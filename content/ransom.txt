@@ -1,4 +1,4 @@
-@ cyber | 6 | Bilgisayarları kapalı bir hastane koridorunda kâğıda not alan hemşire
+@ cyber | 1 | Bilgisayarları kapalı bir hastane koridorunda kâğıda not alan hemşire
 
 # 5 | The Day the Hospitals Went Back to Paper
 On a Friday morning in May 2021, hospitals all over Ireland turned off their computers. Nobody had a choice. During the night, criminals had locked the health service's files, and they wanted a lot of money for the key.

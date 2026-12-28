@@ -1,4 +1,4 @@
-@ work | 2 | Toplantı bittikten sonra boş kalmış bir toplantı odası
+@ work | 7 | Toplantı bittikten sonra boş kalmış bir toplantı odası
 
 # 7 r-meetings | This Meeting Could Have Been an Email
 It is ten in the morning. Eight people are sitting around a table, and one of them is reading slides aloud. Everyone else is nodding politely while secretly answering messages. Most office workers know this scene very well.

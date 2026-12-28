@@ -1,4 +1,4 @@
-@ science | 2 | Kahverengi bir yumurtayı nazikçe tutan robot el
+@ science | 7 | Kahverengi bir yumurtayı nazikçe tutan robot el
 
 # 4 | The Robot and the Egg
 Take an egg from the fridge and hold it in your hand. It is easy. You do not even think about it. Now ask a robot to do the same thing.

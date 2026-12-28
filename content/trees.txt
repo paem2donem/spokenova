@@ -1,4 +1,4 @@
-@ green | 3 | Ulu çınarların gölgelediği bir şehir sokağı
+@ green | 8 | Ulu çınarların gölgelediği bir şehir sokağı
 
 # 7 r-trees | The Cheapest Air Conditioner in Town
 On a hot afternoon, walk from a wide parking lot into a street lined with old trees. You will feel the difference within a few steps. That comfort is not only in your head.

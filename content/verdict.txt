@@ -1,4 +1,4 @@
-@ ai | 9 | Akşam ışığında küçük bir köy postanesinin tezgâhı
+@ ai | 4 | Akşam ışığında küçük bir köy postanesinin tezgâhı
 
 # 5 | The Computer Said the Money Was Gone
 Jo Hamilton had a small village shop in the south of England. There was a post office inside, and everybody liked her cakes. In the evening, she had to check the day's money with a new computer system called Horizon.

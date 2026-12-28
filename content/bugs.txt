@@ -1,4 +1,4 @@
-@ ai | 2 | Eski bir bilgisayarın rölelerine konmuş gerçek bir güve
+@ ai | 7 | Eski bir bilgisayarın rölelerine konmuş gerçek bir güve
 
 # 4 | The Moth in the Machine
 Today, when a computer program has a problem, we say it has a "bug." But one day in 1947, there was a real bug inside a computer.

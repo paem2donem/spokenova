@@ -1,4 +1,4 @@
-@ space | 4 | Sisli tarım terasları üzerinde uçan bir dron
+@ space | 9 | Sisli tarım terasları üzerinde uçan bir dron
 
 # 4 | A Helper Above the Field
 Kerem's grandfather had a farm on a hill. Every morning, he walked around his fields for two hours and looked at the plants. Now Kerem has the same farm, but he has a new helper. It has four small propellers, and it can fly.

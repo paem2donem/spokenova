@@ -1,4 +1,4 @@
-@ protocol | 7 | Şafakta direğe düz bir bayrak çeken beyaz eldivenli eller
+@ protocol | 2 | Şafakta direğe düz bir bayrak çeken beyaz eldivenli eller
 
 # 5 | The Wrong Song
 In March 2012, Maria Dmitrienko was standing on a podium in Kuwait. She was a sport shooter from Kazakhstan, and she had just won the gold medal. She put her hand on her heart and waited for her national anthem.

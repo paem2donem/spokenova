@@ -1,4 +1,4 @@
-@ cyber | 8 | Ekranları kararmış bir havalimanında bekleyen yolcular
+@ cyber | 3 | Ekranları kararmış bir havalimanında bekleyen yolcular
 
 # 5 | The Woman Who Turned Off a Country
 On a spring day in 2011, almost all of Armenia lost the internet. People could not read their e-mail, and newspapers could not put anything online. For several hours, nobody knew why. Was it an attack? Was it a war?

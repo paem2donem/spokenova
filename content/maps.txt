@@ -1,4 +1,4 @@
-@ ai | 5 | Alacakaranlıkta bir arabanın ön koltuğunda açılmış kâğıt harita
+@ ai | 10 | Alacakaranlıkta bir arabanın ön koltuğunda açılmış kâğıt harita
 
 # 9 r-maps | When the Map Does the Thinking
 There was a time when getting lost was an ordinary part of going somewhere new. You unfolded a map, misread it, argued with your passenger, and eventually asked a stranger. Today a calm voice tells us where to turn, and most of us obey without a second thought.

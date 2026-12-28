@@ -1,4 +1,4 @@
-@ ai | 1 | Karanlık bir çalışma odasında dizüstü bilgisayarın başında yazı yazan eller
+@ ai | 6 | Karanlık bir çalışma odasında dizüstü bilgisayarın başında yazı yazan eller
 
 # 4 | A Study Partner That Never Sleeps
 It is eleven at night, and you want to practice English. Your friends are asleep, and your teacher is at home. But there is one partner who is always awake: a chatbot.

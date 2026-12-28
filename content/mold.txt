@@ -1,4 +1,4 @@
-@ science | 6 | Pencere kenarında küflenmiş bir laboratuvar kabı
+@ science | 1 | Pencere kenarında küflenmiş bir laboratuvar kabı
 
 # 5 | The Candy Bar in His Pocket
 In 1945, an American engineer named Percy Spencer was standing next to a machine that made radio waves. The army used such machines to find enemy planes. After a while, he felt something strange in his pocket. His candy bar was soft and warm.

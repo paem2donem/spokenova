@@ -1,4 +1,4 @@
-@ space | 2 | Uzay istasyonunun penceresinden Dünya'yı izleyen bir astronot
+@ space | 7 | Uzay istasyonunun penceresinden Dünya'yı izleyen bir astronot
 
 # 6 r-station | Sixteen Sunrises a Day
 Imagine watching the sun rise, making a cup of coffee, and then seeing another sunrise before you have finished your emails. For astronauts on the International Space Station, this is ordinary. The station circles Earth in about ninety minutes, so the crew sees around sixteen sunrises every day.

@@ -1,4 +1,4 @@
-@ ai | 6 | Ofis köşesinde tabletle ödeme alan küçük bir atıştırmalık dolabı
+@ ai | 1 | Ofis köşesinde tabletle ödeme alan küçük bir atıştırmalık dolabı
 
 # 5 | The Shopkeeper Without Hands
 In 2025, the AI company Anthropic opened a very small shop in its own office in San Francisco. There was a fridge, some baskets of snacks, and a tablet for paying. The strange part was the manager. It was not a person. It was an AI named Claudius.

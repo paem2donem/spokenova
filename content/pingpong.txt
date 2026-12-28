@@ -1,4 +1,4 @@
-@ protocol | 9 | Görkemli bir salonun ortasında duran masa tenisi masası
+@ protocol | 4 | Görkemli bir salonun ortasında duran masa tenisi masası
 
 # 5 | The Wrong Bus
 In April 1971, the best table tennis players in the world were in Japan. One afternoon, a young American with long hair missed his bus. Another bus stopped, and he got on. The door closed, and everybody looked at him. It was the bus of the Chinese team.
