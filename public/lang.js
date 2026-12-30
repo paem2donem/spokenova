@@ -14,7 +14,7 @@ const TR = {
   // Sohbet ve özet
   'I’m stuck': 'Takıldım', Repeat: 'Tekrarla', Speak: 'Konuş', 'Finish and send': 'Bitir ve gönder', Cancel: 'Vazgeç', Finish: 'Bitir',
   'Can’t speak now? Type here…': 'Konuşamıyorsan yaz…', 'Type a message': 'Mesaj yaz', Send: 'Gönder', 'Try again': 'Tekrar dene',
-  'Conversation report': 'Konuşma özeti', 'See the report': 'Raporu gör', 'Show all': 'Hepsini göster', 'Delete this report': 'Bu raporu sil',
+  'Conversation report': 'Konuşma raporu', 'See the report': 'Raporu gör', 'Show all': 'Hepsini göster', 'Delete this report': 'Bu raporu sil',
   'Back to the lesson': 'Derse dön', 'New conversation': 'Yeni sohbet',
 
   // Kitaplık ve ders
