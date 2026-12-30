@@ -1,4 +1,4 @@
-@ cyber | 10 | Şeffaf bir asma kilidi maymuncukla açan eller
+@ cyber | 10 | Hands opening a transparent padlock with a lock pick
 
 # 4 | The Good Hacker
 Deniz sits in a quiet office and tries to break into a bank. She tests the website, looks for open doors, and writes down everything that she finds. In the evening she sends her list to the bank, and the bank says, "Thank you!"

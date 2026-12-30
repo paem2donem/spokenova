@@ -62,8 +62,10 @@ body[data-view=home] #navRead { margin-left: auto; }
 body:not([data-view=home]) #navRead { display: none; }
 @media (prefers-color-scheme: dark) { #brand b { color: var(--gold); } }
 
-/* Profil seçimi */
-body[data-view=who] #bar button:not(#brand) { display: none; }
+#menuLang { margin-left: auto; padding: 0 8px; }
+
+/* Giriş */
+body[data-view=who] #bar button:not(#brand, #menuLang), body:not([data-view=who]) #menuLang { display: none; }
 #who { --w: 540px; padding-top: clamp(20px, 6vh, 64px); }
 #who h1 { margin-bottom: 18px; font-size: clamp(1.5rem, 4vw, 1.9rem); line-height: 1.2; letter-spacing: -.02em; }
 #who form { display: block; margin: 0; padding: clamp(20px, 4vw, 32px); }
@@ -71,7 +73,8 @@ body[data-view=who] #bar button:not(#brand) { display: none; }
 #who label { display: block; margin-top: 18px; font-size: .92rem; font-weight: 600; }
 #who label > input { margin-top: 6px; font-weight: 400; }
 #who form .muted { margin-top: 6px; }
-#who .warn:empty { display: none; }
+#enterMail { overflow-wrap: anywhere; }
+#who .warn:empty, #enterMail:empty { display: none; }
 #who .warn { margin-top: 12px; }
 #enterGo { width: 100%; margin-top: 22px; }
 /* Renkler ve logo Google'ın düğme kurallarındandır, değiştirme: developers.google.com/identity/branding-guidelines */
@@ -91,7 +94,7 @@ body[data-view=who] #bar button:not(#brand) { display: none; }
 .levels > div { border: 1px solid var(--edge); border-radius: 12px; overflow: hidden; }
 #who .levels label { position: relative; margin: 0; font-weight: 400; }
 #who .levels input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
-.levels label > span { display: grid; grid-template-columns: 70px 92px 1fr; align-items: center; min-height: 44px; padding: 6px 14px; border-top: 1px solid var(--line); line-height: 1.35; }
+.levels label > span { display: grid; grid-template-columns: 70px 138px 1fr; align-items: center; min-height: 44px; padding: 6px 14px; border-top: 1px solid var(--line); line-height: 1.35; }
 .levels label:first-child > span { border-top: 0; }
 .levels small { color: var(--muted); font-size: .84rem; }
 .levels input:checked + span { background: var(--brand); color: var(--on-brand); }
@@ -130,6 +133,15 @@ body[data-view=who] #bar button:not(#brand) { display: none; }
 .books { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px 40px; }
 .books section { margin-top: 44px; }
 .books .muted { margin: 2px 0 12px; }
+#reportList, #notebookList { margin-top: 10px; }
+.books .pair .muted { margin: 3px 0 0; }
+.rep { display: flex; align-items: center; justify-content: space-between; gap: 6px 16px; width: 100%; min-height: 62px; padding: 9px 0; text-align: left; border: 0; border-top: 1px solid var(--line); background: none; }
+.rep span { min-width: 0; }
+.rep strong { display: block; font-weight: 600; line-height: 1.35; }
+.rep small { display: block; color: var(--muted); font-size: .86rem; }
+.rep .pill { flex: none; }
+button.rep:hover strong { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+[data-report] .rep { flex-wrap: wrap; justify-content: flex-start; margin-top: 14px; padding: 0; border: 0; }
 @media (max-width: 820px) {
   #modes { grid-template-columns: 1fr; gap: 0; border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; background: var(--surface); }
   .mode { flex-direction: row; align-items: center; min-height: 72px; padding: 12px 18px; border: 0; border-top: 1px solid var(--line); border-radius: 0; }
@@ -204,7 +216,8 @@ body[data-view=who] #bar button:not(#brand) { display: none; }
 .figure .cover { display: grid; }
 .figure figcaption { margin-top: 6px; font-size: .78rem; color: var(--muted); }
 .para { font: 1.15rem/1.78 var(--serif); margin: 0 0 1em; hanging-punctuation: first; }
-.para b { font-weight: 700; text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 2px; text-underline-offset: 5px; }
+.para b { font-weight: 700; text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 2px; text-underline-offset: 5px; cursor: help; }
+.para b:has(mark) { text-decoration: none; }
 .para mark { background: none; color: var(--bad); text-decoration: underline wavy; text-underline-offset: 5px; }
 @media (min-width: 760px) {
   .figure { float: right; width: 47%; margin: 6px 0 20px 36px; }
@@ -216,7 +229,6 @@ body[data-view=who] #bar button:not(#brand) { display: none; }
 .word { padding: 22px 0; border-bottom: 1px solid var(--line); }
 .word .head { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 10px; margin-bottom: 4px; }
 .word strong { font: 700 1.3rem/1.3 var(--serif); }
-.word .tr { font-weight: 600; }
 .word .example { margin: 10px 0 12px; font: italic 1.05rem/1.55 var(--serif); }
 .say { display: inline-grid; place-items: center; width: 36px; height: 36px; padding: 0; border: 0; border-radius: 50%; background: none; color: var(--gold-ink); vertical-align: middle; }
 .say:hover { background: var(--sunken); }
@@ -225,6 +237,8 @@ body[data-view=who] #bar button:not(#brand) { display: none; }
 .step li:last-child { border: 0; }
 .step li::before { content: counter(q); position: absolute; left: 0; font-weight: 700; color: var(--gold-ink); font-variant-numeric: tabular-nums; }
 .result { margin-top: 14px; font-size: .95rem; }
+.result > .muted { margin-top: 10px; }
+.clarity:not(:last-child) { margin-bottom: 9px; }
 .clarity { display: flex; align-items: center; gap: 9px; font-weight: 600; }
 .clarity::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--good); }
 .clarity.mostly_clear::before { background: var(--gold); }
@@ -282,6 +296,13 @@ body[data-view=who] #bar button:not(#brand) { display: none; }
 .point .i { margin-top: 2px; }
 .point.ok { color: inherit; }
 #report .pair:first-of-type { border-top: 0; }
+
+/* Kelimenin anlamı ve kısa bildirimler */
+#tip, #toast { position: fixed; width: max-content; background: var(--mark); color: #fff; font-size: .95rem; line-height: 1.45; box-shadow: 0 6px 24px rgb(8 15 27 / .3); }
+#tip { z-index: 5; max-width: min(340px, calc(100vw - 20px)); padding: 10px 14px; border-radius: 10px; pointer-events: none; }
+#toast { z-index: 4; left: 50%; bottom: max(18px, env(safe-area-inset-bottom)); transform: translateX(-50%); display: flex; align-items: center; gap: 16px; max-width: calc(100vw - 24px); padding: 10px 18px; border-radius: 12px; }
+#toast:empty { display: none; }
+#toast .link { flex: none; color: #f0a431; }
 
 /* Formlar ve pencereler */
 form { display: flex; gap: 8px; margin-top: 8px; }

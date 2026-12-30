@@ -1,4 +1,4 @@
-@ protocol | 10 | Müzede fırçayla temizlenen çivi yazılı bir kil tablet
+@ protocol | 10 | A clay tablet covered in cuneiform being cleaned with a brush in a museum
 
 # 4 | A Letter on Clay
 Today, we write messages on a phone. Four thousand years ago, people wrote them on clay. They took a piece of wet clay, as big as a hand, and made small signs in it with a thin stick. Then they left it in the sun.

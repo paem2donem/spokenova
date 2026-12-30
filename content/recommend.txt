@@ -1,4 +1,4 @@
-@ ai | 9 | Gece metrosunda telefonuna bakan bir yolcu
+@ ai | 9 | A passenger looking at a phone on a night subway train
 
 # 4 | What Should I Watch Tonight?
 It is Friday evening. You sit on the sofa, open an app, and see many movies. The app says, "Because you watched a space movie, you may like this." How does it know?

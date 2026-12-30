@@ -1,4 +1,4 @@
-@ space | 6 | Uzayda süzülen, büyük antenli bir uzay aracı
+@ space | 6 | A spacecraft with a large antenna drifting through space
 
 # 7 r-voyager | A Message in a Bottle, Thrown into Space
 In 1977, two spacecraft left Earth to explore the outer planets. Voyager 1 and Voyager 2 were built for a mission of only a few years. Decades later, they are still traveling, farther from home than any other machines we have made. Their computers have less memory than a single photo on your phone needs, yet engineers still talk to them.

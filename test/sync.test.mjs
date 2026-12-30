@@ -62,11 +62,25 @@ test('beklerken değişen kayıt ezilmez', async () => {
   await pc.sync();
   assert.deepEqual(pc.s.words.map((x) => x.w), ['b', 'a']);
 });
+test('raporlar eşitlenir, silinen rapor geri gelmez, ilk biçimdeki kayıt yükseltilir', async () => {
+  const R = (id, at) => ({ id, at, topic: 'T', summary: 's' });
+  const { reports, ...first } = st({ v: 1, words: [{ w: 'a', at: 1 }] });
+  const c = cloud(), pc = dev(c, st({ reports: [R('s-1', 1), R('s-2', 2)] })), tel = dev(c, st({ reports: [R('s-3', 3)] }));
+  await c.save(first);
+  await pc.sync(); await tel.sync(); await pc.sync();
+  assert.deepEqual(pc.s.reports.map((x) => x.id), ['s-3', 's-2', 's-1']);
+  assert.equal((await c.load()).state.v, EMPTY.v);
+  assert.equal(pc.s.words[0].w, 'a');
+  tel.s = { ...tel.s, reports: tel.s.reports.filter((x) => x.id !== 's-1'), deleted: { 's-1': 9 } };
+  await tel.sync(); await pc.sync();
+  assert.deepEqual(pc.s.reports.map((x) => x.id), ['s-3', 's-2']);
+  assert.equal(mergeState(st({ reports: Array.from({ length: 30 }, (_, i) => R(`s-${i}`, i)) }), EMPTY).reports.length, 20);
+});
 test('sürekli çakışma ve yeni sürümün kaydı hata verir, yerel kayıt durur', async () => {
   const pc = dev(cloud(9), st({ words: [{ w: 'a', at: 1 }] }));
-  await assert.rejects(pc.sync(), /çakıştı/);
+  await assert.rejects(pc.sync(), /Another device/);
   const c = cloud();
-  await c.save({ ...EMPTY, v: 2 });
-  await assert.rejects(dev(c, st({})).sync(), /eski/);
+  await c.save({ ...EMPTY, v: EMPTY.v + 1 });
+  await assert.rejects(dev(c, st({})).sync(), /out of date/);
   assert.equal(pc.s.words.length, 1);
 });

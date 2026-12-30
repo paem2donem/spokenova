@@ -1,4 +1,4 @@
-@ protocol | 6 | Mermer bir salonda el sıkışan iki yetkili
+@ protocol | 6 | Two officials shaking hands in a marble hall
 
 # 7 r-greeting | The First Ten Seconds
 You are standing at the airport, waiting for guests from another country. The doors open. Do you shake hands, bow, or place a hand on your heart? The first ten seconds can feel surprisingly complicated. Even people who do this for a living sometimes hesitate.

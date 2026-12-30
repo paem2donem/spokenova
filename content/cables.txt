@@ -1,4 +1,4 @@
-@ cyber | 8 | Şafakta denize kablo döşeyen bir gemi
+@ cyber | 8 | A ship laying cable in the sea at dawn
 
 # 7 r-cables | The Internet Lies at the Bottom of the Sea
 When you send a message to a friend on another continent, you may imagine it flying through space. In reality, it almost certainly travels underwater. Most international data moves through cables that lie quietly on the ocean floor.

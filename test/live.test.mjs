@@ -131,13 +131,13 @@ test('kurulum iletisi', () => {
 });
 
 test('canlı talimat: seviye, hız, kart ve önceki konuşma', () => {
-  const base = { mode: 'ielts', topic: 'Tam sınav', level: 'A2', card: CUE_CARDS[1] };
+  const base = { mode: 'ielts', topic: 'Full test', level: 'A2', card: CUE_CARDS[1] };
   const p = livePrompt({ ...base, rate: 0.85 });
   assert.ok(p.includes(CUE_CARDS[1]) && /A1-A2/.test(p) && /Speak slowly/.test(p));
   assert.doesNotMatch(p, /SO FAR|"reply"|"card"/);
   const q = livePrompt({ ...base, messages: [{ role: 'model', text: 'Hi!' }, { role: 'user', text: '' }, { role: 'user', text: 'Hello' }] });
   assert.ok(q.endsWith('YOU: Hi!\nUSER: Hello'));
-  assert.match(checkPrompt({ mode: 'delegation', level: 'C1', explain: 'tr' }), /politeness and formality[^]*in Turkish/);
+  assert.match(checkPrompt({ mode: 'delegation', level: 'C1' }), /politeness and formality[^]*simple English/);
   assert.equal(new Set(CUE_CARDS).size, CUE_CARDS.length);
 });
 

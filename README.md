@@ -5,12 +5,20 @@ Sesli İngilizce pratik PWA'sı. Derleme ve bağımlılık yok.
 - `public/logic.js`: senaryolar, promptlar, kategoriler, seviyeler (`LEVELS`), model listesi, saf fonksiyonlar
 - `public/account.js`: Google ile giriş, davetle üyelik, eski profillerin hesaba taşınması. Biri giriş yapana kadar `app.js` çalışmaz
 - `public/cloud.js`: Firebase'e SDK'sız erişim (giriş, üyelik, davet, ortak anahtar, kayıtlar). `public/sync.js`: iki cihazın kayıtlarını kayıpsız birleştirir
-- `public/app.js`: Gemini isteği, mikrofon, seslendirme, ekranlar
+- `public/ai.js`: yapay zekâ istekleri (Gemini, isteğe bağlı Claude), dolan modeli atlama, zaman aşımı
+- `public/app.js`: mikrofon, seslendirme, raporlar, ekranlar. `public/lang.js`: menülerin Türkçesi. `public/dom.js`: ortak DOM yardımcıları
 - `public/live.js`: canlı sohbet bağlantısı (Google Live API, WebSocket) ve gelen sesin çalınması. `public/mic.js`: mikrofonu 16 kHz parçalara çevirir
 - Canlı sohbet (varsayılan): ses konuşurken akar → bot sesle cevap verir → düzeltmeler arkadan ayrı istekle gelir
-- Normal sohbet (ayarlardan ya da canlı bağlantı kurulamayınca kendiliğinden): kayıt → WAV → Gemini (yazıya döküm + yanıt + düzeltme tek istekte) → tarayıcı sesi
+- Normal sohbet (ayarlardan ya da canlı bağlantı kurulamayınca kendiliğinden): kayıt → sıkıştırılmış ses (Opus ya da AAC; Google açamazsa WAV) → Gemini (yazıya döküm + yanıt + düzeltme tek istekte) → tarayıcı sesi
 - “Eller serbest” (bot susunca mikrofon açılır) yeni üyede açık başlar (`account.js`, `create`); hesabın tercihidir, cihazlar arasında eşitlenir
-- Okuma dersi: Article → Vocabulary → Comprehension → Discussion → Further Discussion. Hazır dersten açılır ya da Gemini yazar.
+- Okuma dersi: Article → Vocabulary → Comprehension → Discussion → Further Discussion. Hazır dersten açılır ya da yapay zekâ yazar. Metindeki altı çizili kelimenin üstüne gelince (telefonda dokununca) bir cümlelik İngilizce anlamı çıkar (`meaning`).
+
+## Kurallar
+- **Dil:** arayüz ve içerik hep İngilizce. Türkçe seçilirse (ayar `lang`, giriş sayfasında da düğmesi var) yalnız menüler, kategori ve konu adları değişir. Yeni menü yazısı: HTML'de `data-t`, kodda `ui('…')`, karşılığı `lang.js` içindeki `TR`; eksik ya da fazla kalanı `test/lang.test.mjs` bulur.
+- **Ses hiçbir yere kaydedilmez.** Yalnız bellekte durur, isteği bitince ya da ders kapanınca atılır; Google'a yalnız cevap ve telaffuz için gider, Claude'a hiç gitmez. Ücretsiz planda Google gelen içeriği ürünlerini geliştirmekte kullanabilir; ayarlarda ve üyelikte yazar, bu yazıyı kaldırma.
+- **Telaffuz kontrolü** beklettirmez: ses sıkıştırılmış gider (2,5 dakika ≈ 0,6 MB, WAV olsa 6 MB), önce hızlı model denenir, günlük hakkı dolan model açılana kadar atlanır, bulgular geldikçe yazılır, kontrol sürerken dersten çıkılabilir. Son kontrollerin ortalama süresi Ayarlar'da görünür.
+- **Raporlar arkada hazırlanır:** “Finish” hemen çıkarır; konuşmanın yazısı `waiting` kaydında bekler, uygulama kapansa da sonraki açılışta tamamlanır. Hazır rapor derste ve ana sayfada durur, hesapla eşitlenir (son 20). Yapıştırılan metinle açılan dersin raporu cihazda kalır.
+- **Claude anahtarı isteğe bağlıdır**, herkes kendi hesabına girer (ayar `claude`): raporu ve yeni dersi Claude yazar, aksarsa Gemini yazar. Anahtarı koda ya da ortak kayda yazma.
 
 ## Hazır dersler
 675 ders, 9 kategori: 45 konu × 7 metin (4–10) ve 45 konu × 8 metin (5, 6, 7, 8, 9, 9b, 10, 10b). Sıra numarası `levelOf` ile seviyeye çevrilir: 4 → A1–A2, 5–6 → B1, 7–8 → B2, 9 → C1, 10 → C2. Hepsi bu proje için sıfırdan yazıldı; başka siteden metin veya görsel ekleme. Yeni 45 konunun dayandığı kaynaklar: [content/kaynaklar.md](content/kaynaklar.md).
@@ -27,9 +35,10 @@ Sesli İngilizce pratik PWA'sı. Derleme ve bağımlılık yok.
 - Firestore'da ad, e-posta ya da Firebase kimliği hiçbir belgeye yazılmaz. Kişinin belgeleri `SHA-256(Firebase kimliği)` ile adlanır; aynı özeti `cloud.js` (`hash`) ve kurallar (`me()`) hesaplar. Ad ve e-posta yalnızca Firebase Authentication listesinde ve kişinin kendi cihazında durur.
 - Belgeler: `app/shared` (ortak Gemini anahtarı, yalnızca üyeler okur), `invites/<kod>` (7 gün, tek kullanım), `members/<özet>` (yalnızca katıldığı kod; yönetici, kurulum koduyla katılandır), `users/<özet>` (kayıtlar, gzip; yalnızca sahibi okur).
 - Kurallar: `firestore.rules` içindeki `KURULUM_KODU` yerine gerçek kod konup konsola yapıştırılır. Kodlu hâli `firebase-kurallar.txt` dosyasında, depoya girmez. Yönetici kaydolduğu için kurulum koduyla üyelik 25 Aralık 2026'da kapatıldı. Yönetici hesabı değişecekse `invited()` koşulunun başına geçici olarak `code == '<kurulum kodu>' ||` eklenip yayınlanır, `…/spokenova/#davet=<kurulum kodu>` ile girilir, sonra o parça silinip yeniden yayınlanır.
-- Authentication listesinden silinen kişi yeniden girince yeni kimlik alır, eski kayıtlarına ulaşamaz. Birini çıkarmak için uygulamadaki “Çıkar” kullanılır; yeni davetle dönerse kayıtları durur.
+- Authentication listesinden silinen kişi yeniden girince yeni kimlik alır, eski kayıtlarına ulaşamaz. Birini çıkarmak için uygulamadaki “Remove” (Türkçe menüde “Çıkar”) kullanılır; yeni davetle dönerse kayıtları durur.
 - `talk2me-93701` ve `t2m.` uygulamanın eski adından kaldı: proje kimliği değiştirilemez, önek değişirse eski kayıtlar bulunamaz. Kullanıcı ikisini de görmez.
-- Bu cihazda: oturum `t2m.session`, kayıtlar `t2m.u-<özet>.<kayıt>`. Bir hesabın verisini başka hesaba gösterme. Gemini anahtarını koda yazma. Yapıştırılan metinler buluta gitmez.
+- Kayıt biçiminin sürümü `sync.js` içindeki `EMPTY.v` (şimdi 2). Alan eklenince artır; eski sürümde açık kalan sekme yazmaz, “kapatıp aç” der.
+- Bu cihazda: oturum `t2m.session`, menü dili `t2m.lang`, kayıtlar `t2m.u-<özet>.<kayıt>`. Bir hesabın verisini başka hesaba gösterme. Gemini anahtarını koda yazma. Yapıştırılan metinler buluta gitmez.
 - `img/google.png` Google'ın resmî düğme paketindendir; logoyu ve düğme renklerini değiştirme.
 - Kural ve bulut testleri Firestore emülatörü ister (Java): emülatörü aç, `FIRESTORE_EMULATOR_HOST=127.0.0.1:8085 node --test`. Emülatör yoksa atlanır.
 

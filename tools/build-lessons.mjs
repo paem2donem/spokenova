@@ -10,7 +10,7 @@ const POS = { n: 'noun', v: 'verb', adj: 'adjective', adv: 'adverb', pv: 'phrasa
 const BRITISH = /\b(?:(?:col|fav|behavi|neighb|lab|hon|flav|rum|harb)our\w*|(?:theat|cent|\w*met|lit|fib)res?|(?:organ|real|recogn|apolog|critic|emphas|memor|minim|maxim|summar|symbol|modern|civil)is(?:e[sd]?|ing|ation)|(?:anal|paral)ys(?:e|ed|ing)|travell\w+|programmes?|grey|cheques?|tyres?|aeroplanes?|defence|licence|whilst)\b/i;
 export const words = (text) => text.match(/[\p{L}\p{N}]+(?:['’.,-][\p{L}\p{N}]+)*/gu)?.length ?? 0;
 const curl = (s) => s.replace(/(^|[\s(—])"/g, '$1“').replace(/"/g, '”').replace(/(^|[\s(“])'/g, '$1‘').replace(/'/g, '’');
-const has = (text, [word, pos]) => knownWords(text, [{ word, pos }]).some((x) => x.known);
+const has = (text, [word, pos]) => knownWords(text, [{ word, pos }]).some((x) => x.entry);
 
 export function build() {
   const errors = [], notes = [], lessons = [], pics = {}, titles = new Map();

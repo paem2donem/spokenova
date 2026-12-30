@@ -1,10 +1,12 @@
 // Hesaplar: Google ile giriş, davetle üyelik ve bu cihazdaki eski profillerin hesaba taşınması.
 // Modül, biri giriş yapana kadar bekler (top-level await); app.js ancak ondan sonra çalışır.
-import { $, el } from './dom.js';
+import { $, el, translate } from './dom.js';
 import { LEVELS, levelOf } from './logic.js';
+import { ui, setMenu, menuLang } from './lang.js';
 import * as cloud from './cloud.js';
 
-const HERE = 't2m.session', TRIP = 't2m.trip', OLD = 't2m.people'; // TRIP: Google'a gidip dönerken bekleyen davet kodu ve giriş sayıları
+// TRIP: Google'a gidip dönerken bekleyen davet kodu ve giriş sayıları. LANG: bu cihazın menü dili (giriş sayfası ve yeni hesaplar için).
+const HERE = 't2m.session', TRIP = 't2m.trip', OLD = 't2m.people', LANG = 't2m.lang';
 const load = (k) => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } };
 const save = (k, v) => localStorage.setItem(k, JSON.stringify(v));
 export const prefix = (p) => `t2m.u-${p.id}.`; // her hesabın kayıtları bu cihazda da ayrı adlarla durur
@@ -15,11 +17,18 @@ export function avatar(name) {
   return a;
 }
 
+export function rememberMenu(x) {
+  setMenu(x);
+  localStorage.setItem(LANG, menuLang());
+  translate();
+}
+
 // Hesabın bu cihazdaki ayarlarına ekler.
-const note = (p, x) => save(`${prefix(p)}settings`, { ...load(`${prefix(p)}settings`), ...x });
-// Kayıtlar bu cihazda kalır, aynı hesapla girince yeniden görünür. Ortak anahtar silinir.
+const mine = (p) => load(`${prefix(p)}settings`);
+const note = (p, x) => save(`${prefix(p)}settings`, { ...mine(p), ...x });
+// Kayıtlar bu cihazda kalır, aynı hesapla girince yeniden görünür. Anahtarlar silinir; kişinin Claude anahtarı girişte hesabından geri gelir (at: 0).
 function leave(p) {
-  note(p, { key: '' });
+  note(p, { key: '', ...(mine(p)?.claude && { claude: '', at: 0 }) });
   localStorage.removeItem(HERE);
 }
 export function signOut() {
@@ -45,22 +54,24 @@ const joined = (m, code) => m && (m.owner || !code.startsWith(cloud.SETUP));
 // jwt: Google'dan dönüldüyse kimlik. Üye olan doğrudan girer, yeni gelen seviyesini seçip davetiyle üye olur.
 function enter(code, jwt, nonce, error) {
   return new Promise((done) => {
-    let who = null, level = ''; // who: Google ile girmiş, henüz üye olmamış kişi
+    let who = null, level = '', last = []; // who: Google ile girmiş, henüz üye olmamış kişi
     const paint = (busy, error = '') => {
-      $('enterTitle').textContent = who ? `Hoş geldin, ${who.name}` : 'Spokenova’ya hoş geldin';
-      $('enterIntro').textContent = !who ? 'Google hesabınla gir; kayıtların telefonda da bilgisayarda da seninle gelsin. Uygulamada senden başkası göremez.'
-        : code ? `${who.mail} ile giriş yaptın. Başlamak için seviyeni seç.` : `${who.mail} henüz üye değil. Davet kodunu yaz ya da başka bir hesap seç.`;
+      last = [busy, error];
+      $('enterTitle').textContent = who ? `${ui('Welcome')}, ${who.name}` : ui('Welcome to Spokenova');
+      $('enterIntro').textContent = ui(!who ? 'Sign in with your Google account. Your records stay with you on your phone and your computer, and nobody else sees them in the app.'
+        : code ? 'You are signed in. Choose your level to begin.' : 'This account is not a member yet. Enter an invite code or choose another account.');
+      $('enterMail').textContent = who?.mail ?? '';
       $('newOnly').hidden = $('enterGo').hidden = $('enterSwap').hidden = !who;
       $('google').hidden = !!who;
       $('codeRow').hidden = !!code;
       $('google').disabled = $('enterGo').disabled = busy;
-      $('googleText').textContent = busy ? 'Bir saniye…' : 'Google ile devam et';
-      $('enterGo').textContent = busy ? 'Bir saniye…' : 'Başla';
-      $('enterError').textContent = error;
+      $('googleText').textContent = ui(busy ? 'One moment…' : 'Continue with Google');
+      $('enterGo').textContent = ui(busy ? 'One moment…' : 'Start');
+      $('enterError').textContent = ui(error);
     };
     const run = async (job) => {
       paint(true);
-      try { await job(); paint(false); } catch (e) { paint(false, e instanceof cloud.CloudError ? e.message : 'Bağlantı kurulamadı. İnternetini kontrol et.'); }
+      try { await job(); paint(false); } catch (e) { paint(false, e instanceof cloud.CloudError ? e.message : 'No connection. Check your internet.'); }
     };
     const arrive = async () => {
       const a = await cloud.signIn(jwt, nonce), m = await cloud.membership();
@@ -74,23 +85,25 @@ function enter(code, jwt, nonce, error) {
         m = { owner: c.startsWith(cloud.SETUP) };
       }
       const p = await person(who, m.owner);
-      note(p, { handsfree: true, ...(level === 'A2' && { rate: 0.85 }), me: level, level, at: Date.now() });
+      note(p, { handsfree: true, ...(level === 'A2' && { rate: 0.85 }), me: level, level, lang: menuLang(), at: Date.now() });
       done(p);
     };
-    $('levelPick').replaceChildren(...Object.entries(LEVELS).map(([id, v]) => {
+    const levels = () => $('levelPick').replaceChildren(...Object.entries(LEVELS).map(([id, v]) => {
       const l = el('label'), i = el('input'), t = el('span');
-      i.type = 'radio'; i.name = 'levelPick'; i.value = id;
+      i.type = 'radio'; i.name = 'levelPick'; i.value = id; i.checked = id === level;
       i.onchange = () => { level = id; };
-      t.append(el('b', '', v.name), el('span', '', v.tag), el('small', '', v.can));
+      t.append(el('b', '', v.name), el('span', '', ui(v.tag)), el('small', '', ui(v.can)));
       l.append(i, t);
       return l;
     }));
+    levels();
+    repaint = () => { levels(); paint(...last); };
     $('google').onclick = $('enterSwap').onclick = () => { paint(true); toGoogle(code); };
     window.addEventListener('pageshow', (e) => { if (e.persisted) paint(false); }); // Google'dan geri tuşuyla dönüldü
     $('enter').onsubmit = (e) => {
       e.preventDefault();
       const c = code || $('code').value.split('=').pop().trim(); // bağlantının tamamı da yapıştırılabilir
-      if (!level || !c) paint(false, level ? 'Davet kodunu yaz. Kodu seni davet eden kişi verir.' : 'Seviyeni seç.');
+      if (!level || !c) paint(false, level ? 'Enter the invite code. The person who invited you has it.' : 'Choose your level.');
       else run(() => create(c));
     };
     $('enter').hidden = false;
@@ -100,7 +113,7 @@ function enter(code, jwt, nonce, error) {
       if (ok) return;
       save(TRIP, {});
       code = '';
-      paint(false, 'Bu davet kullanılmış ya da süresi dolmuş. Daha önce katıldıysan yine girebilirsin, katılmadıysan yeni bir davet iste.');
+      paint(false, 'This invite was already used or has expired. If you joined before, you can still sign in. If not, ask for a new invite.');
     }, () => {});
   });
 }
@@ -109,8 +122,8 @@ function enter(code, jwt, nonce, error) {
 
 // İlk eski profil t2m.<ad>, sonrakiler t2m.<6 hane>.<ad> adlarını kullanırdı.
 const oldPrefix = (p) => (p.id ? `t2m.${p.id}.` : 't2m.');
-const oldKeys = (p) => Object.keys(localStorage).filter((k) => (p.id ? k.startsWith(oldPrefix(p)) : /^t2m\.[^.]+$/.test(k) && ![HERE, TRIP, OLD].includes(k)));
-const oldPeople = () => load(OLD) ?? (oldKeys({}).some((k) => /\.(?:settings|days|lessons|current)$/.test(k)) ? [{ id: '', name: 'Adsız kayıtlar' }] : []);
+const oldKeys = (p) => Object.keys(localStorage).filter((k) => (p.id ? k.startsWith(oldPrefix(p)) : /^t2m\.[^.]+$/.test(k) && ![HERE, TRIP, OLD, LANG].includes(k)));
+const oldPeople = () => load(OLD) ?? (oldKeys({}).some((k) => /\.(?:settings|days|lessons|current)$/.test(k)) ? [{ id: '', name: ui('Unnamed records') }] : []);
 async function opens(p, pin) {
   if (!p.lock) return true;
   if (!pin) return false;
@@ -121,7 +134,7 @@ async function opens(p, pin) {
 }
 
 function adopt(old, p) {
-  const at = `${prefix(p)}settings`, mine = load(at);
+  const at = `${prefix(p)}settings`, now = load(at);
   for (const k of oldKeys(old)) {
     const v = localStorage.getItem(k), to = prefix(p) + k.slice(oldPrefix(old).length);
     localStorage.removeItem(k); // önce yer açılsın
@@ -129,7 +142,7 @@ function adopt(old, p) {
   }
   // Eski anahtar yalnızca yöneticiye önerilir; üyeler ortak anahtarı kullanır.
   const { key, syncRepo, syncToken, ...rest } = load(at) ?? {};
-  save(at, { ...rest, ...(p.owner && key && { oldKey: key }), ...mine });
+  save(at, { ...rest, ...(p.owner && key && { oldKey: key }), ...now });
   const left = oldPeople().filter((x) => x.id !== old.id);
   if (left.length) save(OLD, left); else localStorage.removeItem(OLD);
 }
@@ -146,10 +159,10 @@ function bring(p, list) {
       return b;
     };
     $('oldList').replaceChildren(...list.map((old) => row(avatar(old.name), old.name, LEVELS[levelOf(load(`${oldPrefix(old)}settings`)?.me)]?.name, async () => {
-      if (old.lock && !(await opens(old, prompt(`“${old.name}” profilinin şifresi`) ?? ''))) { wrong.textContent = 'Şifre yanlış.'; return; }
+      if (old.lock && !(await opens(old, prompt(`${ui('Password of this profile')}: ${old.name}`) ?? ''))) { wrong.textContent = ui('Wrong password.'); return; }
       adopt(old, p);
       done();
-    })), row(null, 'Bunlar benim değil', '', done), wrong);
+    })), row(null, ui('These are not mine'), '', done), wrong);
     $('enter').hidden = true;
     $('old').hidden = false;
   });
@@ -160,7 +173,7 @@ async function open() {
   const invited = sent.get('davet')?.match(/^[\w-]+$/)?.[0], back = sent.has('id_token') || sent.has('error');
   if (invited || back) history.replaceState(null, '', location.pathname + location.search); // kod ve kimlik adreste kalmasın
   let p = load(HERE);
-  if (p && invited && confirm(`Bu bağlantı yeni bir hesap açmak için. Şu an “${p.name}” olarak giriş yapılı. Çıkış yapılsın mı?`)) {
+  if (p && invited && confirm(ui('This link is for opening a new account. You are signed in now. Sign out?'))) {
     leave(p);
     p = null;
   }
@@ -181,4 +194,15 @@ async function open() {
 // Giriş beklenmeden kurulur ki güncellemede eski ve yeni dosyalar karışmasın. Desteklenmezse uygulama çevrimiçi çalışır.
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 window.addEventListener('hashchange', () => { if (location.hash.startsWith('#davet=')) location.reload(); });
+
+// Giriş sayfasındaki dil düğmesi, dili öbür seçeneğin kendi diliyle yazar.
+let repaint = () => {};
+function switchMenu(x) {
+  rememberMenu(x);
+  $('menuLang').textContent = x === 'tr' ? 'English' : 'Türkçe';
+  $('menuLang').lang = x === 'tr' ? 'en' : 'tr';
+  repaint();
+}
+$('menuLang').onclick = () => switchMenu(menuLang() === 'tr' ? 'en' : 'tr');
+switchMenu(localStorage.getItem(LANG) === 'tr' ? 'tr' : 'en');
 export const me = await open();

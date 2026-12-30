@@ -5,8 +5,8 @@ import { CloudError, googleUrl, hash } from '../public/cloud.js';
 import { EMPTY } from '../public/sync.js';
 import { fakeCloud, setupRules, CLIENT } from '../tools/fake-cloud.mjs';
 
-test('hata kodları Türkçe açıklanır', () => {
-  assert.match(new CloudError('INVALID_IDP_RESPONSE').message, /yeniden dene/);
+test('hata kodları açıklanır', () => {
+  assert.match(new CloudError('INVALID_IDP_RESPONSE').message, /Try again/);
   assert.match(new CloudError('BASKA').message, /BASKA/);
 });
 test('kimliğin özeti SHA-256’dır', async () => {
@@ -58,7 +58,7 @@ test('Google kimliği: bu girişe ait değilse kabul edilmez', async () => {
   assert.equal(google.calls.length, n, 'Firebase’e gönderilmez');
   const once = token(a, ALI);
   await a.signIn(once, 'n');
-  await assert.rejects(a.signIn(once, 'n'), /yeniden dene/);
+  await assert.rejects(a.signIn(once, 'n'), /Try again/);
 });
 
 test('kilitli web anahtarı: adres yalnızca giriş isteklerinde gider, kilide takılan üyelikten çıkarılmış sayılmaz', async () => {
@@ -71,7 +71,7 @@ test('kilitli web anahtarı: adres yalnızca giriş isteklerinde gider, kilide t
   assert.equal(await b.membership(), null);
   assert.deepEqual(sent, [['identitytoolkit', 'strict-origin'], ['securetoken', 'strict-origin'], ['firestore', undefined]]);
   net(true); // adresi gizleyen eklenti ya da başka bir site
-  await assert.rejects(signIn(a, ALI), (x) => x.code === 'ADDRESS' && /adresinden/.test(x.message));
+  await assert.rejects(signIn(a, ALI), (x) => x.code === 'ADDRESS' && /own address/.test(x.message));
   const c = await device();
   c.resume({ id, refresh }, () => {});
   await assert.rejects(c.membership(), (x) => x.code === 'ADDRESS');

@@ -1,4 +1,4 @@
-@ space | 1 | Uzay aracının penceresinden Ay ufkunun üzerinde yükselen Dünya
+@ space | 1 | The Earth rising above the Moon’s horizon, seen from a spacecraft window
 
 # 5 | The Pen That Started the Engine
 In July 1969, two men walked on the Moon for the first time. Everybody knows that part of the story. Not so many people know that they almost could not leave.

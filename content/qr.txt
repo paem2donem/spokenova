@@ -1,4 +1,4 @@
-@ science | 8 | Go tahtasına siyah bir taş yerleştiren el
+@ science | 8 | A hand placing a black stone on a Go board
 
 # 7 r-qr | How a Car Factory Gave Us the QR Code
 You scan them in restaurants, at airports, and on posters. QR codes feel like a product of the smartphone age, but they were invented in Japan in 1994, long before most people had a camera in their pocket.

@@ -1,4 +1,4 @@
-@ space | 10 | Çelik masada duran, çizilmiş turuncu bir uçuş kayıt cihazı
+@ space | 10 | A scratched orange flight recorder on a steel table
 
 # 4 | The Black Box Is Orange
 Every large airplane carries a special box near its tail. People call it the black box, but it has a surprise for you. It is not black. It is bright orange.

@@ -1,4 +1,4 @@
-@ protocol | 3 | Akşamüstü demir kapılı eski bir elçilik binası
+@ protocol | 3 | An old embassy building with iron gates in the late afternoon
 
 # 5 | The Diplomat with Four Legs
 In 2016, a new worker came to the Foreign Office in London. He was black and white, he had a bow tie of white fur, and he was very good at sleeping. His name was Palmerston, and he was a cat. He came from a home for lost animals, and his job was to catch mice.

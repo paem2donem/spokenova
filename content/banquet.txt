@@ -1,4 +1,4 @@
-@ protocol | 1 | Uzun bir davet sofrasında çatalların arasını cetvelle ölçen beyaz eldivenli görevli
+@ protocol | 1 | A waiter in white gloves measuring the space between forks on a long banquet table
 
 # 5 | Hot Dogs for the King
 In June 1939, the king and queen of England came to the United States. No British king had ever visited the country before, and everybody was nervous. What do you give a king to eat?

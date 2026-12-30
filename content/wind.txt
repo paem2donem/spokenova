@@ -1,4 +1,4 @@
-@ green | 7 | Denizdeki rüzgâr türbinlerine bakan bir teknisyen
+@ green | 7 | A technician looking out at wind turbines in the sea
 
 # 4 | An Office in the Sky
 Erik has an unusual office. It is eighty meters above the sea, and it has no chairs. Erik repairs wind turbines.

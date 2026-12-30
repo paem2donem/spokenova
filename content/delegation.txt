@@ -1,4 +1,4 @@
-@ protocol | 5 | Tarihî bir binanın önünde sıralanmış siyah araçlar ve listesini kontrol eden görevli
+@ protocol | 5 | Black cars lined up in front of a historic building while an officer checks a list
 
 # 5 | The Man on the Bench
 It was nine in the morning, and Elif was nervous. A minister from a faraway country was coming at ten. She checked the flowers, the flags, and the water glasses for the third time.

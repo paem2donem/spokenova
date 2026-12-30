@@ -1,4 +1,4 @@
-@ space | 8 | Yosun üzerinde yürüyen bir su ayısının mikroskop görüntüsü
+@ space | 8 | A microscope image of a tardigrade walking on moss
 
 # 7 r-tardigrade | Tiny Bears That Refuse to Die
 Somewhere near you, perhaps in a piece of moss on a wall, there may be a tiny animal with eight legs and a slow, clumsy walk. It is called a tardigrade, or a water bear, and most are smaller than a millimeter. You need a simple microscope to see one well.

@@ -1,4 +1,4 @@
-@ green | 10 | Pazarda sandıktaki eğri büğrü sebzelerden seçen bir el
+@ green | 10 | A hand picking crooked vegetables from a crate at a market
 
 # 4 | The Ugly Carrot
 At the market, there is a box of carrots. Most of them are long and straight, but one carrot has two legs. It looks like a small orange man. People take the other carrots and put them in their bags. Nobody takes the carrot with two legs.
