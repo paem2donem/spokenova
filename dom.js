@@ -1,4 +1,6 @@
 // Ortak DOM yardımcıları.
+import { ui, menuLang } from './lang.js';
+
 export const $ = (id) => document.getElementById(id);
 export const el = (tag, cls, text) => {
   const n = document.createElement(tag);
@@ -19,3 +21,14 @@ export const face = (node, name, text) => {
   node.replaceChildren(icon(name), ...(text ? [el('span', '', text)] : []));
   return node;
 };
+// index.html içinde data-t ile işaretli yazıları menü diline çevirir; İngilizce asılları data- alanlarında saklanır.
+export function translate() {
+  for (const n of document.querySelectorAll('[data-t]')) {
+    const d = n.dataset;
+    if (!n.childElementCount && (d.t ||= n.textContent.trim())) { n.textContent = ui(d.t); n.lang = menuLang(); }
+    for (const [k, a] of [['tLabel', 'aria-label'], ['tHint', 'placeholder']]) {
+      const en = d[k] ?? n.getAttribute(a);
+      if (en) { d[k] = en; n.setAttribute(a, ui(en)); }
+    }
+  }
+}

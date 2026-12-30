@@ -114,9 +114,9 @@ function connect(p, opts, isClosed) {
       ws.onopen = ws.onmessage = ws.onclose = null;
       if (!e && !isClosed()) return ok(ws);
       ws.close();
-      fail(e ?? new LiveError(1000, 'kapatıldı'));
+      fail(e ?? new LiveError(1000, 'closed'));
     };
-    const timer = setTimeout(() => end(new LiveError(0, 'bağlantı zaman aşımı')), 4000);
+    const timer = setTimeout(() => end(new LiveError(0, 'the connection timed out')), 4000);
     ws.onopen = () => ws.send(JSON.stringify(setupMessage(p, opts)));
     ws.onmessage = (e) => { if (parse(e.data).setupComplete) end(); };
     ws.onclose = (e) => end(new LiveError(e.code, e.reason));

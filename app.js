@@ -1,15 +1,17 @@
 import {
-  FAST_MODELS, SMART_MODELS, LESSON_MODELS, MODES, SECTIONS, STEPS, systemPrompt, reportPrompt, hintPrompt, TURN_SCHEMA, HINT_SCHEMA, REPORT_SCHEMA,
+  FAST_MODELS, SMART_MODELS, GOOD_MODELS, MODES, SECTIONS, STEPS, systemPrompt, reportPrompt, hintPrompt, TURN_SCHEMA, HINT_SCHEMA, REPORT_SCHEMA,
   livePrompt, checkPrompt, CHECK_SCHEMA, LIVE_OPENING, CUE_CARDS,
-  LESSON_SCHEMA, READ_SCHEMA, lessonPrompt, readPrompt, markWords, knownWords, splitParagraphs,
-  doneCount, isComplete, upsertLesson, slim, isReady, dailyPick, CATS, CATEGORIES, LEVELS, levelOf,
-  partialString, readyLength, sseParser, splitSentences, encodeWav, wavFile, joinPcm, base64, dayKey, streak,
+  LESSON_SCHEMA, READ_SCHEMA, lessonPrompt, readPrompt, markWords, knownWords, meaning, splitParagraphs,
+  doneCount, isComplete, upsertLesson, slim, isReady, dailyPick, CATS, catOf, LEVELS, levelOf,
+  partialString, partialJson, readyLength, splitSentences, encodeWav, joinPcm, base64, dayKey, streak,
 } from './logic.js';
+import { makeAI, ApiError } from './ai.js';
 import { EMPTY, LIST_KEYS, canonical, mergeState, sumDays, syncOnce, SyncError } from './sync.js';
 import * as cloud from './cloud.js';
 import { $, el, icon, face } from './dom.js';
+import { ui, english, menuLang, locale } from './lang.js';
 import { liveSupported, wakeAudio, restAudio, micContext, tapMic, player, openLive, LiveError } from './live.js';
-import { me, prefix, avatar, signOut } from './account.js';
+import { me, prefix, avatar, signOut, rememberMenu } from './account.js';
 
 const ns = prefix(me); // bu hesabın kayıt adlarının başı
 const store = {
@@ -18,11 +20,14 @@ const store = {
   del(k) { localStorage.removeItem(ns + k); },
 };
 
-// reply: 'live' canlı ses, 'fast' ve 'smart' normal istek (canlı aksarsa da kullanılır).
-const settings = { key: '', voice: '', liveVoice: 'Kore', rate: 1, handsfree: false, explain: 'tr', reply: store.get('settings', {}).speed === 'smart' ? 'smart' : 'live', showText: true, cat: '', me: '', level: '', at: 0, ...store.get('settings', {}) };
+// reply: 'live' canlı ses, 'fast' ve 'smart' normal istek (canlı aksarsa da kullanılır). lang: yalnızca menülerin dili.
+const settings = { key: '', claude: '', voice: '', liveVoice: 'Kore', rate: 1, handsfree: false, lang: menuLang(), reply: store.get('settings', {}).speed === 'smart' ? 'smart' : 'live', showText: true, cat: '', me: '', level: '', at: 0, ...store.get('settings', {}) };
 // me: kişinin seviyesi (sohbet ve düzeltmeler). level: kitaplıktaki seçim, '' hepsi.
 if (settings.level) settings.level = levelOf(settings.level);
 settings.me = levelOf(settings.me) || settings.level || 'B2';
+// Kaldırılan açıklama dili seçimi buluttan da silinsin diye tercihler bir kez yeniden yazılır.
+function dropOld() { if ('explain' in settings) { delete settings.explain; if (settings.at) settings.at++; } }
+dropOld();
 let syncTimer = 0, syncing = false, again = false, applying = false, syncedAt = null, keyAt = 0, barred = false; // eşitleme durumu; keyAt: ortak anahtara son bakış, barred: üyelikten çıkarıldı
 
 // Eski kayıt biçimlerini eşitlenebilir hâle getirir.
@@ -44,61 +49,15 @@ let abort = null;        // süren istek
 let turn = null;         // süren konuşma turu (düzeltmeler ses başladıktan sonra gelir)
 let retry = null;        // başarısız isteği yeniden deneme
 
-/* ---------- Gemini ---------- */
+/* ---------- Yapay zekâ ---------- */
 
-class ApiError extends Error {}
-
-const busyUntil = {}; // kotası dolan modeli bir dakika atla, her turda yeniden bekletmesin
-
-async function gemini(ask) {
-  const { system, contents, schema, signal, onText, models = SMART_MODELS } = ask;
-  let last;
-  const free = models.filter((m) => !(busyUntil[m.id] > Date.now()));
-  for (const { id: model, thinking: level } of free.length ? free : models) {
-    for (const thinking of [true, false]) {
-      const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:streamGenerateContent?alt=sse`, {
-        method: 'POST', signal,
-        headers: { 'Content-Type': 'application/json', 'x-goog-api-key': settings.key },
-        body: JSON.stringify({
-          systemInstruction: { parts: [{ text: system }] },
-          contents,
-          generationConfig: {
-            responseMimeType: 'application/json', responseSchema: schema,
-            ...(thinking && { thinkingConfig: { thinkingLevel: level } }),
-          },
-        }),
-      });
-      if (res.ok) {
-        const parse = sseParser(), reader = res.body.getReader(), dec = new TextDecoder();
-        let full = '';
-        for (;;) {
-          const { done, value } = await reader.read();
-          full += parse(done ? '\n' : dec.decode(value, { stream: true }));
-          onText?.(full);
-          if (done) break;
-        }
-        try { return JSON.parse(full); } catch { throw new ApiError('Yanıt yarım kaldı.'); }
-      }
-      const msg = (await res.json().catch(() => null))?.error?.message ?? '';
-      last = { status: res.status, msg };
-      if (res.status === 400 && thinking && /thinking/i.test(msg)) continue;
-      break;
-    }
-    // Kota, yoğunluk veya kaldırılmış modelde sıradaki ücretsiz modele geç.
-    if (![404, 429, 500, 503].includes(last.status)) break;
-    busyUntil[model] = Date.now() + 60000;
-  }
-  if (last.status === 429) throw new ApiError('Ücretsiz kullanım sınırı doldu. Biraz bekle; günlük sınırsa yarın yenilenir.');
-  if (/api key/i.test(last.msg) || [401, 403].includes(last.status)) {
-    if (await refreshKey().catch(() => false)) return gemini(ask); // yönetici anahtarı yenilemiş
-    throw new ApiError(me.owner ? 'Gemini anahtarı kabul edilmedi. Ayarlar’dan yenisini gir.' : 'Ortak anahtar artık geçmiyor. Seni davet eden kişiye haber ver.');
-  }
-  if (last.status >= 500) throw new ApiError('Google şu an yoğun. Birazdan tekrar dene.');
-  throw new ApiError(`İstek başarısız (${last.status}). ${last.msg}`);
-}
+const ai = makeAI({
+  key: () => settings.key, claude: () => settings.claude, load: store.get, save: store.set, renewKey: () => refreshKey(), toWav,
+  refused: () => (me.owner ? 'The Gemini key was not accepted. Enter a new one in Settings.' : 'The shared key no longer works. Tell the person who invited you.'),
+});
 
 const errorText = (e) => e instanceof ApiError || e instanceof cloud.CloudError ? e.message
-  : e instanceof TypeError || e.name === 'TimeoutError' ? 'Bağlantı kurulamadı. İnternetini kontrol et.' : `Bir sorun oluştu: ${e.message}`;
+  : e instanceof TypeError || e.name === 'TimeoutError' ? 'No connection. Check your internet.' : `Something went wrong: ${e.message}`;
 
 /* ---------- Ses çıkışı ---------- */
 
@@ -165,19 +124,19 @@ let rec = null;
 const chatTarget = {
   // Eller serbest: kaç ms susunca gönderilsin, hiç konuşulmazsa kaç saniyede kapansın. IELTS kartında hazırlık ve uzun cevap payı var.
   auto: () => settings.handsfree && (session?.messages.at(-1)?.card ? { pause: 3500, wait: 75 } : { pause: LEVELS[settings.me].pause, wait: 20 }),
-  alive: () => !!session,
+  alive: (r) => !!session && session === r.s,
   state: (s, note) => setState(s, note),
-  tick(time) { $('status').textContent = `Dinliyorum ${time} · ${settings.handsfree ? 'susunca gönderilir' : 'bitince dokun'}`; },
+  tick(time) { $('status').textContent = `Listening ${time} · ${settings.handsfree ? 'it sends when you stop' : 'tap when you finish'}`; },
   level: (v) => $('mic').style.setProperty('--level', v),
   ctx: () => (liveOn() && micContext()?.state === 'running' ? micContext() : null),
   // Mikrofon açıldı: canlıysa ses hemen akmaya başlar.
   async begin(r) {
     const t = newTurn(session, { role: 'user', text: '' });
     t.conn.begin();
-    r.pcm = [];
+    t.rec = r;
     r.turn = t;
     try {
-      r.tap = await tapMic(r.source, (chunk) => { r.pcm.push(chunk); if (!t.failed) t.conn.audio(chunk); });
+      r.tap = await tapMic(r.source, (chunk) => { if (!t.failed) t.conn.audio(chunk); });
     } catch { dropTurn(t); }
   },
   end(r) {
@@ -186,7 +145,7 @@ const chatTarget = {
     if (r.discard || r.seconds < MIN_SECONDS || !r.tap) return dropTurn(t); // yarım söz bağlantıda kalmasın
     waitReply(t);
     addMessage(t.user);
-    r.flushed = r.tap.finish().then(() => { if (!t.failed) t.conn.end(); });
+    r.tap.finish().then(() => { if (!t.failed) t.conn.end(); });
   },
   onAudio(part, seconds, r) {
     if (!r.turn || r.turn.failed) return sendTurn(part, seconds);
@@ -200,17 +159,22 @@ function startRecording() {
   record(chatTarget);
 }
 
+// Sıkıştırılmış ses: 2,5 dakikalık okuma WAV olarak 6 MB, böyle 0,6 MB.
+const FORMAT = ['audio/webm;codecs=opus', 'audio/ogg;codecs=opus', 'audio/mp4'].find((x) => globalThis.MediaRecorder?.isTypeSupported?.(x));
+
+// Ses hiçbir yere yazılmaz: yalnızca bellekte durur, isteği bitince atılır.
 async function record(target) {
   if (rec) return;
   hush();
-  const r = rec = { target, chunks: [], start: 0, spoke: false, discard: false };
-  target.state('recording', 'Mikrofon açılıyor…');
+  const r = rec = { target, s: session, chunks: [], start: 0, spoke: false, discard: false };
+  r.part = new Promise((done) => { r.done = done; }); // gönderilecek ses; söylenmediyse null
+  target.state('recording', 'Opening the microphone…');
   try {
     r.stream = heldMic?.active ? heldMic : await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true } });
   } catch (e) {
     if (rec !== r) return;
     rec = null;
-    target.state('idle', e.name === 'NotAllowedError' ? 'Mikrofon izni verilmedi. Tarayıcı ayarından izin ver.' : 'Mikrofon bulunamadı.');
+    target.state('idle', e.name === 'NotAllowedError' ? 'The microphone is blocked. Allow it in your browser settings.' : 'No microphone was found.');
     return;
   }
   if (rec !== r) return closeMic(r); // beklerken vazgeçildi
@@ -222,7 +186,7 @@ async function record(target) {
   r.source.connect(analyser);
   if (shared) await target.begin(r);
   if (rec !== r) return closeMic(r);
-  r.recorder = new MediaRecorder(r.stream);
+  r.recorder = new MediaRecorder(r.stream, { ...(FORMAT && { mimeType: FORMAT }), audioBitsPerSecond: /opus/.test(FORMAT) ? 32000 : 64000 });
   r.recorder.ondataavailable = (e) => e.data.size && r.chunks.push(e.data);
   r.recorder.onstop = () => finishRecording(r);
   const data = new Float32Array(analyser.fftSize);
@@ -270,6 +234,7 @@ function stopRecording(discard = false) {
   if (!r) return;
   r.discard = discard;
   r.seconds = r.start ? (Date.now() - r.start) / 1000 : 0;
+  r.ended = performance.now();
   rec = null;
   clearInterval(r.timer);
   if (r.recorder?.state === 'recording') r.recorder.stop();
@@ -280,25 +245,41 @@ function stopRecording(discard = false) {
 async function finishRecording(r) {
   closeMic(r);
   const t = r.target;
-  if (r.discard || !t.alive()) return;
-  if (r.seconds < MIN_SECONDS) return t.state('idle', 'Çok kısa oldu, tekrar dener misin?');
-  if (!r.turn || r.turn.failed) t.state('thinking'); // canlıda cevap çoktan başlamış olabilir
+  let part = null;
   try {
-    await r.flushed; // sözün son parçası da kayda girsin
-    const wav = r.pcm?.length ? base64(wavFile(joinPcm(r.pcm), 16000)) : await toWav(new Blob(r.chunks, { type: r.recorder.mimeType }));
-    if (t.alive()) t.onAudio({ inlineData: { mimeType: 'audio/wav', data: wav } }, r.seconds, r);
+    if (r.discard) return;
+    if (r.seconds < MIN_SECONDS) { if (t.alive(r)) t.state('idle', 'That was too short. Try again?'); return; }
+    if (t.alive(r) && (!r.turn || r.turn.failed)) t.state('thinking'); // canlıda cevap çoktan başlamış olabilir
+    part = await soundPart(new Blob(r.chunks, { type: r.recorder.mimeType }));
+    if (t.alive(r)) t.onAudio(part, r.seconds, r);
   } catch (e) {
-    if (t.alive()) t.state('idle', `Ses kaydı işlenemedi: ${e.message}`);
+    if (t.alive(r)) t.state('idle', `The recording could not be processed: ${e.message}`);
+  } finally {
+    r.chunks = [];
+    r.done(part);
   }
 }
 
-async function toWav(blob) {
+// Kaydı istek parçasına çevirir. Google bu tarayıcının sıkıştırılmış sesini açamadıysa WAV gider.
+async function soundPart(blob) {
+  const part = { inlineData: { mimeType: blob.type.split(';')[0].replace('audio/mp4', 'audio/m4a'), data: base64(new Uint8Array(await blob.arrayBuffer())) } };
+  return store.get('wav', false) ? toWav(part) : part;
+}
+async function toWav({ inlineData }) {
   const ctx = new AudioContext();
-  const audio = await ctx.decodeAudioData(await blob.arrayBuffer()).finally(() => ctx.close());
+  const audio = await ctx.decodeAudioData(Uint8Array.from(atob(inlineData.data), (c) => c.charCodeAt(0)).buffer).finally(() => ctx.close());
   const off = new OfflineAudioContext(1, Math.max(1, Math.ceil(audio.duration * 16000)), 16000);
   const src = off.createBufferSource();
   src.buffer = audio; src.connect(off.destination); src.start();
-  return base64(encodeWav((await off.startRendering()).getChannelData(0), 16000));
+  return { inlineData: { mimeType: 'audio/wav', data: base64(encodeWav((await off.startRendering()).getChannelData(0), 16000)) } };
+}
+// Sıkıştırılmış ses kabul edilip duyulmadıysa aynı söz bir kez de WAV olarak gider; duyulursa bu tarayıcıda artık hep öyle.
+async function listenTo(part, ask, heard) {
+  const out = await ask(part);
+  if (heard(out) || !part.inlineData || part.inlineData.mimeType === 'audio/wav') return out;
+  const again = await ask(await toWav(part));
+  if (heard(again)) store.set('wav', true);
+  return again;
 }
 
 /* ---------- Sohbet ---------- */
@@ -314,13 +295,13 @@ const history = (s) => [OPENING, ...s.messages.filter((m) => m.text).slice(-40).
 
 function setState(s, note) {
   state = s;
-  const labels = { idle: 'Konuşmak için dokun', recording: 'Dinliyorum…', thinking: 'Düşünüyor…', speaking: 'Konuşuyor · araya girmek için dokun' };
+  const labels = { idle: 'Tap to speak', recording: 'Listening…', thinking: 'Thinking…', speaking: 'Speaking · tap to jump in' };
   $('status').textContent = note ?? labels[s];
   face($('mic'), s === 'recording' ? 'stop' : 'mic').classList.toggle('live', s === 'recording');
-  $('mic').setAttribute('aria-label', s === 'recording' ? 'Bitir ve gönder' : 'Konuş');
+  $('mic').setAttribute('aria-label', ui(s === 'recording' ? 'Finish and send' : 'Speak'));
   $('mic').disabled = s === 'thinking';
   $('cancel').hidden = s !== 'recording';
-  for (const id of ['hint', 'replay', 'finish', 'typeInput']) $(id).disabled = s === 'thinking' || s === 'recording';
+  for (const id of ['hint', 'replay', 'typeInput']) $(id).disabled = s === 'thinking' || s === 'recording';
 }
 
 const recurring = () => store.get('mistakes', []).slice(0, 8).map((m) => `"${m.wrong}" → "${m.right}"`);
@@ -341,7 +322,7 @@ async function sendTurn(part, seconds = 0) {
 }
 
 async function runTurn(s, part, seconds) {
-  const ctrl = abort = new AbortController();
+  const ctrl = abort = new AbortController(), here = () => session === s; // sohbet bitirildiyse (s.over) ekrana dokunmadan yalnızca kaydı tamamlar
   const user = part && { role: 'user', text: part.text ?? '…' };
   const bot = { role: 'model', text: '' };
   let userNode, botNode, sp = null, said = 0, reply = { text: '', done: false }, heard = part?.text ?? '';
@@ -353,18 +334,19 @@ async function runTurn(s, part, seconds) {
       s.seconds += seconds;
       addSeconds(seconds);
     }
-    if (heard || !part) { s.messages.push(bot); store.set('current', s); }
+    if (heard || !part) { s.messages.push(bot); keep(s); }
+    if (!here()) return;
     if (user && !heard) userNode.remove(); else if (user) userNode = redraw(userNode, user);
     botNode = redraw(botNode, bot);
   };
   try {
-    const out = await gemini({
-      system: systemPrompt({ ...s, explain: settings.explain, level: settings.me, recurring: recurring() }),
+    const out = await ai.gemini({
+      system: systemPrompt({ ...s, level: settings.me, recurring: recurring() }),
       contents: part ? [...history(s), { role: 'user', parts: [part] }] : history(s),
       schema: TURN_SCHEMA, signal: ctrl.signal,
       models: settings.reply === 'smart' ? SMART_MODELS : FAST_MODELS,
       onText(buf) { // ilk cümle hazır olunca konuş, dökümü ve düzeltmeleri bekleme
-        if (session !== s) return;
+        if (!here()) return;
         if (!reply.done) {
           reply = partialString(buf, 'reply');
           if (reply.text) {
@@ -385,8 +367,11 @@ async function runTurn(s, part, seconds) {
         }
       },
     });
-    if (session !== s) return;
-    if (!reply.text) throw new ApiError('Boş yanıt geldi.');
+    if (!here()) {
+      if (!s.over) return;
+      bot.text = out.reply ?? '';
+      heard ||= out.transcript ?? '';
+    } else if (!reply.text) throw new ApiError('The answer was empty. Try again.');
     bot.card = out.card || '';
     if (user) {
       user.corrections = realFixes(out.corrections);
@@ -394,14 +379,15 @@ async function runTurn(s, part, seconds) {
     }
     commit();
   } catch (e) {
-    if (ctrl.signal.aborted || session !== s) return;
+    if (ctrl.signal.aborted) return;
     if (reply.done && reply.text && (heard || !part)) return commit(); // yalnızca düzeltmeler eksik kaldı
+    if (!here()) return;
     if (sp) hush();
     userNode?.remove(); botNode?.remove();
     if (state === 'recording') return; // kullanıcı çoktan yeni söze başladı
     retry = () => sendTurn(part, seconds);
     setState('idle', errorText(e));
-    const b = el('button', 'pill', 'Tekrar dene');
+    const b = el('button', 'pill', ui('Try again'));
     b.onclick = () => retry?.();
     $('hints').replaceChildren(b);
   } finally {
@@ -411,7 +397,7 @@ async function runTurn(s, part, seconds) {
 
 /* ---------- Canlı sohbet ---------- */
 
-// Tur: { s, conn, before, say, user, bot, out, pcm, part, seconds, sentAt, timer, saved, failed }
+// Tur: { s, conn, before, say, user, bot, out, pcm, rec, part, seconds, sentAt, timer, saved, failed }. pcm: botun sesi.
 // say: null sohbeti bot açar, { text } yazılı söz, undefined sesli söz.
 let live = null;      // açık bağlantı
 let now = null;       // süren ya da son canlı tur
@@ -467,7 +453,7 @@ function sayLive(s, part) {
 function waitReply(t) {
   setState('thinking');
   t.sentAt = performance.now();
-  t.timer = setTimeout(() => failLive(t, new LiveError(0, 'cevap gecikti')), REPLY_WAIT);
+  t.timer = setTimeout(() => failLive(t, new LiveError(0, 'the answer was late')), REPLY_WAIT);
 }
 
 function liveAudio(t, pcm, rate) {
@@ -487,7 +473,7 @@ function liveDone(t) {
   if (t.out) { t.out.end(); review(t); }
   else if (t.sentAt && !t.saved) { // sessiz kaldıysa uzun bekletme
     clearTimeout(t.timer);
-    t.timer = setTimeout(() => failLive(t, new LiveError(0, 'boş cevap')), 2500);
+    t.timer = setTimeout(() => failLive(t, new LiveError(0, 'empty answer')), 2500);
   }
 }
 
@@ -501,7 +487,7 @@ function failLive(t, e) {
   nodeOf.get(t.user)?.remove();
   nodeOf.get(t.bot)?.remove();
   if (session !== t.s) return;
-  if (!e.again) $('log').append(el('p', 'note', 'Canlı bağlantı kurulamadı, normal hızda sürüyor.'));
+  if (!e.again) $('log').append(el('p', 'note', 'The live connection did not work, so we go on at normal speed.'));
   if (t.part) sendTurn(t.part, t.seconds);
   else if (t.say !== undefined) sendTurn(t.say); // sesli sözün kaydı hazır olunca onAudio gönderir
 }
@@ -527,31 +513,34 @@ function review(t) {
   const { s, user } = t, part = t.part ?? t.say;
   if (!user || !part || t.reviewed) return;
   t.reviewed = true;
+  const ask = (p) => ai.gemini({
+    system: checkPrompt({ mode: s.mode, level: settings.me }), schema: CHECK_SCHEMA, models: FAST_MODELS,
+    contents: [{ role: 'user', parts: [{ text: `Partner: ${t.before}\nThe user's answer:` }, p] }],
+  });
   const job = (async () => {
     try {
-      const out = await gemini({
-        system: checkPrompt({ mode: s.mode, explain: settings.explain, level: settings.me }), schema: CHECK_SCHEMA, models: FAST_MODELS,
-        contents: [{ role: 'user', parts: [{ text: `Partner: ${t.before}\nThe user's answer:` }, part] }],
-      });
+      const out = await listenTo(part, ask, (x) => x.transcript || !user.text);
       reviews.delete(user);
       if (t.part && out.transcript) user.text = out.transcript; // hataları olduğu gibi yazan döküm
       user.corrections = realFixes(out.corrections);
       user.better = out.better || '';
+      t.part = t.rec = null; // ses artık gerekmez
     } catch {
-      reviews.set(user, () => { t.reviewed = false; review(t); });
+      if (session === s) reviews.set(user, () => { t.reviewed = false; review(t); });
+      else reviews.delete(user); // sohbet kapandı, ses bellekte kalmasın
     }
     paint(user);
     keep(s);
   })();
   reviews.set(user, job);
   paint(user);
+  return job;
 }
-const reviewsDone = () => Promise.race([Promise.allSettled([...reviews.values()].filter((x) => x instanceof Promise)), new Promise((r) => { setTimeout(r, 6000); })]);
 
 function pair(c) {
   const d = el('div', 'pair');
   d.append(el('span', 'wrong', c.wrong), ' → ', el('span', 'right', c.right));
-  if (c.type === 'pronunciation') d.append(' ', el('span', 'tag', 'telaffuz'));
+  if (c.type === 'pronunciation') d.append(' ', el('span', 'tag', 'pronunciation'));
   if (c.why) d.append(el('p', 'muted', c.why));
   return d;
 }
@@ -564,19 +553,19 @@ function messageNode(m) {
   w.append(b);
   if (m.card) { const c = el('div', 'card cue', m.card); c.lang = 'en'; w.append(c); }
   const n = m.corrections?.length ?? 0, job = reviews.get(m);
-  if (job instanceof Promise) w.append(el('p', 'fix muted', 'Düzeltmelere bakılıyor…'));
+  if (job instanceof Promise) w.append(el('p', 'fix muted', 'Checking your English…'));
   else if (job) {
-    const again = el('button', 'link', 'Düzeltme gelmedi, tekrar dene');
+    const again = el('button', 'link', 'The corrections did not arrive. Try again');
     again.onclick = job;
     w.append(again);
   } else if (n || m.better) {
     const d = el('details', 'fix');
     d.open = settings.showText;
-    d.append(face(el('summary'), 'pen', n ? `${n} düzeltme` : 'Daha doğal hâli'));
+    d.append(face(el('summary'), 'pen', n ? `${n} correction${n > 1 ? 's' : ''}` : 'A more natural way'));
     m.corrections?.forEach((c) => d.append(pair(c)));
-    if (m.better) { const p = el('div', 'pair'); p.append(el('span', 'tag', 'daha doğal'), ' ', el('span', 'right', m.better)); d.append(p); }
+    if (m.better) { const p = el('div', 'pair'); p.append(el('span', 'tag', 'more natural'), ' ', el('span', 'right', m.better)); d.append(p); }
     w.append(d);
-  } else if (m.corrections) w.append(face(el('div', 'fix ok'), 'check', 'Hata yok'));
+  } else if (m.corrections) w.append(face(el('div', 'fix ok'), 'check', 'No mistakes'));
   return w;
 }
 const nodeOf = new WeakMap(); // ileti → ekrandaki hâli
@@ -603,13 +592,21 @@ function paint(m) {
 }
 function renderLog() { $('log').replaceChildren(); session?.messages.forEach(addMessage); }
 
+let heading = ''; // başlığın İngilizcesi; menü dili değişince yeniden yazılır
+function paintTitle() {
+  const title = ui(heading);
+  $('title').textContent = title;
+  document.title = title ? `${title} · Spokenova` : 'Spokenova';
+}
 function show(view, title = '') {
   for (const v of ['home', 'chat', 'library', 'lesson', 'report']) $(v).hidden = v !== view;
   document.body.dataset.view = view;
   $('back').hidden = $('title').hidden = view === 'home';
   $('toggleText').hidden = view !== 'chat';
-  $('title').textContent = title;
-  document.title = title ? `${title} · Spokenova` : 'Spokenova';
+  heading = title;
+  paintTitle();
+  hideTip();
+  if (view === 'chat' || view === 'report') $('toast').replaceChildren(); // sohbette araya girmesin, raporu örtmesin
 }
 
 let opening = 0; // en son açılmak istenen ders; geri çıkılırsa yükleneni yok say
@@ -620,17 +617,25 @@ function stopAll() {
   hush();
   if (now) dropTurn(now);
   endLive();
-  session = null;
+  session = turn = retry = clip = null; // sesler de bellekten çıkar
+  reviews.clear();
+  state = 'idle';
 }
 function endLive() {
   dropLive();
   restAudio();
   releaseMic();
 }
-function leave() { stopAll(); lesson = null; renderHome(); }
+// Ders kapanınca sayfası da boşalır; yeniden denenmeyi bekleyen ses bellekte kalmasın.
+function closeLesson() {
+  stopAll();
+  lesson = null;
+  $('lesson').replaceChildren();
+}
+function leave() { closeLesson(); renderHome(); }
 // Dersin sohbeti veya özeti → ders → kitaplık → ana sayfa.
 function goBack() {
-  if (!$('lesson').hidden) { stopAll(); lesson = null; renderLibrary(); }
+  if (!$('lesson').hidden) { closeLesson(); renderLibrary(); }
   else if (lesson) { const at = session?.section ?? lesson.last; stopAll(); renderLesson(at); }
   else leave();
 }
@@ -659,21 +664,18 @@ function openChat() {
 async function hint() {
   hush();
   const s = session;
-  setState('thinking', 'Fikir arıyorum…');
+  setState('thinking', 'Looking for ideas…');
   await turn;
   if (session !== s) return;
   const ctrl = abort = new AbortController();
   try {
-    const out = await gemini({
+    const out = await ai.gemini({
       system: hintPrompt(settings.me), models: FAST_MODELS, schema: HINT_SCHEMA, signal: ctrl.signal,
       contents: [{ role: 'user', parts: [{ text: transcriptText(s) }] }],
     });
     if (session !== s) return;
-    $('hints').replaceChildren(...out.hints.map((h) => {
-      const c = el('div', 'card'); const en = el('div', '', h.en); en.lang = 'en';
-      c.append(en, el('div', 'muted', h.tr)); return c;
-    }));
-    setState('idle', 'Birini seç, kendi cümlelerinle devam et');
+    $('hints').replaceChildren(...out.hints.map((h) => { const c = el('div', 'card', h); c.lang = 'en'; return c; }));
+    setState('idle', 'Pick one and go on in your own words');
   } catch (e) {
     if (!ctrl.signal.aborted && session === s) setState('idle', errorText(e));
   }
@@ -681,36 +683,125 @@ async function hint() {
 
 const transcriptText = (s) => s.messages.filter((m) => m.text).map((m) => `${m.role === 'user' ? 'USER' : 'PARTNER'}: ${m.text}`).join('\n');
 
-/* ---------- Özet ---------- */
+/* ---------- Raporlar ---------- */
 
-async function finish() {
-  hush();
-  const s = session;
-  setState('thinking', 'Özet hazırlanıyor…');
-  await turn;
-  await reviewsDone();
-  if (session !== s) return;
-  if (!s.messages.some((m) => m.role === 'user')) { store.del('current'); return leave(); }
-  const ctrl = abort = new AbortController();
+// Bekleyen rapor, konuşmanın yazısıyla bu cihazda durur; uygulama kapansa da sonraki açılışta tamamlanır.
+// Hazır olanlar hesapla eşitlenir, yapıştırılan metinle açılan derslerinkiler hariç.
+const waiting = () => store.get('waiting', []), reports = () => store.get('reports', []);
+const saveJob = (job) => store.set('waiting', [...waiting().filter((x) => x.id !== job.id), job].slice(-10));
+const working = new Set(); // şu an hazırlananlar
+
+// Kullanıcı hiç beklemeden çıkar; yoldaki son söz, düzeltmeler ve rapor arkada tamamlanır.
+function finish() {
+  const s = session, l = lesson, last = turn;
+  hush(); // çalan canlı cevap buraya kadar kayda geçer
+  const t = now?.s === s && !now.saved && !now.failed ? now : null; // canlıda henüz cevaplanmamış söz
+  const r = rec ?? t?.rec, said = r?.spoke ? r : null, typed = t?.say;
+  if (rec) stopRecording(!said);
+  const checks = s.messages.map((m) => reviews.get(m)), before = s.messages.findLast((m) => m.role === 'model')?.text ?? '';
+  s.over = true;
+  abort = null; // süren cevap kesilmesin
+  stopAll();
+  store.del('current');
+
+  const job = { id: `s-${Date.now()}`, at: Date.now(), mode: s.mode, topic: s.topic, section: s.section, lessonId: s.lessonId, own: s.own, level: settings.me };
+  const save = () => {
+    const mine = s.messages.filter((m) => m.role === 'user' && m.text);
+    if (mine.length) saveJob(Object.assign(job, { count: mine.length, seconds: Math.round(s.seconds), text: transcriptText(s) }));
+    return mine.length > 0;
+  };
+  const tick = () => {
+    if (l && s.section) { l.last = s.section; setDone(l, s.section, true); }
+    toast('Your report is being prepared. You can go on, we will tell you when it is ready.');
+  };
+  const known = save();
+  working.add(job.id);
+  tried.add(job.id);
+  if (known) tick();
+  if (l) renderLesson(s.section); else renderHome();
+
+  (async () => {
+    await last;
+    const part = said ? await said.part : typed;
+    if (part) {
+      const user = { role: 'user', text: t?.user?.text ?? '' };
+      s.messages.push(user);
+      if (said) { s.seconds += said.seconds; addSeconds(said.seconds); }
+      checks.push(review({ s, user, before, [said ? 'part' : 'say']: part }));
+    }
+    await Promise.race([Promise.allSettled(checks), new Promise((done) => { setTimeout(done, 25000); })]);
+    if (!save()) return working.delete(job.id);
+    if (!known) tick();
+    makeReport(job);
+  })();
+}
+
+async function makeReport(job) {
+  working.add(job.id);
+  paintReports();
   try {
-    const r = await gemini({
-      system: reportPrompt({ mode: s.mode, explain: settings.explain, level: settings.me }), schema: REPORT_SCHEMA, signal: ctrl.signal,
-      contents: [{ role: 'user', parts: [{ text: transcriptText(s) }] }],
+    const { out, by } = await ai.write({
+      system: reportPrompt({ mode: job.mode, level: job.level }), schema: REPORT_SCHEMA, models: SMART_MODELS, patient: true,
+      contents: [{ role: 'user', parts: [{ text: job.text }] }],
     });
-    if (session !== s) return;
-    const old = store.get('mistakes', []);
-    const seen = new Set(r.mistakes.map((m) => m.right.toLowerCase()));
-    store.set('mistakes', [...r.mistakes.map((m) => ({ ...m, at: Date.now() })), ...old.filter((m) => !seen.has(m.right.toLowerCase()))].slice(0, 50));
-    store.del('current');
-    endLive();
-    session = null;
-    renderReport(r, s);
+    const { text, problem, ...about } = job;
+    store.set('reports', [{ ...about, ...out, by }, ...reports().filter((x) => x.id !== job.id)].slice(0, 20));
+    store.set('waiting', waiting().filter((x) => x.id !== job.id));
+    const seen = new Set(out.mistakes.map((m) => m.right.toLowerCase()));
+    store.set('mistakes', [...out.mistakes.map((m) => ({ ...m, at: Date.now() })), ...store.get('mistakes', []).filter((m) => !seen.has(m.right.toLowerCase()))].slice(0, 50));
+    if (!session) toast('Your report is ready.', ui('See the report'), () => openReport(job.id));
   } catch (e) {
-    if (!ctrl.signal.aborted && session === s) setState('idle', errorText(e));
+    saveJob({ ...job, problem: errorText(e) });
+  } finally {
+    working.delete(job.id);
+    if (!$('home').hidden) renderHome(); else paintReports();
+  }
+}
+// Yarım kalanlar her açılışta bir kez kendiliğinden denenir; sonrası "Try again" iledir.
+const tried = new Set();
+function resumeReports() {
+  if (settings.key) for (const x of waiting()) if (!working.has(x.id) && !tried.has(x.id)) { tried.add(x.id); makeReport(x); }
+}
+
+// Raporun ana sayfadaki satırı ya da (inLesson) ders bölümündeki hâli.
+function reportNode(x, inLesson) {
+  const ready = 'summary' in x, busy = working.has(x.id);
+  const n = el(ready && !inLesson ? 'button' : 'div', 'rep'), info = el('span'), name = el('strong', '', x.topic);
+  name.lang = 'en';
+  if (!inLesson) info.append(name);
+  info.append(el('small', '', ready ? [new Date(x.at).toLocaleDateString('en-US', { day: 'numeric', month: 'short' }), x.seconds && `${Math.max(1, Math.round(x.seconds / 60))} min`, `${x.count} answer${x.count > 1 ? 's' : ''}`].filter(Boolean).join(' · ')
+    : busy ? 'Your report is being prepared…' : `The report could not be prepared. ${x.problem ?? ''}`));
+  const button = (label, go) => { const b = el('button', 'pill', ui(label)); b.onclick = go; return b; };
+  if (ready && inLesson) n.append(button('See the report', () => openReport(x.id)));
+  n.append(info);
+  if (ready && !inLesson) n.onclick = () => openReport(x.id);
+  if (!ready && !busy) n.append(button('Try again', () => makeReport(x)));
+  return n;
+}
+let everyReport = false;
+function paintReports() {
+  const list = [...[...waiting()].reverse(), ...reports()];
+  if (!$('home').hidden) {
+    $('reports').hidden = !list.length;
+    $('reportList').replaceChildren(...list.slice(0, everyReport ? list.length : 4).map((x) => reportNode(x)));
+    if (!everyReport && list.length > 4) {
+      const b = el('button', 'link', `${ui('Show all')} (${list.length})`);
+      b.onclick = () => { everyReport = true; paintReports(); };
+      $('reportList').append(b);
+    }
+  }
+  if (lesson && !$('lesson').hidden) for (const box of $('lesson').querySelectorAll('[data-report]')) {
+    const x = list.find((y) => y.lessonId === lesson.id && y.section === box.dataset.report);
+    box.replaceChildren(...(x ? [reportNode(x, true)] : []));
   }
 }
 
-function renderReport(r, s) {
+function openReport(id) {
+  const x = reports().find((y) => y.id === id);
+  if (!x) return;
+  stopRecording(true);
+  hush();
+  if (lesson && lesson.id === x.lessonId) lesson.last = x.section;
   const root = $('report');
   root.replaceChildren();
   const section = (title, nodes) => {
@@ -719,19 +810,38 @@ function renderReport(r, s) {
     c.append(el('h2', '', title), ...nodes);
     root.append(c);
   };
-  const min = Math.max(1, Math.round(s.seconds / 60));
-  root.append(el('p', 'meta', `${s.seconds ? `Yaklaşık ${min} dk konuştun · ` : ''}${s.messages.filter((m) => m.role === 'user').length} cevap`), el('p', 'lead', r.summary));
-  if (r.band) section('Tahmini IELTS bandı', [el('p', '', r.band)]);
-  section('İyi yaptıkların', r.strengths.map((t) => face(el('p', 'point ok'), 'check', t)));
-  section('Üzerinde çalış', r.focus.map((t) => face(el('p', 'point'), 'target', t)));
-  section('Düzeltmeler', r.mistakes.map(pair));
-  section('İşine yarayacak kalıplar', r.phrases.map((p) => { const d = el('div', 'pair'); d.append(el('b', '', p.en), el('p', 'muted', p.tr)); return d; }));
-  if (s.section && lesson) { lesson.last = s.section; setDone(lesson, s.section, true); }
-  const b = el('button', 'primary', lesson ? 'Derse dön' : 'Yeni sohbet');
-  b.onclick = goBack;
-  root.append(b);
-  show('report', 'Konuşma özeti');
+  root.append(el('p', 'eyebrow', x.topic), el('p', 'meta', [new Date(x.at).toLocaleDateString('en-US', { day: 'numeric', month: 'long', year: 'numeric' }), x.seconds && `about ${Math.max(1, Math.round(x.seconds / 60))} min of speaking`,
+    `${x.count} answer${x.count > 1 ? 's' : ''}`, `written by ${x.by}`].filter(Boolean).join(' · ')), el('p', 'lead', x.summary));
+  if (x.band) section('Estimated IELTS band', [el('p', '', x.band)]);
+  section('What you did well', x.strengths.map((y) => face(el('p', 'point ok'), 'check', y)));
+  section('Work on this', x.focus.map((y) => face(el('p', 'point'), 'target', y)));
+  section('Corrections', x.mistakes.map(pair));
+  section('Useful phrases', x.phrases.map((p) => { const d = el('div', 'pair'); d.append(el('b', '', p.phrase), el('p', 'muted', p.meaning)); return d; }));
+  const tools = el('div', 'tools'), back = el('button', 'primary', ui(lesson ? 'Back to the lesson' : 'New conversation')), del = el('button', 'link', ui('Delete this report'));
+  back.onclick = goBack;
+  del.onclick = () => {
+    if (!confirm('Delete this report? This cannot be undone.')) return;
+    store.set('deleted', { ...store.get('deleted', {}), [id]: Date.now() });
+    store.set('reports', reports().filter((y) => y.id !== id));
+    goBack();
+  };
+  tools.append(back, del);
+  root.append(tools);
+  show('report', 'Conversation report');
   root.scrollTop = 0;
+}
+
+let toastTimer = 0;
+function toast(text, label, go) {
+  const n = $('toast');
+  n.replaceChildren(el('span', '', text));
+  if (label) {
+    const b = el('button', 'link', label);
+    b.onclick = () => { n.replaceChildren(); go(); };
+    n.append(b);
+  }
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => n.replaceChildren(), label ? 15000 : 7000);
 }
 
 /* ---------- Okuma dersi ---------- */
@@ -739,24 +849,24 @@ function renderReport(r, s) {
 const myLessons = () => store.get('lessons', []);
 const saveLesson = (l) => { l.at = Date.now(); store.set('lessons', upsertLesson(myLessons(), slim(l))); };
 
-// Eski kayıtlar: tek ders kitaplığa taşınır, hazır derslerin cihazdaki metni ve eski çizimler atılır.
+// Eski kayıtlar: tek ders kitaplığa taşınır, hazır derslerin cihazdaki metni ve eski çizimler atılır, seçili kategori kimliğiyle durur.
 {
   const old = store.get('lesson', null);
   if (old) {
-    store.set('lessons', upsertLesson(myLessons(), { id: `g-${Date.now()}`, topic: 'Okuma', at: Date.now(), ...old }));
+    store.set('lessons', upsertLesson(myLessons(), { id: `g-${Date.now()}`, topic: 'Reading', at: Date.now(), ...old }));
     store.del('lesson');
   }
   if (myLessons().some((l) => l.svg || (isReady(l.id) && l.article))) store.set('lessons', myLessons().map(({ svg, ...l }) => slim(l)));
-  if (settings.cat && !CATEGORIES.includes(settings.cat)) settings.cat = '';
+  if (!CATS[settings.cat]) settings.cat = catOf({ topic: settings.cat });
 }
 
 let ready = null, readyJob = null, pics = {}; // hazır derslerin listesi ve görsel açıklamaları
 const readyLessons = () => (readyJob ??= (async () => {
   const res = await fetch('lessons/index.json');
-  if (!res.ok) throw new Error('hazır dersler yüklenemedi');
+  if (!res.ok) throw new Error(`lessons ${res.status}`);
   const data = await res.json();
   pics = data.pics;
-  return ready = data.lessons.map((r) => ({ ...r, topic: CATS[r.cat], reads: {}, done: {} }));
+  return ready = data.lessons.map((r) => ({ ...r, reads: {}, done: {} }));
 })().catch((e) => { readyJob = null; throw e; }));
 
 const meta = (id) => ready?.find((r) => r.id === id);
@@ -769,15 +879,16 @@ async function fullLesson(l) {
   if (!isReady(l.id)) return l;
   await readyLessons();
   const m = meta(l.id);
-  if (!m) throw new Error('ders bu sürümde yok');
-  texts[m.cat] ??= fetch(`lessons/${m.cat}.json`).then((r) => { if (!r.ok) throw new Error('ders yüklenemedi'); return r.json(); })
+  if (!m) throw new Error('not in this version');
+  texts[m.cat] ??= fetch(`lessons/${m.cat}.json`).then((r) => { if (!r.ok) throw new Error(`lessons ${r.status}`); return r.json(); })
     .catch((e) => { delete texts[m.cat]; throw e; });
   const t = structuredClone((await texts[m.cat])[l.id]);
-  return { ...withMeta(l), ...t, vocabulary: t.vocabulary.map(([word, pos, ipa, definition, tr, example]) => ({ word, pos, ipa, definition, tr, example })) };
+  return { ...withMeta(l), ...t, vocabulary: t.vocabulary.map(([word, pos, ipa, definition, , example]) => ({ word, pos, ipa, definition, example })) };
 }
 
 const CAT_ICON = { ai: 'chip', cyber: 'lock', space: 'orbit', science: 'flask', work: 'briefcase', protocol: 'globe', history: 'column', mind: 'spiral', green: 'leaf' };
-const iconOf = (l) => (l.own ? 'doc' : CAT_ICON[Object.keys(CATS).find((k) => CATS[k] === l.topic)] ?? 'book');
+const iconOf = (l) => (l.own ? 'doc' : CAT_ICON[catOf(l)] ?? 'book');
+const catName = (l) => ui(CATS[catOf(l)] ?? 'Reading');
 
 function picture(l, large) {
   if (!l.pic) { const c = el('span', 'cover'); c.append(icon(iconOf(l))); return c; } // üretilen derslerin kapağı
@@ -797,8 +908,8 @@ async function openLesson(l) {
   stopAll();
   const my = opening, root = $('lesson');
   lesson = null;
-  root.replaceChildren(el('p', 'muted wait', 'Ders açılıyor…'));
-  show('lesson', 'Okuma');
+  root.replaceChildren(el('p', 'muted wait', 'Opening the lesson…'));
+  show('lesson', 'Reading');
   try {
     const full = await fullLesson(l);
     if (my !== opening) return;
@@ -806,9 +917,9 @@ async function openLesson(l) {
     renderLesson();
   } catch {
     if (my !== opening) return;
-    const b = el('button', 'primary', 'Tekrar dene');
+    const b = el('button', 'primary', ui('Try again'));
     b.onclick = () => openLesson(l);
-    root.replaceChildren(el('p', 'wait', 'Ders açılamadı. İnternetini kontrol et.'), b);
+    root.replaceChildren(el('p', 'wait', 'The lesson could not be opened. Check your internet.'), b);
   }
 }
 
@@ -817,17 +928,17 @@ function lessonCard(l, cls = '') {
   ph.append(picture(l, cls === 'big'));
   ph.classList.toggle('close', !!l.close);
   if (n) { const p = el('span', 'progress'); p.style.setProperty('--n', n); ph.append(p); }
-  const name = el('strong', '', l.title), state = isComplete(l) ? 'Tamamlandı' : n ? `${n}/5 bölüm` : l.words ? `${l.words} kelime` : '';
+  const name = el('strong', '', l.title), state = isComplete(l) ? 'Completed' : n ? `${n}/5 parts` : l.words ? `${l.words} words` : '';
   name.lang = 'en';
-  info.append(el('span', 'eyebrow', l.topic), name, el('span', 'meta', [levelText(l), state].filter(Boolean).join(' · ')));
+  info.append(el('span', 'eyebrow', catName(l)), name, el('span', 'meta', [levelText(l), state].filter(Boolean).join(' · ')));
   b.append(ph, info);
   b.onclick = () => openLesson(l);
   w.append(b);
   if (!isReady(l.id)) {
     const d = face(el('button', 'del'), 'trash');
-    d.setAttribute('aria-label', `Sil: ${l.title}`);
+    d.setAttribute('aria-label', `Delete: ${l.title}`);
     d.onclick = () => {
-      if (!confirm(`“${l.title}” dersi silinsin mi? Geri alınamaz.`)) return;
+      if (!confirm(`Delete the lesson “${l.title}”? This cannot be undone.`)) return;
       store.set('deleted', { ...store.get('deleted', {}), [l.id]: Date.now() });
       store.set('lessons', myLessons().filter((x) => x.id !== l.id));
       renderLibrary();
@@ -840,28 +951,29 @@ function lessonCard(l, cls = '') {
 const PAGE = 24;
 let shown = PAGE;
 function choices(box, name, items, value, pick) {
-  box.append(...items.map(([v, text, small]) => {
-    const l = el('label'), i = el('input'), t = el('span', '', text);
-    i.type = 'radio'; i.name = name; i.value = v; i.checked = String(v) === String(value);
+  box.replaceChildren(...items.map(([v, text]) => {
+    const l = el('label'), i = el('input');
+    i.type = 'radio'; i.name = name; i.value = v; i.checked = v === value;
     i.onchange = () => { pick(v); shown = PAGE; store.set('settings', settings); renderLibrary(); };
-    if (small) t.append(el('small', '', small));
-    l.append(i, t);
+    l.append(i, el('span', '', text));
     return l;
   }));
 }
-choices($('fCat'), 'cat', [['', 'Hepsi'], ...CATEGORIES.map((c) => [c, c])], settings.cat, (v) => { settings.cat = v; });
-choices($('fLevel'), 'level', [['', 'Hepsi'], ...Object.entries(LEVELS).map(([id, { name }]) => [id, name])], settings.level, (v) => { settings.level = v; });
+function paintFilters() {
+  choices($('fCat'), 'cat', [['', ui('All')], ...Object.entries(CATS).map(([id, name]) => [id, ui(name)])], settings.cat, (v) => { settings.cat = v; });
+  choices($('fLevel'), 'level', [['', ui('All')], ...Object.entries(LEVELS).map(([id, { name }]) => [id, name])], settings.level, (v) => { settings.level = v; });
+}
 const makeLevel = () => settings.level || settings.me;
-$('makeLesson').onclick = () => { if (!needKey()) newLesson(settings.cat); };
+$('makeLesson').onclick = () => { if (!needKey()) newLesson({ cat: settings.cat }); };
 
 async function renderLibrary() {
-  show('library', 'Okuma');
-  $('makeInfo').textContent = `Yapay zekâya yeni ders yazdır: ${settings.cat || 'sürpriz konu'}, ${LEVELS[makeLevel()].name} seviyesi.`;
+  show('library', 'Reading');
+  $('makeInfo').textContent = `The AI writes a new ${LEVELS[makeLevel()].name} lesson for you about ${settings.cat ? CATS[settings.cat].toLowerCase() : 'a surprise topic'}.`;
   let all = [], problem = '';
-  try { all = await readyLessons(); } catch { problem = 'Hazır dersler yüklenemedi. İnternetini kontrol et.'; }
+  try { all = await readyLessons(); } catch { problem = 'The lessons could not be loaded. Check your internet.'; }
   if ($('library').hidden) return;
   // Düzeyi bilinmeyen dersler (kendi metinlerin, ilk sürümden kalanlar) her seviyede görünür.
-  const fits = (l) => (!settings.cat || l.topic === settings.cat) && (!settings.level || ['', settings.level].includes(levelOf(l.level)));
+  const fits = (l) => (!settings.cat || catOf(l) === settings.cat) && (!settings.level || ['', settings.level].includes(levelOf(l.level)));
   const saved = myLessons(), have = new Set(saved.map((l) => l.id));
   const mine = saved.map(withMeta).filter(fits), fresh = all.filter((l) => !have.has(l.id) && fits(l));
   const root = $('shelves');
@@ -876,56 +988,55 @@ async function renderLibrary() {
     root.append(d);
   };
   if (problem) root.append(el('p', 'muted', problem));
-  shelf('Devam edenler', mine.filter((l) => !isComplete(l)));
-  shelf(`Yeni dersler (${fresh.length})`, fresh.slice(0, shown));
+  shelf(ui('In progress'), mine.filter((l) => !isComplete(l)));
+  shelf(`${ui('New lessons')} (${fresh.length})`, fresh.slice(0, shown));
   if (fresh.length > shown) {
-    const more = el('button', 'pill more', 'Daha fazla göster');
+    const more = el('button', 'pill more', ui('Show more'));
     more.onclick = () => { shown += PAGE; renderLibrary(); };
     root.append(more);
   }
-  if (!fresh.length && !problem) root.append(el('p', 'muted', 'Bu seçimde okunmamış hazır ders kalmadı. Başka bir kategori veya seviye seçebilir ya da yeni bir ders yazdırabilirsin.'));
+  if (!fresh.length && !problem) root.append(el('p', 'muted', 'There are no new lessons left here. Choose another category or level, or have a new lesson written.'));
   const finished = mine.filter(isComplete);
-  shelf(`Tamamladıklarım (${finished.length})`, finished, true);
+  shelf(`${ui('Completed')} (${finished.length})`, finished, true);
 }
 
-async function newLesson(topic, ownText, level = makeLevel()) {
+// cat: kategori kimliği ('' ise rastgele), about: kişinin yazdığı konu, text: yapıştırdığı metin.
+async function newLesson({ cat = '', about = '', text = '', level = makeLevel() }) {
   $('topicDialog').close();
   stopAll();
   const root = $('lesson'), ctrl = abort = new AbortController();
   lesson = null;
-  root.replaceChildren(el('p', 'muted wait', 'Yeni ders yazılıyor, birkaç saniye sürebilir…'));
-  show('lesson', 'Okuma');
+  root.replaceChildren(el('p', 'muted wait', 'Writing your lesson. This can take up to a minute…'));
+  show('lesson', 'Reading');
   try {
+    const ids = Object.keys(CATS), pick = about || text ? '' : cat || ids[Math.floor(Math.random() * ids.length)];
     // Aynı konu tekrar gelmesin: bu kategorideki hazır başlıklar ve daha önce üretilenler.
-    const about = topic || CATEGORIES[Math.floor(Math.random() * CATEGORIES.length)];
-    const known = (await readyLessons().catch(() => [])).filter((l) => l.topic === about);
+    const known = pick ? (await readyLessons().catch(() => [])).filter((l) => l.cat === pick) : [];
     const recent = [...new Set([...store.get('titles', []).map((x) => x.t), ...known.map((l) => l.title)])];
-    const ask = ownText ? `<text>\n${ownText}\n</text>`
-      : `Topic: ${about}. Choose a different subject from all of these: ${recent.join('; ')}`;
-    const out = await gemini({
-      system: lessonPrompt(!!ownText, level), schema: LESSON_SCHEMA, models: LESSON_MODELS, signal: ctrl.signal,
-      contents: [{ role: 'user', parts: [{ text: ask }] }],
+    const { out } = await ai.write({
+      system: lessonPrompt(!!text, level), schema: LESSON_SCHEMA, models: GOOD_MODELS, effort: 'low', patient: true, signal: ctrl.signal,
+      contents: [{ role: 'user', parts: [{ text: text ? `<text>\n${text}\n</text>` : `Topic: ${about || CATS[pick]}. Choose a different subject from all of these: ${recent.join('; ')}` }] }],
     });
     if (ctrl.signal.aborted) return;
-    if (ownText) out.article = splitParagraphs(ownText);
-    if (!out.article?.length) throw new ApiError('Metin boş geldi.');
-    store.set('titles', [{ t: out.title, at: Date.now() }, ...store.get('titles', []).filter((x) => x.t !== out.title)].slice(0, 80));
+    if (text) out.article = splitParagraphs(text);
+    if (!out.article?.length) throw new ApiError('The text came back empty. Try again.');
+    if (!text) store.set('titles', [{ t: out.title, at: Date.now() }, ...store.get('titles', []).filter((x) => x.t !== out.title)].slice(0, 80)); // yapıştırılan metnin başlığı hesaba gitmez
     const { category, ...rest } = out;
-    lesson = { ...rest, id: `g-${Date.now()}`, topic: CATEGORIES.includes(about) ? about : category, level: ownText ? undefined : level, own: !!ownText, reads: {}, done: {} };
+    lesson = { ...rest, id: `g-${Date.now()}`, cat: pick || catOf({ topic: category }), level: text ? undefined : level, own: !!text, reads: {}, done: {} };
     saveLesson(lesson);
     renderLesson();
   } catch (e) {
     if (ctrl.signal.aborted) return;
-    const b = el('button', 'primary', 'Tekrar dene');
-    b.onclick = () => newLesson(topic, ownText, level);
+    const b = el('button', 'primary', ui('Try again'));
+    b.onclick = () => newLesson({ cat, about, text, level });
     root.replaceChildren(el('p', 'wait', errorText(e)), b);
   }
 }
 
 let playing = null; // o an okunan metnin düğmesi
-function listenButton(text, label = 'Dinle', cls = 'pill') {
+function listenButton(text, label = ui('Listen'), cls = 'pill') {
   const b = face(el('button', cls), 'sound', label);
-  if (!label) b.setAttribute('aria-label', `Dinle: ${text}`);
+  if (!label) b.setAttribute('aria-label', `Listen: ${text}`);
   b.onclick = async () => {
     if (rec) return;
     if (playing === b) return hush();
@@ -938,76 +1049,132 @@ function listenButton(text, label = 'Dinle', cls = 'pill') {
   return b;
 }
 
-const CLARITY = { clear: 'Net ve anlaşılır', mostly_clear: 'Genelde anlaşılır', needs_practice: 'Biraz daha çalış' };
+/* Kelimenin anlamı: altı çizili kelimenin üstüne gelince, dokununca ya da klavyeyle seçilince tek cümleyle görünür. */
+let tipOn = null;
+function hideTip() { tipOn = null; $('tip').hidden = true; }
+function placeTip() {
+  const a = tipOn.getClientRects()[0], n = $('tip'), w = n.offsetWidth, h = n.offsetHeight; // satır sonunda bölünen ifadede ilk parça
+  if (!a || a.bottom < 0 || a.top > innerHeight) return hideTip();
+  n.style.left = `${Math.max(10, Math.min(a.left + a.width / 2 - w / 2, document.documentElement.clientWidth - w - 10))}px`;
+  n.style.top = `${a.top - h - 8 > 10 ? a.top - h - 8 : a.bottom + 8}px`;
+}
+function withTip(node, entry) {
+  const [word, text] = meaning(entry), show = () => {
+    tipOn = node;
+    $('tip').replaceChildren(el('b', '', word), ` ${text}`);
+    $('tip').hidden = false;
+    placeTip();
+  };
+  node.tabIndex = 0;
+  node.setAttribute('aria-describedby', 'tip');
+  node.onmouseenter = node.onfocus = node.onclick = show;
+  node.onmouseleave = node.onblur = () => { if (tipOn === node) hideTip(); };
+  return node;
+}
+document.addEventListener('scroll', () => { if (tipOn) placeTip(); }, { capture: true, passive: true });
+document.addEventListener('pointerdown', (e) => { if (tipOn && !tipOn.contains(e.target)) hideTip(); });
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') hideTip(); });
+
+const CLARITY = { clear: 'Clear and easy to understand', mostly_clear: 'Mostly easy to understand', needs_practice: 'Needs a little more practice' };
 
 function resultNode(r) {
   const d = el('div', 'result');
-  d.append(el('p', `clarity ${r.level}`, CLARITY[r.level] ?? ''), el('p', 'muted', r.comment));
+  d.append(el('p', `clarity ${r.level}`, CLARITY[r.level] ?? ''));
   for (const w of r.words) {
     const row = el('div', 'pair');
     row.append(el('span', 'right', w.word), ` ${w.ipa} `, listenButton(w.word, '', 'say'));
-    if (w.said) row.append(el('span', 'muted', `senden duyulan: ${w.said}`));
+    if (w.said) row.append(el('span', 'muted', `it sounded like: ${w.said}`));
     row.append(el('p', 'muted', w.tip));
     d.append(row);
   }
-  if (r.skipped.length) d.append(el('p', 'muted', `Atlanan veya değişen: ${r.skipped.join(', ')}`));
+  if (r.skipped?.length) d.append(el('p', 'muted', `Skipped or changed: ${r.skipped.join(', ')}`));
+  if (r.comment) d.append(el('p', 'muted', r.comment));
   return d;
 }
 
+// Okuma sonucu, ders bu arada kapanmış ya da yeniden açılmış olsa da kendi dersine yazılır.
+function saveRead(l, key, r) {
+  const saved = myLessons().find((x) => x.id === l.id);
+  if (!saved && !isReady(l.id)) return; // silinmiş
+  const to = lesson?.id === l.id ? lesson : { ...l, ...saved };
+  to.reads[key] = r;
+  if (key === 'all' && !to.done.article) setDone(to, 'article', true); else saveLesson(to);
+}
+const checks = new WeakMap(); // açık ders → { parça: 'busy' ya da { problem, again } }: ders yeniden çizilince kontrolün durumu kaybolmasın
+
 // Dinle + Oku düğmeleri ve telaffuz sonucu. onResult metindeki işaretleri ve tikleri günceller.
-function readTools(key, text, { label = 'Oku', listen = 'Dinle', max, onResult } = {}) {
-  const l = lesson;
-  const box = el('div'), tools = el('div', 'tools'), note = el('span', 'muted'), out = el('div');
-  const mic = el('button', 'pill');
+function readTools(key, text, { label = 'Read aloud', listen = 'Listen', max, onResult } = {}) {
+  const l = lesson, jobs = checks.get(l) ?? checks.set(l, {}).get(l);
+  const box = el('div'), tools = el('div', 'tools'), note = el('span', 'muted'), out = el('div'), mic = el('button', 'pill');
+  box.dataset.read = key;
   note.setAttribute('role', 'status');
-  const showResult = () => {
-    const r = l.reads[key];
-    if (!r) return;
-    out.replaceChildren(resultNode(r));
+  const same = (w) => w.toLowerCase().replace(/’/g, "'");
+  const clean = (r) => { // metinde geçmeyen ya da ipucu henüz gelmemiş kelimeler gösterilmez
+    const words = (r.words ?? []).filter((w) => w.tip), inText = new Set(markWords(text, words.map((w) => w.word)).filter((x) => x.bad).map((x) => same(x.t)));
+    return { ...r, words: words.filter((w) => inText.has(same(w.word))) };
   };
   const target = {
-    alive: () => lesson === l && box.isConnected && !$('lesson').hidden,
+    alive: () => true, // okuma bittiyse kontrol, dersten çıkılsa da yapılır
     state(s, msg) {
-      face(mic, s === 'recording' ? 'stop' : 'mic', s === 'recording' ? 'Bitir' : l.reads[key] ? 'Tekrar oku' : label);
+      face(mic, s === 'recording' ? 'stop' : 'mic', ui(s === 'recording' ? 'Done' : l.reads[key] ? 'Read again' : label));
       mic.classList.toggle('live', s === 'recording');
       mic.disabled = s === 'thinking';
-      note.textContent = msg ?? (s === 'thinking' ? 'Telaffuzuna bakıyorum…' : '');
+      note.textContent = msg ?? (s === 'thinking' ? 'Checking your pronunciation. You can go on, the result will appear here.' : '');
     },
-    tick(time) { note.textContent = `Dinliyorum ${time}`; },
-    async onAudio(part, seconds) {
-      const ctrl = abort = new AbortController();
-      try {
-        const r = await gemini({
-          system: readPrompt(settings.explain, max), schema: READ_SCHEMA, signal: ctrl.signal,
-          contents: [{ role: 'user', parts: [{ text: `<TARGET>${text}</TARGET>` }, part] }],
-        });
-        if (!target.alive()) return;
-        if (!r.heard?.trim()) return target.state('idle', 'Seni net duyamadım, tekrar okur musun?');
-        const inText = new Set(markWords(text, r.words.map((w) => w.word)).filter((x) => x.bad).map((x) => x.t.toLowerCase().replace(/’/g, "'")));
-        r.words = r.words.filter((w) => inText.has(w.word.toLowerCase().replace(/’/g, "'")));
-        r.at = Date.now();
-        l.reads[key] = r;
-        saveLesson(l);
-        addSeconds(seconds);
-        const names = new Set(r.words.map((w) => w.word.toLowerCase()));
-        store.set('words', [...[...names].map((w) => ({ w, at: Date.now() })), ...store.get('words', []).filter((x) => !names.has(x.w))].slice(0, 40));
-        target.state('idle');
-        showResult();
-        onResult?.();
-      } catch (e) {
-        if (!ctrl.signal.aborted && target.alive()) target.state('idle', errorText(e));
-      }
-    },
+    tick(time) { note.textContent = `Listening ${time}`; },
+    onAudio: check,
   };
+  box.paint = () => {
+    const job = jobs[key], r = l.reads[key];
+    if (rec?.target !== target) target.state(job === 'busy' ? 'thinking' : 'idle', job?.problem);
+    if (job?.again) {
+      const b = el('button', 'link', ui('Try again'));
+      b.onclick = job.again;
+      note.append(' ', b);
+    }
+    out.replaceChildren(...(r ? [resultNode(r)] : []));
+  };
+  // Beklemek gerekmez: kontrol sürerken başka yere geçilebilir, sonuç gelince derse yazılır.
+  async function check(part, seconds, r, from = r.ended) {
+    jobs[key] = 'busy';
+    box.paint();
+    try {
+      const res = clean(await listenTo(part, (p) => ai.gemini({
+        system: readPrompt({ level: settings.me, max, long: text.length > 200 }), schema: READ_SCHEMA, models: GOOD_MODELS,
+        contents: [{ role: 'user', parts: [{ text: `<TARGET>${text}</TARGET>` }, p] }],
+        onText(buf) { // ilk bulgular gelir gelmez görünsün
+          const x = partialJson(buf);
+          if (x?.heard?.trim() && x.level) out.replaceChildren(resultNode(clean(x)));
+        },
+      }), (x) => x.heard?.trim() || !r.spoke));
+      if (!res.heard?.trim()) jobs[key] = { problem: 'I could not hear you clearly. Please read it again.' };
+      else {
+        delete jobs[key];
+        res.at = Date.now();
+        store.set('checks', [Math.round(performance.now() - from), ...store.get('checks', [])].slice(0, 10));
+        saveRead(l, key, res);
+        addSeconds(seconds);
+        const names = new Set(res.words.map((w) => w.word.toLowerCase()));
+        store.set('words', [...[...names].map((w) => ({ w, at: Date.now() })), ...store.get('words', []).filter((x) => !names.has(x.w))].slice(0, 40));
+      }
+    } catch (e) {
+      jobs[key] = { problem: errorText(e), again: () => check(part, seconds, r, performance.now()) }; // ses yalnızca bellekte, ders kapanana kadar
+    }
+    if (lesson?.id !== l.id) return;
+    const seen = box.isConnected ? box : $('lesson').querySelector(`[data-read="${key}"]`);
+    seen?.paint();
+    if (l.reads[key] || lesson.reads[key]) (seen?.done ?? onResult)?.();
+  }
+  box.done = onResult;
   mic.onclick = () => {
     if (rec) { if (rec.target === target) stopRecording(); return; }
     if (needKey()) return;
+    delete jobs[key];
     record(target);
   };
-  tools.append(listenButton(text, listen), mic, note);
+  tools.append(listenButton(text, ui(listen)), mic, note);
   box.append(tools, out);
-  target.state('idle');
-  showResult();
+  box.paint();
   return box;
 }
 
@@ -1030,8 +1197,8 @@ function paintSteps(justFinished) {
     chip.classList.toggle('done', done);
     mark(box.querySelector('.badge'));
     mark(chip.firstChild);
-    chip.setAttribute('aria-label', `${st.title}${done ? ', tamamlandı' : ''}`);
-    face(box.querySelector('.finish'), 'check', done ? 'Tamamlandı, geri al' : 'Bu bölümü tamamladım');
+    chip.setAttribute('aria-label', `${st.title}${done ? ', completed' : ''}`);
+    face(box.querySelector('.finish'), 'check', ui(done ? 'Completed, undo' : 'I finished this part'));
   });
   const all = isComplete(l);
   $('cheer').hidden = !all;
@@ -1040,8 +1207,8 @@ function paintSteps(justFinished) {
 
 function renderLesson(focus) {
   const l = lesson, root = $('lesson');
-  show('lesson', 'Okuma');
-  const strip = el('nav'); strip.id = 'steps'; strip.setAttribute('aria-label', 'Bölümler');
+  show('lesson', 'Reading');
+  const strip = el('nav'); strip.id = 'steps'; strip.setAttribute('aria-label', ui('Parts'));
   root.replaceChildren(strip);
   const boxes = {};
   Object.entries(STEPS).forEach(([id, st]) => {
@@ -1066,16 +1233,22 @@ function renderLesson(focus) {
   const title = el('h1', 'headline', l.title); title.lang = 'en';
   const size = l.words ?? l.article.join(' ').split(/\s+/).length, fig = el('figure', 'figure');
   fig.append(picture(l, true));
-  if (l.pic) fig.append(el('figcaption', '', 'Yapay zekâ ile üretilmiş görsel'));
-  boxes.article.append(fig, el('p', 'eyebrow', l.topic), title,
-    el('p', 'meta', [levelText(l), `${size} kelime`, `sesli okuma ${Math.max(1, Math.round(size / 110))} dk`].filter(Boolean).join(' · ')));
+  if (l.pic) fig.append(el('figcaption', '', 'Picture made with AI'));
+  boxes.article.append(fig, el('p', 'eyebrow', catName(l)), title,
+    el('p', 'meta', [levelText(l), `${size} words`, `about ${Math.max(1, Math.round(size / 110))} min to read aloud`].filter(Boolean).join(' · ')));
   const paras = l.article.map((text, i) => {
     const p = el('p', 'para'); p.lang = 'en';
     return { text, p, paint() {
       const r = [l.reads.all, l.reads[`p${i}`]].filter(Boolean).sort((a, b) => b.at - a.at)[0]; // son okuma geçerli
-      const known = knownWords(text, l.vocabulary);
-      p.replaceChildren(...markWords(text, r?.words.map((w) => w.word) ?? []).map((x, j) =>
-        x.bad ? el('mark', '', x.t) : known[j].known ? el('b', '', x.t) : document.createTextNode(x.t)));
+      const known = knownWords(text, l.vocabulary), nodes = [];
+      markWords(text, r?.words.map((w) => w.word) ?? []).forEach((x, j) => {
+        const piece = x.bad ? el('mark', '', x.t) : x.t, { entry } = known[j];
+        if (entry && entry === known[j - 1]?.entry) return nodes.at(-1).append(piece); // aynı ifadenin devamı
+        const b = entry && withTip(el('b'), entry);
+        b?.append(piece);
+        nodes.push(b ?? piece);
+      });
+      p.replaceChildren(...nodes);
     } };
   });
   const onRead = () => {
@@ -1086,15 +1259,15 @@ function renderLesson(focus) {
   paras.forEach((x, i) => {
     x.paint();
     const t = el('div', 'ptools'); t.hidden = true;
-    t.append(readTools(`p${i}`, x.text, { label: 'Bu paragrafı oku', onResult: onRead }));
+    t.append(readTools(`p${i}`, x.text, { label: 'Read this paragraph', onResult: onRead }));
     small.push(t);
     boxes.article.append(x.p, t);
   });
   const reader = el('div', 'reader'), split = el('label', 'check'), box = el('input');
   box.type = 'checkbox';
   box.onchange = () => { if (rec) stopRecording(true); hush(); small.forEach((t) => { t.hidden = !box.checked; }); };
-  split.append(box, 'Paragraf paragraf çalış');
-  reader.append(readTools('all', l.article.join(' '), { label: 'Metni oku', listen: 'Metni dinle', max: 10, onResult: onRead }), split);
+  split.append(box, ui('Practice paragraph by paragraph'));
+  reader.append(readTools('all', l.article.join(' '), { label: 'Read the text', listen: 'Listen to the text', max: 10, onResult: onRead }), split);
   boxes.article.append(reader);
 
   const grid = el('div', 'vocab');
@@ -1103,7 +1276,7 @@ function renderLesson(focus) {
     name.lang = 'en';
     top.append(name, el('span', 'muted', `${v.ipa} ${v.pos}`), listenButton(v.word, '', 'say'));
     const def = el('p', '', v.definition), ex = el('p', 'example', v.example); def.lang = ex.lang = 'en';
-    c.append(top, def, el('p', 'tr', v.tr), ex, readTools(`v${i}`, v.example, {
+    c.append(top, def, ex, readTools(`v${i}`, v.example, {
       onResult: () => { if (!l.done.vocabulary && l.vocabulary.every((_, j) => l.reads[`v${j}`])) setDone(l, 'vocabulary', true); },
     }));
     grid.append(c);
@@ -1114,22 +1287,24 @@ function renderLesson(focus) {
     const ol = el('ol');
     ol.lang = 'en';
     l[id].forEach((q) => ol.append(el('li', '', q)));
-    const b = face(el('button', 'primary'), 'mic', 'Konuşarak cevapla');
+    const b = face(el('button', 'primary'), 'mic', ui('Answer by speaking')), report = el('div');
+    report.dataset.report = id;
     b.onclick = () => {
       stopAll();
       const { title: name, article } = l;
-      start('reading', `${sec.title}: ${name}`, { section: id, lessonId: l.id, lesson: { title: name, article, [id]: l[id] } });
+      start('reading', `${sec.title}: ${name}`, { section: id, lessonId: l.id, own: l.own, lesson: { title: name, article, [id]: l[id] } });
     };
-    boxes[id].append(ol, b);
+    boxes[id].append(ol, b, report);
   }
 
   const cheer = el('section', 'panel'); cheer.id = 'cheer';
   const have = new Set([l.id, ...myLessons().map((x) => x.id)]), rest = (ready ?? []).filter((r) => r.level === (levelOf(l.level) || makeLevel()) && !have.has(r.id));
-  const next = rest.find((r) => r.topic === l.topic) ?? rest[0], all = el('button', 'pill', 'Bütün dersler');
+  const next = rest.find((r) => r.cat === catOf(l)) ?? rest[0], all = el('button', 'pill', ui('All lessons'));
   all.onclick = goBack;
-  cheer.append(el('h2', '', 'Dersi tamamladın'), el('p', 'muted', 'Bu metin artık “Tamamladıklarım” bölümünde. Sırada bu var:'), ...(next ? [lessonCard(next, 'row')] : []), all);
-  root.append(cheer, el('p', 'fine', 'Telaffuz değerlendirmesi yapay zekâ tahminidir, bazen yanılabilir.'));
+  cheer.append(el('h2', '', 'You finished the lesson'), el('p', 'muted', `You can find it under “${ui('Completed')}” in the library.${next ? ' Here is the next one:' : ''}`), ...(next ? [lessonCard(next, 'row')] : []), all);
+  root.append(cheer, el('p', 'fine', 'The pronunciation feedback is an estimate by AI and can be wrong.'));
   paintSteps();
+  paintReports();
   root.scrollTop = 0;
   if (focus) (isComplete(l) ? cheer : root.querySelector(`[data-step=${focus}]`)).scrollIntoView();
 }
@@ -1142,9 +1317,9 @@ function queueSync(ms = 15000) {
   syncTimer = setTimeout(syncNow, ms);
 }
 // Hesapla her cihaza giden tercihler. at: son kaydedilme zamanı.
-const prefs = () => Object.fromEntries(['at', 'me', 'liveVoice', 'rate', 'explain', 'handsfree', 'reply'].map((k) => [k, settings[k]]));
+const prefs = () => Object.fromEntries(['at', 'me', 'lang', 'liveVoice', 'rate', 'handsfree', 'reply', 'claude'].map((k) => [k, settings[k]]));
 
-// Yapıştırılan metinler gönderilmez; hazır derslerin yalnızca ilerlemesi gönderilir.
+// Yapıştırılan metinler ve onların raporları gönderilmez; hazır derslerin yalnızca ilerlemesi gönderilir.
 function packState() {
   const lessons = {};
   for (const l of myLessons()) {
@@ -1152,18 +1327,20 @@ function packState() {
     const { id, at, reads, done, doneAt } = l;
     lessons[id] = isReady(id) ? { id, at, reads, done, doneAt: doneAt ?? {} } : l;
   }
-  const out = { v: 1, days: store.get('days', {}), deleted: store.get('deleted', {}), lessons, prefs: prefs() };
-  for (const k of Object.keys(LIST_KEYS)) out[k] = store.get(k, []);
+  const out = { v: EMPTY.v, days: store.get('days', {}), deleted: store.get('deleted', {}), lessons, prefs: prefs() };
+  for (const k of Object.keys(LIST_KEYS)) out[k] = store.get(k, []).filter((x) => !x.own);
   return JSON.parse(JSON.stringify(out));
 }
 
 function applyState(state) {
   if (canonical(mergeState(packState(), EMPTY)) === canonical(state)) return;
   if (state.prefs.at > settings.at) {
-    const old = settings.me;
+    const { me: old, lang } = settings;
     Object.assign(settings, state.prefs);
+    dropOld();
     if (settings.me !== old) pickLevel(settings.me);
     store.set('settings', settings);
+    if (settings.lang !== lang) paintMenu();
   }
   const list = myLessons().filter((l) => l.own);
   for (const l of Object.values(state.lessons)) {
@@ -1173,14 +1350,16 @@ function applyState(state) {
   }
   applying = true;
   try {
+    const own = reports().filter((x) => x.own);
     for (const k of ['days', 'deleted', ...Object.keys(LIST_KEYS)]) store.set(k, state[k]);
+    if (own.length) store.set('reports', [...own, ...state.reports].sort((a, b) => b.at - a.at));
     store.set('lessons', list.sort((a, b) => b.at - a.at));
   } finally { applying = false; }
   const open = lesson && list.find((l) => l.id === lesson.id);
   if (open) {
     const { at, reads, done, doneAt } = open;
     Object.assign(lesson, { at, reads, done, doneAt });
-    if (!$('lesson').hidden) paintSteps();
+    if (!$('lesson').hidden) { paintSteps(); paintReports(); }
   }
   if (!$('home').hidden) renderHome();
   if (!$('library').hidden) renderLibrary();
@@ -1197,9 +1376,11 @@ function setKey(key) {
   settings.key = key;
   delete settings.oldKey;
   store.set('settings', settings);
+  store.del('busy'); // dolan haklar eski anahtarındı
   if (live) live.usable = false;
   liveAfter = liveFails = 0;
   if (!$('home').hidden) renderHome();
+  resumeReports();
 }
 
 async function syncNow() {
@@ -1216,10 +1397,10 @@ async function syncNow() {
     info.replaceChildren();
   } catch (e) {
     const known = e instanceof SyncError || e instanceof cloud.CloudError;
-    info.replaceChildren(known ? e.message : 'Kayıtların eşitlenemedi. İnternet gelince yeniden denenecek.');
+    info.replaceChildren(known ? ui(e.message) : 'Your records could not be synced. We will try again when you are online.');
     info.classList.toggle('warn', known);
     if (e.code === 'SESSION') {
-      const b = el('button', 'link', 'Giriş yap');
+      const b = el('button', 'link', ui('Sign in'));
       b.onclick = signOut;
       info.append(' ', b);
     }
@@ -1237,22 +1418,22 @@ document.addEventListener('visibilitychange', () => {
   }
   if (!document.hidden || syncTimer) syncNow();
 });
-window.addEventListener('online', () => syncNow());
+window.addEventListener('online', () => { syncNow(); tried.clear(); resumeReports(); });
 
 /* ---------- Ana sayfa ve ayarlar ---------- */
 
 function renderHome() {
   show('home');
-  $('today').textContent = new Date().toLocaleDateString('tr-TR', { weekday: 'long', day: 'numeric', month: 'long' });
+  $('today').textContent = new Date().toLocaleDateString(locale(), { weekday: 'long', day: 'numeric', month: 'long' });
   $('setup').hidden = !!settings.key || barred;
-  $('setupTitle').textContent = me.owner ? 'Son adım: Gemini anahtarını ekle' : 'Sohbet henüz açılmadı';
-  $('setupText').textContent = me.owner ? 'Bir kez ekle, davet ettiğin herkes kullansın. Google AI Studio’dan kredi kartı eklemeden ücretsiz alınır.' : 'Seni davet eden kişi Gemini anahtarını ekleyince açılır. Okuma metinleri şimdiden hazır.';
+  $('setupTitle').textContent = me.owner ? 'Last step: add the Gemini key' : 'Conversations are not open yet';
+  $('setupText').textContent = me.owner ? 'Add it once and everyone you invite can use it. You get it free from Google AI Studio, without a credit card.' : 'They open when the person who invited you adds the Gemini key. The reading texts are ready now.';
   $('setupBtn').hidden = !me.owner;
   const days = sumDays(store.get('days', {}));
   const total = Object.values(days).reduce((a, b) => a + b, 0);
-  const stat = (n, t) => { const d = el('div'); d.append(el('dt', '', t), el('dd', '', n)); return d; };
-  $('stats').replaceChildren(stat(streak(Object.keys(days)), 'gün seri'), stat(Math.round((days[dayKey()] ?? 0) / 60), 'dk bugün'),
-    stat(Math.round(total / 60), 'dk toplam'), stat(myLessons().filter(isComplete).length, 'ders bitti'));
+  const stat = (n, t) => { const d = el('div'); d.append(el('dt', '', ui(t)), el('dd', '', n)); return d; };
+  $('stats').replaceChildren(stat(streak(Object.keys(days)), 'day streak'), stat(Math.round((days[dayKey()] ?? 0) / 60), 'min today'),
+    stat(Math.round(total / 60), 'min total'), stat(myLessons().filter(isComplete).length, 'lessons done'));
   const go = (b, on, name, kicker, title) => {
     b.hidden = !on;
     if (!on) return;
@@ -1261,14 +1442,15 @@ function renderHome() {
     b.replaceChildren(icon(name), t);
   };
   const cur = store.get('current', null), last = myLessons().find((l) => !isComplete(l));
-  go($('resume'), cur, 'play', 'Yarım kalan sohbet', cur?.topic);
-  go($('resumeLesson'), last, 'book', `Yarım kalan ders · ${last && doneCount(last)}/5 bölüm`, last?.title);
+  go($('resume'), cur, 'play', ui('Unfinished conversation'), ui(english(cur?.topic)));
+  go($('resumeLesson'), last, 'book', `${ui('Unfinished lesson')} · ${last && doneCount(last)}/5`, last?.title);
   const words = store.get('words', []);
   $('wordbook').hidden = !words.length;
   $('wordbookList').replaceChildren(...words.slice(0, 20).map(({ w }) => listenButton(w, w)));
   const list = store.get('mistakes', []);
   $('notebook').hidden = !list.length;
   $('notebookList').replaceChildren(...list.slice(0, 15).map(pair));
+  paintReports();
   renderPicks();
 }
 
@@ -1285,81 +1467,102 @@ async function renderPicks() {
 // Sohbet için ortak anahtar şart; yoksa yöneticiyi ayarlara, üyeyi açıklamaya götürür.
 function needKey() {
   if (settings.key) return false;
-  if (me.owner) openSettings(); else { stopAll(); lesson = null; renderHome(); }
+  if (me.owner) openSettings(); else leave();
   return true;
 }
 
-const openLibrary = () => { stopAll(); lesson = null; renderLibrary(); };
+const openLibrary = () => { closeLesson(); renderLibrary(); };
 
-for (const [id, m] of Object.entries(MODES)) {
-  const choose = () => {
-    if (needKey()) return;
-    const begin = (topic) => (id === 'reading' ? newLesson(topic) : start(id, topic));
-    $('topicTitle').textContent = id === 'reading' ? 'Kendi konun veya metnin' : m.title;
-    $('topics').replaceChildren(...m.topics.map((topic) => {
-      const p = el('button', 'pill', topic); p.onclick = () => begin(topic); return p;
-    }));
-    $('customInput').value = '';
-    $('customTopic').onsubmit = (e) => { e.preventDefault(); const v = $('customInput').value.trim(); if (v) begin(v); };
-    $('ownText').hidden = id !== 'reading';
-    $('ownInput').value = '';
-    $('topicDialog').showModal();
-  };
-  if (id === 'reading') { $('ownLesson').onclick = choose; continue; }
-  const b = el('button', 'mode'), t = el('span');
-  t.append(el('strong', '', m.title), el('small', '', m.desc));
-  b.append(icon(m.icon), t);
-  b.onclick = choose;
-  $('modes').append(b);
+function choose(id) {
+  if (needKey()) return;
+  const m = MODES[id], begin = (topic) => (id === 'reading' ? newLesson({ about: topic }) : start(id, topic));
+  $('topicTitle').textContent = ui(id === 'reading' ? 'My own topic or text' : m.title);
+  $('topics').replaceChildren(...m.topics.map((topic) => {
+    const p = el('button', 'pill', ui(topic)); p.onclick = () => begin(topic); return p;
+  }));
+  $('customInput').value = '';
+  $('customTopic').onsubmit = (e) => { e.preventDefault(); const v = $('customInput').value.trim(); if (v) begin(v); };
+  $('ownText').hidden = id !== 'reading';
+  $('ownInput').value = '';
+  $('topicDialog').showModal();
+}
+$('ownLesson').onclick = () => choose('reading');
+
+// Menü dili: sabit yazılar index.html'den, buradakiler kodla kurulur.
+function paintMenu() {
+  rememberMenu(settings.lang);
+  $('modes').replaceChildren(...Object.entries(MODES).filter(([id]) => id !== 'reading').map(([id, m]) => {
+    const b = el('button', 'mode'), t = el('span');
+    t.append(el('strong', '', ui(m.title)), el('small', '', ui(m.desc)));
+    b.append(icon(m.icon), t);
+    b.onclick = () => choose(id);
+    return b;
+  }));
+  paintFilters();
+  $('myLevel').replaceChildren(...Object.entries(LEVELS).map(([id, v]) => new Option(`${v.name} · ${ui(v.tag)}`, id)));
+  $('me').setAttribute('aria-label', `${ui('Account')}: ${me.name}`);
+  applyText();
+  paintTitle();
+  if (session) setState(state);
+  if (lesson && !$('lesson').hidden) { const y = $('lesson').scrollTop; renderLesson(); $('lesson').scrollTop = y; }
 }
 
 function fillVoices() {
   const list = voices();
-  $('voice').replaceChildren(...(list.length ? list.map((v) => new Option(v.name, v.voiceURI)) : [new Option('İngilizce ses bulunamadı, Edge veya Chrome ile aç', '')]));
+  $('voice').replaceChildren(...(list.length ? list.map((v) => new Option(v.name, v.voiceURI)) : [new Option('No English voice was found. Open Spokenova in Edge or Chrome.', '')]));
   $('voice').value = list.some((v) => v.voiceURI === settings.voice) ? settings.voice : (list[0]?.voiceURI ?? '');
 }
-const showRate = () => { $('rateVal').textContent = `${Number($('rate').value).toFixed(2).replace('.', ',')}×`; };
-
-$('myLevel').append(...Object.entries(LEVELS).map(([id, v]) => new Option(`${v.name} · ${v.tag}`, id)));
+const showRate = () => { $('rateVal').textContent = `${Number($('rate').value).toFixed(2)}×`; };
 function openSettings() {
   stopRecording(true);
   hush();
   if (state === 'speaking') setState('idle');
   $('myFace').replaceChildren(avatar(me.name));
   $('myName').textContent = me.name;
-  $('myRole').innerText = `${me.owner ? 'Yönetici\n' : ''}${me.mail}`;
+  $('myRole').replaceChildren(...(me.owner ? [ui('Owner'), el('br')] : []), ...me.mail.split(/(?=@)/).flatMap((x) => [x, el('wbr')])); // dar ekranda @ işaretinden bölünsün
+  $('lang').value = settings.lang;
   $('myLevel').value = settings.me;
   $('settingsError').textContent = '';
   $('ownerBox').hidden = !me.owner;
   $('key').value = settings.key || settings.oldKey || '';
   $('inviteBox').replaceChildren();
-  $('syncTime').textContent = syncedAt ? `Son eşitleme ${syncedAt.toLocaleTimeString('tr-TR', { hour: '2-digit', minute: '2-digit' })}.` : '';
+  $('syncTime').textContent = syncedAt ? `Last synced at ${syncedAt.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' })}.` : '';
   if (me.owner) paintMembers();
   $('rate').value = settings.rate;
   $('handsfree').checked = settings.handsfree;
-  $('explain').value = settings.explain;
   $('liveVoice').value = settings.liveVoice;
   $('reply').value = settings.reply;
-  const lag = store.get('lag', []);
-  $('replyInfo').textContent = [lag.length && `Son canlı cevaplar ortalama ${(lag.reduce((a, b) => a + b, 0) / lag.length / 1000).toFixed(1).replace('.', ',')} saniyede başladı.`,
-    liveProblem && `Son canlı bağlantı sorunu: ${liveProblem.replace(/\.$/, '')}.`].filter(Boolean).join(' ');
+  $('claude').value = settings.claude;
+  const mean = (list) => (list.reduce((a, b) => a + b, 0) / list.length / 1000).toFixed(1), lag = store.get('lag', []), took = store.get('checks', []), problem = store.get('claudeProblem', '');
+  $('replyInfo').textContent = [lag.length && `Your last live replies started in ${mean(lag)} seconds on average.`, took.length && `Your last pronunciation checks took ${mean(took)} seconds on average.`,
+    liveProblem && `Last live connection problem: ${liveProblem.replace(/\.$/, '')}.`].filter(Boolean).join(' ');
+  $('claudeInfo').textContent = settings.claude && problem ? `Last problem: ${problem.replace(/\.$/, '')}.` : '';
   fillVoices(); showRate();
   $('settings').showModal();
 }
 $('saveSettings').onclick = async () => {
   const problem = (t) => { $('settingsError').textContent = t; $('settingsError').scrollIntoView({ block: 'center' }); };
-  const key = $('key').value.trim(), old = canonical(prefs());
-  if (me.owner && key && key !== settings.key) {
-    if (!/^[\w.-]{30,}$/.test(key)) return problem('Bu bir Gemini anahtarına benzemiyor. AI Studio’daki anahtarın tamamını yapıştır.');
-    $('saveSettings').disabled = true;
-    try { await cloud.shareKey(key); } catch (e) { return problem(errorText(e)); } finally { $('saveSettings').disabled = false; }
-    setKey(key);
-  }
+  const key = $('key').value.trim(), claude = $('claude').value.trim(), old = canonical(prefs());
+  const wait = async (job) => { $('saveSettings').disabled = true; try { return await job(); } finally { $('saveSettings').disabled = false; } };
+  try {
+    if (claude && claude !== settings.claude) {
+      if (!/^sk-ant-[\w-]{20,}$/.test(claude)) return problem('This does not look like a Claude API key. Paste the whole key. It starts with “sk-ant-”.');
+      if (!await wait(() => ai.claudeOk(claude))) return problem('Claude did not accept this key. Copy it again or create a new one in the Claude Console.');
+    }
+    if (me.owner && key && key !== settings.key) {
+      if (!/^[\w.-]{30,}$/.test(key)) return problem('This does not look like a Gemini key. Paste the whole key from AI Studio.');
+      await wait(() => cloud.shareKey(key));
+      setKey(key);
+    }
+  } catch (e) { return problem(errorText(e)); }
+  if (claude !== settings.claude) store.del('claudeProblem');
   if (settings.me !== $('myLevel').value) pickLevel(settings.me = $('myLevel').value);
+  const spoke = settings.lang;
   Object.assign(settings, {
-    voice: $('voice').value, liveVoice: $('liveVoice').value, rate: Number($('rate').value),
-    handsfree: $('handsfree').checked, explain: $('explain').value, reply: $('reply').value,
+    voice: $('voice').value, liveVoice: $('liveVoice').value, rate: Number($('rate').value), lang: $('lang').value,
+    handsfree: $('handsfree').checked, reply: $('reply').value, claude,
   });
+  if (settings.lang !== spoke) paintMenu();
   if (canonical(prefs()) !== old) settings.at = Date.now();
   store.set('settings', settings);
   $('settings').close();
@@ -1376,11 +1579,10 @@ function pickLevel(id) {
   document.querySelector(`[name=level][value="${id}"]`).checked = true;
 }
 $('me').replaceChildren(avatar(me.name));
-$('me').setAttribute('aria-label', `Hesap: ${me.name}`);
 
 $('logout').onclick = async () => {
   $('logout').disabled = true;
-  $('logout').textContent = 'Bir saniye…';
+  $('logout').textContent = ui('One moment…');
   await Promise.race([syncNow(), new Promise((r) => { setTimeout(r, 4000); })]); // son değişiklikler gitsin
   signOut();
 };
@@ -1391,38 +1593,38 @@ $('invite').onclick = async () => {
   try {
     const url = `${location.origin}${location.pathname}#davet=${await cloud.invite()}`;
     const share = navigator.share && matchMedia('(pointer: coarse)').matches;
-    const row = el('div'), link = el('input'), b = el('button', 'pill', share ? 'Paylaş' : 'Kopyala');
+    const row = el('div'), link = el('input'), b = el('button', 'pill', ui(share ? 'Share' : 'Copy'));
     link.value = url;
     link.readOnly = true;
-    link.setAttribute('aria-label', 'Davet bağlantısı');
+    link.setAttribute('aria-label', ui('Invite link'));
     b.type = 'button';
     b.onclick = async () => {
       try {
-        if (share) await navigator.share({ title: 'Spokenova', text: 'Spokenova ile İngilizce pratik yapmaya davetlisin.', url });
-        else { await navigator.clipboard.writeText(url); b.textContent = 'Kopyalandı'; }
+        if (share) await navigator.share({ title: 'Spokenova', text: 'You are invited to practice English with Spokenova.', url });
+        else { await navigator.clipboard.writeText(url); b.textContent = ui('Copied'); }
       } catch { link.select(); }
     };
     row.append(link, b);
-    $('inviteBox').replaceChildren(row, el('p', 'muted', 'Tek kişiliktir, 7 gün geçerlidir. Açan kişi Google hesabıyla girip hemen başlar.'));
+    $('inviteBox').replaceChildren(row, el('p', 'muted', 'It is for one person and works for 7 days. They open it, sign in with Google and start right away.'));
   } catch (e) { $('inviteBox').replaceChildren(el('p', 'warn', errorText(e))); } finally { $('invite').disabled = false; }
 };
 async function paintMembers() {
   let list;
   try { list = (await cloud.members()).filter((m) => m.id !== me.id); } catch (e) { return $('members').replaceChildren(el('p', 'muted', errorText(e))); }
   $('members').replaceChildren(...list.map((m) => {
-    const when = new Date(m.since).toLocaleString('tr-TR', { day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit' });
-    const row = el('div'), b = el('button', 'link', 'Çıkar');
+    const when = new Date(m.since).toLocaleString(locale(), { day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit' });
+    const row = el('div'), b = el('button', 'link', ui('Remove'));
     b.type = 'button';
     b.onclick = async () => {
-      if (!confirm(`Bu üye çıkarılsın mı? (Katılma: ${when}) Sohbet edemez ve kayıtlarına ulaşamaz. Anahtar cihazında kalmış olabilir; tamamen kapatmak için ortak anahtarı da yenile.`)) return;
+      if (!confirm(`Remove this member? (Joined: ${when}) They will not be able to chat or open their records. The key may still be on their device; to close it completely, change the shared key too.`)) return;
       b.disabled = true;
       await cloud.removeMember(m.id).catch((e) => alert(errorText(e)));
       paintMembers();
     };
-    row.append(el('span', '', `Katılma: ${when}`), b);
+    row.append(el('span', '', `${ui('Joined')}: ${when}`), b);
     return row;
   }));
-  if (list.length) $('members').append(el('p', 'muted', 'Üyelerin adı ve e-postası kayıtlarda tutulmaz, katılma zamanından ayırt edebilirsin.'));
+  if (list.length) $('members').append(el('p', 'muted', 'Names and e-mails are not kept in the records. You can tell members apart by when they joined.'));
 }
 $('rate').oninput = showRate;
 $('testVoice').onclick = () => speak("Hey! So, what have you been up to lately?", { voice: $('voice').value, rate: Number($('rate').value) });
@@ -1430,7 +1632,7 @@ if (synth) synth.onvoiceschanged = () => { if ($('settings').open) fillVoices();
 
 function applyText() {
   document.body.classList.toggle('hide-text', !settings.showText);
-  face($('toggleText'), settings.showText ? 'eye' : 'eyeoff', settings.showText ? 'Yazı açık' : 'Yazı kapalı');
+  face($('toggleText'), settings.showText ? 'eye' : 'eyeoff', ui(settings.showText ? 'Text on' : 'Text off'));
   $('toggleText').setAttribute('aria-pressed', settings.showText);
 }
 $('toggleText').onclick = () => {
@@ -1441,8 +1643,8 @@ $('toggleText').onclick = () => {
 };
 
 document.querySelectorAll('[data-close]').forEach((b) => { b.onclick = () => b.closest('dialog').close(); });
-$('openSettings').onclick = $('setupBtn').onclick = openSettings;
-$('ownText').onsubmit = (e) => { e.preventDefault(); const v = $('ownInput').value.trim(); if (v) newLesson(null, v); };
+$('openSettings').onclick = $('setupBtn').onclick = $('me').onclick = openSettings;
+$('ownText').onsubmit = (e) => { e.preventDefault(); const v = $('ownInput').value.trim(); if (v) newLesson({ text: v }); };
 $('back').onclick = goBack;
 $('brand').onclick = leave;
 $('navRead').onclick = $('allLessons').onclick = openLibrary;
@@ -1458,7 +1660,7 @@ $('resume').onclick = async () => {
   const l = saved ? await fullLesson({ id, reads: {}, done: {} }).catch(() => null) : null;
   if (my !== opening) return;
   lesson = l;
-  session = s;
+  session = { ...s, topic: english(s.topic) };
   openChat();
 };
 $('mic').onclick = () => {
@@ -1489,6 +1691,7 @@ $('typeForm').onsubmit = (e) => {
   sendTurn({ text });
 };
 
-applyText();
+paintMenu();
 renderHome();
 syncNow();
+resumeReports();

@@ -1,11 +1,12 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="en" translate="no">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://generativelanguage.googleapis.com wss://generativelanguage.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com; img-src 'self' data:; media-src 'self' blob:">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'self' https://generativelanguage.googleapis.com wss://generativelanguage.googleapis.com https://api.anthropic.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com; img-src 'self' data:; media-src 'self' blob:">
+<meta name="google" content="notranslate">
 <meta name="referrer" content="no-referrer">
-<meta name="description" content="Sesli İngilizce sohbet ve okuma pratiği">
+<meta name="description" content="Practice English by talking and reading aloud">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#121d2f" media="(prefers-color-scheme: dark)">
 <title>Spokenova</title>
@@ -48,35 +49,37 @@
 </svg>
 
 <header id="bar">
-  <button id="back" class="icon" aria-label="Geri" hidden><svg class="i" aria-hidden="true"><use href="#i-back"/></svg></button>
-  <button id="brand" aria-label="Spokenova ana sayfa">
+  <button id="back" class="icon" aria-label="Back" data-t hidden><svg class="i" aria-hidden="true"><use href="#i-back"/></svg></button>
+  <button id="brand" aria-label="Spokenova home" data-t>
     <svg viewBox="0 0 64 64" aria-hidden="true"><rect class="tone" width="64" height="64" rx="15"/><path class="one" transform="translate(20.5 36.5) rotate(180) scale(1.12)" d="M10 0A10 10 0 1 0-1 9.95C-1.6 13.4-4 16-8 17.6 3.4 18.4 10 11 10 0Z"/><path class="two" transform="translate(43.5 27.5) scale(1.12)" d="M10 0A10 10 0 1 0-1 9.95C-1.6 13.4-4 16-8 17.6 3.4 18.4 10 11 10 0Z"/></svg>
     <span>Spoke<b>nova</b></span>
   </button>
   <h1 id="title" hidden></h1>
   <button id="toggleText" class="pill" aria-pressed="true" hidden></button>
-  <button id="navRead"><svg class="i" aria-hidden="true"><use href="#i-book"/></svg><span>Okuma</span></button>
-  <button id="openSettings" class="icon" aria-label="Ayarlar"><svg class="i" aria-hidden="true"><use href="#i-settings"/></svg></button>
+  <button id="navRead"><svg class="i" aria-hidden="true"><use href="#i-book"/></svg><span data-t>Reading</span></button>
+  <button id="openSettings" class="icon" aria-label="Settings" data-t><svg class="i" aria-hidden="true"><use href="#i-settings"/></svg></button>
   <button id="me" class="icon"></button>
+  <button id="menuLang" class="link" type="button"></button>
 </header>
 
 <main id="who" hidden>
   <form id="enter" class="panel" hidden>
     <h1 id="enterTitle"></h1>
     <p id="enterIntro" class="muted"></p>
+    <p id="enterMail" class="muted"></p>
     <div id="newOnly" hidden>
-      <fieldset class="levels"><legend>İngilizce seviyen</legend><div id="levelPick"></div></fieldset>
-      <label id="codeRow">Davet kodu <input id="code" autocomplete="off" spellcheck="false"></label>
-      <p class="muted">Sohbet cevaplarını Google üretir ve konuşmaları ürünlerini geliştirmek için kullanabilir; gizli veya resmî bilgi paylaşma. Google’ın kuralı gereği 18 yaşından büyük olmalısın.</p>
+      <fieldset class="levels"><legend data-t>Your English level</legend><div id="levelPick"></div></fieldset>
+      <label id="codeRow"><span data-t>Invite code</span> <input id="code" autocomplete="off" spellcheck="false"></label>
+      <p class="muted" data-t>Spokenova never saves your voice. It goes to Google only to answer you or to check your pronunciation. On the free plan Google may use what it receives to improve its products, so do not share private or official information. Google’s rules say you must be 18 or older.</p>
     </div>
     <p id="enterError" class="warn" role="alert"></p>
     <button id="google" type="button"><img src="img/google.png" width="20" height="20" alt="" loading="lazy"><span id="googleText"></span></button>
     <button id="enterGo" class="primary"></button>
-    <button id="enterSwap" class="link" type="button">Başka bir Google hesabı seç</button>
+    <button id="enterSwap" class="link" type="button" data-t>Choose another Google account</button>
   </form>
   <section id="old" hidden>
-    <h1>Bu cihazda eski kayıtlar var</h1>
-    <p class="muted">Sana ait olanı seç; derslerin, defterlerin ve konuşma sürelerin hesabına eklenir.</p>
+    <h1 data-t>There are older records on this device</h1>
+    <p class="muted" data-t>Choose the ones that are yours. The lessons, lists and speaking time will be added to your account.</p>
     <div id="oldList"></div>
   </section>
 </main>
@@ -85,7 +88,7 @@
   <div class="hero">
     <div>
       <p id="today" class="eyebrow"></p>
-      <h1>Bugün ne konuşalım?</h1>
+      <h1 data-t>What shall we talk about today?</h1>
     </div>
     <dl id="stats"></dl>
   </div>
@@ -94,7 +97,7 @@
       <h2 id="setupTitle"></h2>
       <p id="setupText" class="muted"></p>
     </div>
-    <button id="setupBtn" class="primary">Anahtarı ekle</button>
+    <button id="setupBtn" class="primary" data-t>Add the key</button>
   </div>
   <p id="syncInfo" class="muted" role="status"></p>
   <div class="resumes">
@@ -103,21 +106,25 @@
   </div>
   <div id="modes"></div>
   <section id="picks" hidden>
-    <div class="bar"><h2>Bugünün okumaları</h2><button id="allLessons" class="link">Bütün dersler</button></div>
+    <div class="bar"><h2 data-t>Today’s reading</h2><button id="allLessons" class="link" data-t>All lessons</button></div>
     <div id="pickList"></div>
   </section>
   <div class="books">
+    <section id="reports" hidden>
+      <h2 data-t>My reports</h2>
+      <div id="reportList"></div>
+    </section>
     <section id="wordbook" hidden>
-      <h2>Telaffuz defterim</h2>
-      <p class="muted">Dinlemek için dokun.</p>
+      <h2 data-t>My pronunciation list</h2>
+      <p class="muted">Tap a word to hear it.</p>
       <div id="wordbookList" class="pills"></div>
     </section>
     <section id="notebook" hidden>
-      <h2>Hata defterim</h2>
+      <h2 data-t>My mistakes</h2>
       <div id="notebookList"></div>
     </section>
   </div>
-  <p class="fine">Bağımsız, kişisel bir pratik aracıdır. IELTS dâhil hiçbir sınav veya marka ile bağlantısı yoktur. Okuma metinleri bu uygulama için özgün yazılmıştır, görseller yapay zekâ ile üretilmiştir.</p>
+  <p class="fine">This is an independent, personal practice tool. It is not connected with any exam or brand, including IELTS. The reading texts were written for this app and the pictures were made with AI.</p>
 </main>
 
 <main id="chat" hidden>
@@ -126,33 +133,33 @@
   <footer>
     <p id="status" role="status"></p>
     <div class="controls">
-      <button id="hint" class="side"><svg class="i" aria-hidden="true"><use href="#i-hint"/></svg><span>Takıldım</span></button>
-      <button id="mic" aria-label="Konuş"></button>
-      <button id="replay" class="side"><svg class="i" aria-hidden="true"><use href="#i-repeat"/></svg><span>Tekrarla</span></button>
+      <button id="hint" class="side"><svg class="i" aria-hidden="true"><use href="#i-hint"/></svg><span data-t>I’m stuck</span></button>
+      <button id="mic"></button>
+      <button id="replay" class="side"><svg class="i" aria-hidden="true"><use href="#i-repeat"/></svg><span data-t>Repeat</span></button>
     </div>
     <div class="controls small">
-      <button id="cancel" class="link" hidden>Vazgeç</button>
-      <button id="finish" class="link">Bitir ve özet al</button>
+      <button id="cancel" class="link" data-t hidden>Cancel</button>
+      <button id="finish" class="link" data-t>Finish</button>
     </div>
     <form id="typeForm">
-      <input id="typeInput" autocomplete="off" lang="en" placeholder="Konuşamıyorsan yaz…" aria-label="Mesaj yaz">
-      <button class="icon send" aria-label="Gönder"><svg class="i" aria-hidden="true"><use href="#i-send"/></svg></button>
+      <input id="typeInput" autocomplete="off" lang="en" placeholder="Can’t speak now? Type here…" aria-label="Type a message" data-t>
+      <button class="icon send" aria-label="Send" data-t><svg class="i" aria-hidden="true"><use href="#i-send"/></svg></button>
     </form>
   </footer>
 </main>
 
 <main id="library" hidden>
-  <fieldset class="choices"><legend>Kategori</legend><div id="fCat"></div></fieldset>
-  <fieldset class="choices seg"><legend>Seviye</legend><div id="fLevel"></div></fieldset>
+  <fieldset class="choices"><legend data-t>Category</legend><div id="fCat"></div></fieldset>
+  <fieldset class="choices seg"><legend data-t>Level</legend><div id="fLevel"></div></fieldset>
   <div id="shelves"></div>
   <section class="panel maker">
     <div>
-      <h2>Aradığın konu yok mu?</h2>
+      <h2 data-t>Can’t find your topic?</h2>
       <p id="makeInfo" class="muted"></p>
     </div>
     <div class="tools">
-      <button id="makeLesson" class="primary">Yeni ders yazdır</button>
-      <button id="ownLesson" class="pill">Kendi konum veya metnim</button>
+      <button id="makeLesson" class="primary" data-t>Write a new lesson</button>
+      <button id="ownLesson" class="pill" data-t>My own topic or text</button>
     </div>
   </section>
 </main>
@@ -161,46 +168,55 @@
 
 <main id="report" hidden></main>
 
+<div id="tip" role="tooltip" hidden></div>
+<div id="toast" role="status"></div>
+
 <dialog id="topicDialog"><h2 id="topicTitle"></h2><div id="topics" class="pills"></div>
-  <form id="customTopic"><input id="customInput" placeholder="Ya da kendi konunu yaz…" aria-label="Kendi konun"><button class="primary">Başla</button></form>
-  <form id="ownText" hidden><textarea id="ownInput" rows="5" maxlength="6000" lang="en" placeholder="Ya da okumak istediğin İngilizce metni yapıştır…" aria-label="Kendi metnin"></textarea><button class="pill">Bu metinle başla</button>
-  <p class="muted">Yapıştırdığın metin yayınlanmaz, yalnızca bu cihazda kalır ve ders hazırlamak için Google’a gönderilir.</p></form>
-  <button class="link" data-close>Vazgeç</button></dialog>
+  <form id="customTopic"><input id="customInput" placeholder="Or type your own topic…" aria-label="Your own topic" data-t><button class="primary" data-t>Start</button></form>
+  <form id="ownText" hidden><textarea id="ownInput" rows="5" maxlength="6000" lang="en" placeholder="Or paste an English text you want to read…" aria-label="Your own text" data-t></textarea><button class="pill" data-t>Start with this text</button>
+  <p class="muted">The text you paste is not published. It stays on this device and is sent only to the AI that prepares your lesson.</p></form>
+  <button class="link" data-close data-t>Cancel</button></dialog>
 
 <dialog id="settings">
-  <h2 tabindex="-1" autofocus>Ayarlar</h2>
+  <h2 tabindex="-1" autofocus data-t>Settings</h2>
   <section>
-    <div class="account"><span id="myFace"></span><p><strong id="myName"></strong><small id="myRole"></small></p><button id="logout" class="pill" type="button">Çıkış yap</button></div>
-    <label>İngilizce seviyem <select id="myLevel"></select></label>
+    <div class="account"><span id="myFace"></span><p><strong id="myName"></strong><small id="myRole"></small></p><button id="logout" class="pill" type="button" data-t>Sign out</button></div>
+    <label><span data-t>My English level</span> <select id="myLevel"></select></label>
+    <label><span data-t>Menu language</span> <select id="lang"><option value="en">English</option><option value="tr">Türkçe</option></select></label>
+    <p class="muted">Turkish changes only the menus and the names of categories and topics. Lessons, corrections and reports are always in English.</p>
     <p id="settingsError" class="warn" role="alert"></p>
   </section>
   <section id="ownerBox" hidden>
-    <label>Ortak Gemini anahtarı <input id="key" class="masked" autocomplete="off" autocapitalize="none" spellcheck="false"></label>
-    <p class="muted"><a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">Ücretsiz anahtar al</a>. Davet ettiğin herkes bu anahtarı kullanır, kimse ayrıca girmez. Günlük ücretsiz kota da ortaktır.</p>
-    <button id="invite" class="pill" type="button">Davet bağlantısı oluştur</button>
+    <label><span data-t>Shared Gemini key</span> <input id="key" class="masked" autocomplete="off" autocapitalize="none" spellcheck="false"></label>
+    <p class="muted"><a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">Get a free key</a>. Everyone you invite uses this key and nobody else has to enter one. The free daily limit is shared too.</p>
+    <button id="invite" class="pill" type="button" data-t>Create an invite link</button>
     <div id="inviteBox" role="status"></div>
     <div id="members"></div>
   </section>
   <section>
-    <label>Sohbet sesi <select id="liveVoice">
-      <option value="Kore">Kore · kadın, net</option><option value="Aoede">Aoede · kadın, rahat</option><option value="Zephyr">Zephyr · kadın, parlak</option>
-      <option value="Puck">Puck · erkek, neşeli</option><option value="Charon">Charon · erkek, anlatıcı</option><option value="Orus">Orus · erkek, net</option>
+    <label><span data-t>Conversation voice</span> <select id="liveVoice">
+      <option value="Kore" data-t>Kore · woman, clear</option><option value="Aoede" data-t>Aoede · woman, relaxed</option><option value="Zephyr" data-t>Zephyr · woman, bright</option>
+      <option value="Puck" data-t>Puck · man, cheerful</option><option value="Charon" data-t>Charon · man, narrator</option><option value="Orus" data-t>Orus · man, clear</option>
     </select></label>
-    <label>Okuma sesi <select id="voice"></select></label>
-    <label>Konuşma hızı <span id="rateVal"></span>
+    <label><span data-t>Reading voice</span> <select id="voice"></select></label>
+    <label><span data-t>Speaking speed</span> <span id="rateVal"></span>
       <input id="rate" type="range" min="0.7" max="1.3" step="0.05"></label>
-    <button id="testVoice" class="pill" type="button"><svg class="i" aria-hidden="true"><use href="#i-sound"/></svg><span>Okuma sesini dinle</span></button>
+    <button id="testVoice" class="pill" type="button"><svg class="i" aria-hidden="true"><use href="#i-sound"/></svg><span data-t>Listen to the reading voice</span></button>
   </section>
   <section>
-    <label>Sohbet cevabı <select id="reply"><option value="live">Canlı, en hızlı</option><option value="fast">Normal</option><option value="smart">Daha akıllı, daha yavaş</option></select></label>
-    <p class="muted">Canlıda sesin sen konuşurken Google’a iletilir, bot beklemeden sesle cevap verir. Bağlantı kurulamazsa sohbet normal hızda sürer. Mobil internette 10 dakikası yaklaşık 40 MB tutar. <span id="replyInfo"></span></p>
-    <label>Düzeltme açıklamaları <select id="explain"><option value="tr">Türkçe</option><option value="en">İngilizce</option></select></label>
-    <label class="check"><input id="handsfree" type="checkbox"> Eller serbest: bot susunca mikrofon açılsın, ben susunca göndersin</label>
+    <label><span data-t>Conversation replies</span> <select id="reply"><option value="live" data-t>Live, fastest</option><option value="fast">Normal</option><option value="smart" data-t>Smarter, slower</option></select></label>
+    <p class="muted">In live mode your voice goes to Google while you speak, so the reply starts right away. If the connection fails, the conversation goes on at normal speed. Ten minutes use about 40 MB of mobile data. <span id="replyInfo"></span></p>
+    <label class="check"><input id="handsfree" type="checkbox"> <span data-t>Hands-free: open the microphone when the bot stops, send when I stop</span></label>
   </section>
-  <p class="muted">Derslerin, defterlerin ve tercihlerin hesabında tutulur, telefonunda ve bilgisayarında aynı görünür. Kayıtlarında adın ve e-postan yazmaz, yapıştırdığın metinler yalnızca bu cihazda kalır. Google, konuşmaları ürünlerini geliştirmek için kullanabilir; gizli veya resmî bilgi paylaşma. <span id="syncTime"></span></p>
+  <section>
+    <label><span data-t>My Claude key (optional)</span> <input id="claude" class="masked" autocomplete="off" autocapitalize="none" spellcheck="false"></label>
+    <p class="muted">With a key from the <a href="https://platform.claude.com/keys/api-keys" target="_blank" rel="noopener noreferrer">Claude Console</a>, Claude writes your reports and new lessons. Create the key for one workspace, not for the whole organization. Claude gets only text, never your voice, and Anthropic keeps that text for 30 days. If Claude cannot answer, Gemini does the work. The key is kept in your own account and other members cannot use it. <span id="claudeInfo"></span></p>
+  </section>
+  <p class="muted" data-t>Spokenova never saves your voice. It goes to Google only to answer you or to check your pronunciation. On the free plan Google may use what it receives to improve its products, so do not share private or official information. Google’s rules say you must be 18 or older.</p>
+  <p class="muted"><span data-t>Your lessons, lists, reports and settings are kept in your account and look the same on your phone and computer. They do not contain your name or e-mail. Texts you paste stay on this device.</span> <span id="syncTime"></span></p>
   <div class="actions">
-    <button class="pill" data-close>Vazgeç</button>
-    <button id="saveSettings" class="primary">Kaydet</button>
+    <button class="pill" data-close data-t>Cancel</button>
+    <button id="saveSettings" class="primary" data-t>Save</button>
   </div>
 </dialog>
 <script type="module" src="app.js"></script>

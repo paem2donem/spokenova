@@ -7,19 +7,20 @@ export const CLOUD = { project: 'talk2me-93701', key: 'AIzaSyDQoKrPbYS9KGxmK48J-
 const ID = 'https://identitytoolkit.googleapis.com/v1/accounts:', TOKEN = 'https://securetoken.googleapis.com/v1/token', STORE = 'https://firestore.googleapis.com/v1/';
 export const SETUP = 'KUR-'; // yönetici hesabını açan kod böyle başlar
 
-const AGAIN = 'Google girişi tamamlanmadı, yeniden dene.';
+// Türkçeleri lang.js içindedir; bu yazılar giriş sayfasında da görünür.
+const AGAIN = 'The Google sign-in was not completed. Try again.';
 const TEXT = {
   GOOGLE: AGAIN, INVALID_IDP_RESPONSE: AGAIN, MISSING_OR_INVALID_NONCE: AGAIN,
-  TOO_MANY_ATTEMPTS_TRY_LATER: 'Çok fazla deneme oldu. Birkaç dakika sonra yeniden dene.',
-  USER_DISABLED: 'Bu hesap kapatılmış.',
-  INVITE: 'Davet geçersiz, kullanılmış ya da süresi dolmuş. Yeni bir davet iste.',
-  SESSION: 'Oturumun kapandı, yeniden giriş yap.',
-  ADDRESS: 'Google bu adresten girişi kabul etmedi. Spokenova’yı kendi adresinden aç; gizlilik eklentin varsa bu site için kapatıp yeniden dene.',
-  PERMISSION_DENIED: 'Bu hesabın erişimi kapatılmış. Seni davet eden kişiye sor.',
-  OPERATION_NOT_ALLOWED: 'Firebase’de Google ile giriş açılmamış.',
+  TOO_MANY_ATTEMPTS_TRY_LATER: 'Too many tries. Try again in a few minutes.',
+  USER_DISABLED: 'This account is closed.',
+  INVITE: 'The invite is not valid, was already used or has expired. Ask for a new one.',
+  SESSION: 'Your session has ended. Sign in again.',
+  ADDRESS: 'Google did not accept a sign-in from this address. Open Spokenova at its own address; if you use a privacy extension, turn it off for this site and try again.',
+  PERMISSION_DENIED: 'This account no longer has access. Ask the person who invited you.',
+  OPERATION_NOT_ALLOWED: 'Google sign-in is not turned on in Firebase.',
 };
 export class CloudError extends Error {
-  constructor(code) { super(TEXT[code] ?? `Sunucu isteği kabul etmedi (${code}).`); this.code = code; }
+  constructor(code) { super(TEXT[code] ?? `The server did not accept the request (${code}).`); this.code = code; }
 }
 
 async function call(url, body, headers, referrerPolicy) {

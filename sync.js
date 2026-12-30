@@ -1,9 +1,10 @@
 // Cihazlar arası eşitleme: iki durumun kayıpsız birleştirilmesi. İki cihaz aynı anda değiştirse de sonuç aynıdır.
 // Kayıtların durduğu yer cloud.js içindedir.
 
-export const EMPTY = { v: 1, days: {}, mistakes: [], words: [], titles: [], deleted: {}, lessons: {}, prefs: { at: 0 } };
-export const LIST_KEYS = { mistakes: 'right', words: 'w', titles: 't' };
-const CAPS = { mistakes: 50, words: 40, titles: 80 };
+// v: kayıt biçimi. Biçim değişince artar; eski sürümü açık kalmış cihaz yeni alanları silmek yerine "yeniden aç" der.
+export const EMPTY = { v: 2, days: {}, mistakes: [], words: [], titles: [], reports: [], deleted: {}, lessons: {}, prefs: { at: 0 } };
+export const LIST_KEYS = { mistakes: 'right', words: 'w', titles: 't', reports: 'id' };
+const CAPS = { mistakes: 50, words: 40, titles: 80, reports: 20 };
 
 export const canonical = (x) => JSON.stringify(x, (_, v) =>
   v && typeof v === 'object' && !Array.isArray(v) ? Object.fromEntries(Object.keys(v).sort().map((k) => [k, v[k]])) : v);
@@ -37,8 +38,9 @@ export function mergeState(a, b) {
     const d = (out.days[dev] ??= {});
     for (const [day, sec] of Object.entries(days)) d[day] = Math.max(d[day] ?? 0, sec);
   }
-  for (const [k, key] of Object.entries(LIST_KEYS)) out[k] = mergeList(a[k], b[k], key, CAPS[k]);
   for (const s of [a, b]) for (const [id, t] of Object.entries(s.deleted)) out.deleted[id] = Math.max(out.deleted[id] ?? 0, t);
+  for (const [k, key] of Object.entries(LIST_KEYS)) out[k] = mergeList(a[k] ?? [], b[k] ?? [], key, CAPS[k]); // ilk biçimde rapor yoktu
+  out.reports = out.reports.filter((x) => !(x.id in out.deleted));
   const ids = [...new Set([...Object.keys(a.lessons), ...Object.keys(b.lessons)])].filter((id) => !(id in out.deleted));
   const all = ids.map((id) => (a.lessons[id] && b.lessons[id] ? mergeLesson(a.lessons[id], b.lessons[id]) : a.lessons[id] ?? b.lessons[id]))
     .sort((x, y) => y.at - x.at || (x.id < y.id ? -1 : 1));
@@ -61,11 +63,11 @@ export class SyncError extends Error {}
 export async function syncOnce({ load, save, read, write }) {
   for (let i = 0; i < 4; i++) {
     const remote = await load();
-    if (remote && remote.state.v !== 1) throw new SyncError('Bu cihazdaki uygulama eski. Kapatıp yeniden aç.');
+    if (remote?.state.v > EMPTY.v) throw new SyncError('Spokenova is out of date on this device. Close it and open it again.');
     const merged = mergeState(read(), remote?.state ?? EMPTY);
     if ((!remote || canonical(merged) !== canonical(remote.state)) && !(await save(merged, remote?.tag))) continue;
     write(mergeState(read(), merged)); // beklerken bu cihazda değişenler de korunur
     return;
   }
-  throw new SyncError('Eşitleme çakıştı, birazdan yeniden denenecek.');
+  throw new SyncError('Another device was saving at the same time. We will try again soon.');
 }
