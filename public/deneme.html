@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="tr" translate="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'self' https://api.groq.com; img-src 'self' data:">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121d2f" media="(prefers-color-scheme: dark)">
+<title>Groq denemesi</title>
+<link rel="icon" href="icon.svg">
+<link rel="preconnect" href="https://api.groq.com" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="deneme.css">
+<script type="module" src="deneme.js"></script>
+</head>
+<body>
+<svg hidden>
+  <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></symbol>
+  <symbol id="i-stop" viewBox="0 0 24 24"><rect x="6.5" y="6.5" width="11" height="11" rx="2" fill="currentColor" stroke="none"/></symbol>
+</svg>
+
+<header id="bar">
+  <a id="brand" href="./" aria-label="Spokenova’ya dön">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><rect class="tone" width="64" height="64" rx="15"/><path class="one" transform="translate(20.5 36.5) rotate(180) scale(1.12)" d="M10 0A10 10 0 1 0-1 9.95C-1.6 13.4-4 16-8 17.6 3.4 18.4 10 11 10 0Z"/><path class="two" transform="translate(43.5 27.5) scale(1.12)" d="M10 0A10 10 0 1 0-1 9.95C-1.6 13.4-4 16-8 17.6 3.4 18.4 10 11 10 0Z"/></svg>
+  </a>
+  <h1 id="title">Groq denemesi</h1>
+  <span id="place" class="meta"></span>
+</header>
+
+<main>
+  <section id="keyStep" class="panel">
+    <h2>Anahtarını gir</h2>
+    <p>Bu sayfa uygulamadan ayrıdır ve iki şeyi ölçer: cevaplar ne kadar çabuk başlıyor, konuşurken yaptığın hatalar yazıda kalıyor mu. Yaklaşık 10 dakika sürer.</p>
+    <ol>
+      <li><a href="https://console.groq.com/home" target="_blank" rel="noopener">Groq’ta</a> ücretsiz hesap aç. Kart isterse devam etme.</li>
+      <li><a href="https://console.groq.com/settings/data-controls" target="_blank" rel="noopener">Data Controls</a> sayfasında <b>Zero Data Retention</b>’ı aç. Böylece Groq sesini ve yazıları hiç saklamaz.</li>
+      <li><a href="https://console.groq.com/keys" target="_blank" rel="noopener">API Keys</a> sayfasında <b>Create API Key</b>’e bas, anahtarı kopyalayıp buraya yapıştır.</li>
+    </ol>
+    <form id="keyForm">
+      <label for="key">Groq anahtarı</label>
+      <input id="key" class="masked" placeholder="gsk_…" autocomplete="off" autocapitalize="none" spellcheck="false" required>
+      <button class="primary" id="keyGo">Başla</button>
+    </form>
+    <p id="keyNote" class="warn" role="alert"></p>
+    <p class="muted">Anahtar yalnız bu sekmede durur, sekmeyi kapatınca silinir. Sesin yalnız Groq’a gider; bu sayfa hiçbir yere kaydetmez.</p>
+  </section>
+
+  <section id="speedStep" hidden>
+    <h2>Hız</h2>
+    <p class="muted">Mikrofona dokun, bir iki cümle söyle, bitince yine dokun. Dokunduğun andan cevabın sesi başlayana kadar geçen süre ölçülür.</p>
+    <div id="log" aria-live="polite"></div>
+  </section>
+
+  <section id="errorStep" hidden>
+    <h2>Hatalar</h2>
+    <p class="muted">Cümleler bilerek yanlış yazıldı; düzeltmeden, yazıldığı gibi oku. Model hatayı kendiliğinden düzeltirse uygulama onu sana gösteremez, ölçtüğümüz bu.</p>
+    <ol id="lines"></ol>
+    <div id="heard"></div>
+  </section>
+
+  <section id="resultStep" class="panel" hidden>
+    <h2>Sonuç</h2>
+    <div id="verdict"></div>
+    <pre id="summary" tabindex="0"></pre>
+    <div class="tools"><button class="primary" id="copy">Sonucu kopyala</button><button class="pill" id="again">Baştan ölç</button><button class="link" id="forget">Anahtarı sil</button></div>
+    <p class="muted">Kopyalanan metinde ne sesin, ne konuştukların, ne de anahtarın var.</p>
+  </section>
+</main>
+
+<footer id="talk" hidden>
+  <p id="status" role="status"></p>
+  <button id="mic" aria-label="Konuşmaya başla"></button>
+  <button id="next" class="link">Bu bölümü geç</button>
+</footer>
+</body>
+</html>

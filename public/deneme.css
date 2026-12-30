@@ -1,0 +1,32 @@
+/* Yalnız deneme.html içindir; ortak görünüm style.css'ten gelir. */
+main { --w: 720px; }
+#brand { text-decoration: none; }
+#place { padding: 0 8px; font-variant-numeric: tabular-nums; }
+section > h2 + p { margin-top: 6px; }
+
+#keyStep ol { margin: 16px 0 20px; padding-left: 1.3em; }
+#keyStep li + li { margin-top: 8px; }
+#keyStep label { flex-basis: 100%; font-size: .92rem; font-weight: 600; }
+#keyForm { flex-wrap: wrap; }
+#keyForm input { flex: 1; width: auto; }
+#keyNote { min-height: 1.5em; margin: 8px 0; }
+
+#log { overflow: visible; padding: 20px 0 8px; }
+
+#lines { padding: 0 0 0 1.6em; margin-top: 18px; font-size: 1.15rem; }
+#lines li { padding: 10px 0; border-top: 1px solid var(--line); }
+#lines li:first-child { border-top: 0; }
+#lines b { text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+#lines .tag { margin: 6px 6px 0 0; }
+.tag.kept { color: var(--good); }
+.tag.fixed { color: var(--bad); }
+#heard .meta { margin-top: 14px; }
+
+#verdict p { margin-top: 10px; font-size: 1.05rem; font-weight: 600; }
+#verdict .muted { font-weight: 400; }
+#summary { margin: 18px 0; padding: 14px 16px; border-radius: 10px; background: var(--sunken); font: .88rem/1.6 ui-monospace, Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
+#resultStep .muted { margin-top: 14px; }
+
+#talk { display: grid; justify-items: center; gap: 12px; padding: 10px 16px max(10px, env(safe-area-inset-bottom)); border-top: 1px solid var(--line); background: var(--surface); }
+#talk #status { margin: 0; }
+#talk #status.warn { color: var(--bad); }

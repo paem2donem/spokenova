@@ -42,5 +42,13 @@ Sesli İngilizce pratik PWA'sı. Derleme ve bağımlılık yok.
 - `img/google.png` Google'ın resmî düğme paketindendir; logoyu ve düğme renklerini değiştirme.
 - Kural ve bulut testleri Firestore emülatörü ister (Java): emülatörü aç, `FIRESTORE_EMULATOR_HOST=127.0.0.1:8085 node --test`. Emülatör yoksa atlanır.
 
+## Groq denemesi (geçici)
+
+`public/deneme.html`, `.js`, `.css`: uygulamadan ayrı, bağlantısı verilmeyen sayfa. Konuşma sesi Google yerine Groq'a giderse cevap yavaşlıyor mu, konuşurken yapılan hatalar yazıda kalıyor mu, onu ölçer. Groq anahtarını kullanıcı kendisi girer; anahtar yalnız sekmede, ses yalnız bellekte durur.
+
+- **Karar ölçüsü:** cevap, uygulamadaki canlı cevaplardan en çok 0,3 sn geç başlamalı (o cihazda ölçüm yoksa en çok 2 sn) ve 20 hatanın en az 15'i yazıda kalmalı. Tutmazsa uygulamaya alınmaz.
+- **Ücretsiz sınır:** her model için dakikada 10, günde 100 istek; hesap başına sayılır. Groq, sınırı aşmak için ikinci hesap açmayı yasaklar.
+- Karardan sonra bu üç dosya ve `test/deneme.test.mjs` silinir.
+
 ## Yayın
 https://paem2donem.github.io/spokenova/ (`gh-pages` dalı = `public/` klasörü). Güncelleme: commit, `git push`, sonra `git subtree push --prefix public origin gh-pages`. Bir görsel veya önbellek listesi değişirse `sw.js` içindeki `CACHE` sürümünü artır.
