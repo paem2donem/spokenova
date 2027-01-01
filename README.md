@@ -48,6 +48,7 @@ Sesli İngilizce pratik PWA'sı. Derleme ve bağımlılık yok.
 
 - **Karar ölçüsü:** cevap, uygulamadaki canlı cevaplardan en çok 0,3 sn geç başlamalı (o cihazda ölçüm yoksa en çok 2 sn) ve 20 hatanın en az 15'i yazıda kalmalı. Tutmazsa uygulamaya alınmaz.
 - **Ücretsiz sınır:** her model için dakikada 10, günde 100 istek; hesap başına sayılır. Groq, sınırı aşmak için ikinci hesap açmayı yasaklar.
+- **VPN:** 1 Ocak 2027'de Mullvad açıkken Groq bütün istekleri geri çevirdi (403 “check your network settings”; tarayıcıda yalnız “ulaşılamadı” görünür). Uygulamaya alınırsa VPN açıkken Google yolu yedek kalmalı.
 - Karardan sonra bu üç dosya ve `test/deneme.test.mjs` silinir.
 
 ## Yayın
