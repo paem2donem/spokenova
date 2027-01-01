@@ -111,7 +111,11 @@ async function afterSpeech(done) {
   setState('speaking');
   if (!await done || state !== 'speaking') return;
   setState('idle');
-  if (settings.handsfree && session && !document.hidden) startRecording();
+  takeTurn();
+}
+// Eller serbest: sıra kullanıcıya gelince mikrofon kendiliğinden açılır. Ayarlar açıksa kapanmasını bekler.
+function takeTurn() {
+  if (settings.handsfree && session && !document.hidden && !$('settings').open) startRecording();
 }
 const sayReply = (text) => afterSpeech(speak(text));
 
@@ -155,6 +159,7 @@ const chatTarget = {
 
 function startRecording() {
   if (rec || state === 'thinking') return;
+  if (liveOn()) wakeAudio();
   $('hints').replaceChildren();
   record(chatTarget);
 }
@@ -170,7 +175,7 @@ async function record(target) {
   r.part = new Promise((done) => { r.done = done; }); // gönderilecek ses; söylenmediyse null
   target.state('recording', 'Opening the microphone…');
   try {
-    r.stream = heldMic?.active ? heldMic : await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true } });
+    r.stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true } });
   } catch (e) {
     if (rec !== r) return;
     rec = null;
@@ -210,20 +215,10 @@ async function record(target) {
   }, 80);
 }
 
-// "Eller serbest"te mikrofon sohbet boyunca açık kalır; her turda yeniden açılmasını bekletmez.
-let heldMic = null;
-function releaseMic() {
-  if (rec?.stream === heldMic) return;
-  heldMic?.getTracks().forEach((t) => t.stop());
-  heldMic = null;
-}
+// Mikrofon "Eller serbest"te de her sözden sonra kapanır: açık kalırsa telefon arama moduna geçer, botun sesi kısılabilir.
 function closeMic(r) {
   clearInterval(r.timer);
-  if (r.turn && !r.discard && settings.handsfree && session && !document.hidden) heldMic = r.stream;
-  else {
-    r.stream?.getTracks().forEach((t) => t.stop());
-    if (heldMic === r.stream) heldMic = null;
-  }
+  r.stream?.getTracks().forEach((t) => t.stop());
   r.source?.disconnect();
   if (r.ownCtx) r.ctx.close();
   r.target.level?.(0);
@@ -624,7 +619,6 @@ function stopAll() {
 function endLive() {
   dropLive();
   restAudio();
-  releaseMic();
 }
 // Ders kapanınca sayfası da boşalır; yeniden denenmeyi bekleyen ses bellekte kalmasın.
 function closeLesson() {
@@ -1412,10 +1406,7 @@ async function syncNow() {
 }
 // Uygulamaya dönünce öbür cihazın değişikliklerini al, çıkarken bekleyenleri gönder.
 document.addEventListener('visibilitychange', () => {
-  if (document.hidden && !rec) {
-    releaseMic();
-    if (live) live.usable = false; // telefon arka planda bağlantıyı koparır; dönünce yenisi açılsın
-  }
+  if (document.hidden && !rec && live) live.usable = false; // telefon arka planda bağlantıyı koparır; dönünce yenisi açılsın
   if (!document.hidden || syncTimer) syncNow();
 });
 window.addEventListener('online', () => { syncNow(); tried.clear(); resumeReports(); });
@@ -1515,8 +1506,7 @@ function fillVoices() {
 const showRate = () => { $('rateVal').textContent = `${Number($('rate').value).toFixed(2)}×`; };
 function openSettings() {
   stopRecording(true);
-  hush();
-  if (state === 'speaking') setState('idle');
+  if (!session) hush(); // dersteki okuma sussun; sohbette bot sözünü bitirsin
   $('myFace').replaceChildren(avatar(me.name));
   $('myName').textContent = me.name;
   $('myRole').replaceChildren(...(me.owner ? [ui('Owner'), el('br')] : []), ...me.mail.split(/(?=@)/).flatMap((x) => [x, el('wbr')])); // dar ekranda @ işaretinden bölünsün
@@ -1542,7 +1532,7 @@ function openSettings() {
 }
 $('saveSettings').onclick = async () => {
   const problem = (t) => { $('settingsError').textContent = t; $('settingsError').scrollIntoView({ block: 'center' }); };
-  const key = $('key').value.trim(), claude = $('claude').value.trim(), old = canonical(prefs());
+  const key = $('key').value.trim(), claude = $('claude').value.trim(), old = prefs();
   const wait = async (job) => { $('saveSettings').disabled = true; try { return await job(); } finally { $('saveSettings').disabled = false; } };
   try {
     if (claude && claude !== settings.claude) {
@@ -1557,22 +1547,23 @@ $('saveSettings').onclick = async () => {
   } catch (e) { return problem(errorText(e)); }
   if (claude !== settings.claude) store.del('claudeProblem');
   if (settings.me !== $('myLevel').value) pickLevel(settings.me = $('myLevel').value);
-  const spoke = settings.lang;
   Object.assign(settings, {
     voice: $('voice').value, liveVoice: $('liveVoice').value, rate: Number($('rate').value), lang: $('lang').value,
     handsfree: $('handsfree').checked, reply: $('reply').value, claude,
   });
-  if (settings.lang !== spoke) paintMenu();
-  if (canonical(prefs()) !== old) settings.at = Date.now();
+  if (settings.lang !== old.lang) paintMenu();
+  if (canonical(prefs()) !== canonical(old)) settings.at = Date.now();
   store.set('settings', settings);
   $('settings').close();
-  if (live) live.usable = false; // sonraki turda yeni ayarlarla bağlan
+  if (live && ['me', 'rate', 'reply', 'liveVoice'].some((k) => settings[k] !== old[k])) live.usable = false; // sonraki turda yeni ayarlarla bağlan
   liveAfter = liveFails = 0;
-  if (!settings.handsfree) releaseMic();
   if (!$('home').hidden) renderHome(); else if (!$('library').hidden) renderLibrary();
   syncNow();
 };
-$('settings').onclose = () => { hush(); if (state === 'speaking') setState('idle'); };
+$('settings').onclose = () => {
+  if (state !== 'speaking') hush(); // denenen ses sussun, konuşan bot sürdürsün
+  if (state === 'idle' && !$('hints').children.length) takeTurn(); // bekleyen "Try again" ya da fikirler silinmesin
+};
 // Seviye değişince kitaplık da o seviyeyi gösterir.
 function pickLevel(id) {
   settings.level = id;
@@ -1627,7 +1618,11 @@ async function paintMembers() {
   if (list.length) $('members').append(el('p', 'muted', 'Names and e-mails are not kept in the records. You can tell members apart by when they joined.'));
 }
 $('rate').oninput = showRate;
-$('testVoice').onclick = () => speak("Hey! So, what have you been up to lately?", { voice: $('voice').value, rate: Number($('rate').value) });
+$('testVoice').onclick = () => {
+  hush(); // botla üst üste konuşmasın
+  if (state === 'speaking') setState('idle');
+  speak("Hey! So, what have you been up to lately?", { voice: $('voice').value, rate: Number($('rate').value) });
+};
 if (synth) synth.onvoiceschanged = () => { if ($('settings').open) fillVoices(); };
 
 function applyText() {
@@ -1663,11 +1658,7 @@ $('resume').onclick = async () => {
   session = { ...s, topic: english(s.topic) };
   openChat();
 };
-$('mic').onclick = () => {
-  if (state === 'recording') return stopRecording();
-  if (liveOn()) wakeAudio();
-  startRecording();
-};
+$('mic').onclick = () => (state === 'recording' ? stopRecording() : startRecording());
 $('cancel').onclick = () => stopRecording(true);
 $('hint').onclick = hint;
 $('finish').onclick = finish;

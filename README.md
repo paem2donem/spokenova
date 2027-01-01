@@ -10,7 +10,7 @@ Sesli İngilizce pratik PWA'sı. Derleme ve bağımlılık yok.
 - `public/live.js`: canlı sohbet bağlantısı (Google Live API, WebSocket) ve gelen sesin çalınması. `public/mic.js`: mikrofonu 16 kHz parçalara çevirir
 - Canlı sohbet (varsayılan): ses konuşurken akar → bot sesle cevap verir → düzeltmeler arkadan ayrı istekle gelir
 - Normal sohbet (ayarlardan ya da canlı bağlantı kurulamayınca kendiliğinden): kayıt → sıkıştırılmış ses (Opus ya da AAC; Google açamazsa WAV) → Gemini (yazıya döküm + yanıt + düzeltme tek istekte) → tarayıcı sesi
-- “Eller serbest” (bot susunca mikrofon açılır) yeni üyede açık başlar (`account.js`, `create`); hesabın tercihidir, cihazlar arasında eşitlenir
+- “Eller serbest” (bot susunca mikrofon açılır) yeni üyede açık başlar (`account.js`, `create`); hesabın tercihidir, cihazlar arasında eşitlenir. Mikrofon her sözden sonra kapanır: bot konuşurken açık kalırsa telefon arama moduna geçer, botun sesi kısılabilir. Ayarlar açılınca bot susmaz; sıra kullanıcıdaysa Ayarlar kapanınca mikrofon açılır
 - Okuma dersi: Article → Vocabulary → Comprehension → Discussion → Further Discussion. Hazır dersten açılır ya da yapay zekâ yazar. Metindeki altı çizili kelimenin üstüne gelince (telefonda dokununca) bir cümlelik İngilizce anlamı çıkar (`meaning`).
 
 ## Kurallar

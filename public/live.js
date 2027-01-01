@@ -14,6 +14,8 @@ export const liveSupported = 'WebSocket' in globalThis && 'AudioWorkletNode' in 
 
 let input = null, output = null, worklet = null;
 export const micContext = () => input;
+// Telefon; mikrofon açılıp kapanınca, aramada ya da bildirimde sesi uyutabilir. Uygulama hiç uyutmaz.
+const wake = (c) => { if (c.state !== 'running') c.resume().catch(() => {}); };
 
 // Bir dokunuşun içinde çağrılmalı: telefonlar sesi yalnızca o zaman açar.
 export function wakeAudio() {
@@ -26,7 +28,7 @@ export function wakeAudio() {
   worklet ??= input.audioWorklet.addModule('mic.js').catch((e) => { worklet = null; throw e; });
   worklet.catch(() => {});
   if (navigator.audioSession) navigator.audioSession.type = 'play-and-record'; // iPhone sessizdeyken de duyulsun
-  for (const c of [input, output]) if (c.state !== 'running') c.resume().catch(() => {});
+  for (const c of [input, output]) { c.onstatechange = () => wake(c); wake(c); }
 }
 export function restAudio() { if (navigator.audioSession) navigator.audioSession.type = 'auto'; }
 
@@ -52,6 +54,7 @@ export function player() {
   const finish = (whole) => { over = true; resolve(whole); };
   const check = () => { if (ended && !nodes.size) finish(true); };
   const left = () => (next - output.currentTime) * 1000;
+  wake(output);
   const guard = () => { if (over) return; if (left() < -1000) finish(true); else setTimeout(guard, Math.max(left(), 0) + 1200); }; // onended gelmezse kilitlenme
   return {
     done,

@@ -167,3 +167,30 @@ test('mikrofon sesi her cihaz hızında 16 kHz olur', () => {
     assert.equal(mic.process([[]]), false);
   }
 });
+
+// Eller serbestte dokunuş olmaz: telefonun uyuttuğu sesi uygulama uyandırmazsa bot susar, yalnız yazısı gelir.
+test('telefonun uyuttuğu ses kendiliğinden ve her cevapta uyanır', async () => {
+  const all = [], had = Object.getOwnPropertyDescriptor(globalThis, 'navigator');
+  globalThis.AudioWorkletNode = class {};
+  globalThis.AudioContext = class {
+    constructor() { this.state = 'suspended'; this.currentTime = 0; this.audioWorklet = { addModule: async () => {} }; all.push(this); }
+    async resume() { this.state = 'running'; }
+    sleep() { this.state = 'interrupted'; this.onstatechange?.(); }
+  };
+  Object.defineProperty(globalThis, 'navigator', { value: {}, configurable: true });
+  try {
+    const { wakeAudio, player } = await import('../public/live.js?uyku');
+    wakeAudio();
+    const [output] = all;
+    assert.deepEqual(all.map((c) => c.state), ['running', 'running']);
+    for (const c of all) c.sleep();
+    assert.deepEqual(all.map((c) => c.state), ['running', 'running'], 'uyutulunca');
+    output.state = 'suspended'; // haber vermeden uyudu
+    player();
+    assert.equal(output.state, 'running', 'cevap başlarken');
+  } finally {
+    Object.defineProperty(globalThis, 'navigator', had);
+    delete globalThis.AudioWorkletNode;
+    delete globalThis.AudioContext;
+  }
+});
