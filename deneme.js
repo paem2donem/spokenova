@@ -47,7 +47,7 @@ const MANNER = `You are a friendly American conversation partner for an adult wh
 React naturally to what they said, then ask one easy question about it. Say 1 or 2 short sentences, 30 words at most.
 Plain spoken text only: no lists, no markdown, no emoji. Do not correct their English.`;
 const OPENING = 'Hi! Tell me about something you enjoyed this week. What was it?';
-const OFFLINE = 'Groq’a ulaşılamadı. İnternetini kontrol edip yeniden dene.';
+const OFFLINE = 'Groq’a ulaşılamadı. VPN açıksa kapat, değilse internetini kontrol et; sonra yeniden dene.'; // Groq VPN’i geri çevirir, tarayıcı nedenini göstermez
 
 let key = '', asked = 0;
 async function ask(path, body) {
