@@ -21,10 +21,10 @@ Sesli İngilizce pratik PWA'sı. Derleme ve bağımlılık yok.
 - **Claude anahtarı isteğe bağlıdır**, herkes kendi hesabına girer (ayar `claude`): raporu ve yeni dersi Claude yazar, aksarsa Gemini yazar. Anahtarı koda ya da ortak kayda yazma.
 
 ## Hazır dersler
-675 ders, 9 kategori: 45 konu × 7 metin (4–10) ve 45 konu × 8 metin (5, 6, 7, 8, 9, 9b, 10, 10b). Sıra numarası `levelOf` ile seviyeye çevrilir: 4 → A1–A2, 5–6 → B1, 7–8 → B2, 9 → C1, 10 → C2. Hepsi bu proje için sıfırdan yazıldı; başka siteden metin veya görsel ekleme. Yeni 45 konunun dayandığı kaynaklar: [content/kaynaklar.md](content/kaynaklar.md).
+720 ders, 10 kategori: 45 konu × 7 metin (4–10), 45 konu × 8 metin (5, 6, 7, 8, 9, 9b, 10, 10b), 5 konu × 9 metin (4–10, 9b, 10b). Sıra numarası `levelOf` ile seviyeye çevrilir: 4 → A1–A2, 5–6 → B1, 7–8 → B2, 9 → C1, 10 → C2. Hepsi bu proje için sıfırdan yazıldı; başka siteden metin veya görsel ekleme. Son eklenen 50 konunun dayandığı kaynaklar: [content/kaynaklar.md](content/kaynaklar.md).
 
 - Kaynak: `content/<konu>.txt` (biçim `tools/build-lessons.mjs` başında). Değişince `node tools/build-lessons.mjs` çalıştır; `public/lessons/` buradan üretilir, elle düzenleme.
-- Yeni konu: `content/x.txt`, `public/img/x.webp` (1200×800), `x-s.webp` (600×400), `sw.js` içindeki `PICS`. `@` satırındaki sırası 1–5 olan konular listede önce gelir.
+- Yeni konu: `content/x.txt`, `public/img/x.webp` (1200×800), `x-s.webp` (600×400), `sw.js` içindeki `PICS`. Yeni kategori ayrıca `CATS` (`logic.js`), Türkçe adı (`lang.js`), `CAT_ICON` (`app.js`) ve `sw.js` ders listesine yazılır. `@` satırındaki sırası 1–5 olan konular listede önce gelir.
 - Ders kimliği (`r-<konu>-<sıra>`, ör. `r-moon-9b`) kullanıcının ilerlemesine bağlıdır, değiştirme.
 - Görseller yapay zekâ ile üretildi (Google modeli, Higgsfield üzerinden); derste altyazıyla belirtilir.
 

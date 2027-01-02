@@ -12,7 +12,7 @@ export const GOOD_MODELS = [MID, SMART, LITE]; // telaffuz ve yeni ders: iyi ols
 // Kimlik → kategori adı. Hazır derslerin metinleri lessons/<kimlik>.json içindedir.
 export const CATS = {
   ai: 'Artificial intelligence and software', cyber: 'Cyber security', space: 'Space and aviation', science: 'Science and engineering',
-  work: 'Work and career', protocol: 'Diplomacy and protocol', history: 'History and culture', mind: 'Psychology and habits', green: 'Environment and energy',
+  work: 'Work and career', protocol: 'Diplomacy and protocol', history: 'History and culture', mind: 'Psychology and habits', green: 'Environment and energy', society: 'Education and society',
 };
 export const CATEGORIES = Object.values(CATS);
 // Eski kayıtlarda kategori, Türkçe adıyla topic alanında durur.

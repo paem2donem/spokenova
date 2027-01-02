@@ -115,7 +115,7 @@ test('Claude için standart şema', () => {
     if (s.items) check(s.items);
   };
   for (const s of [REPORT_SCHEMA, LESSON_SCHEMA]) check(jsonSchema(s));
-  assert.equal(jsonSchema(LESSON_SCHEMA).properties.category.enum.length, 9);
+  assert.equal(jsonSchema(LESSON_SCHEMA).properties.category.enum.length, Object.keys(CATS).length);
 });
 test('hazır dersler eksiksiz', () => {
   const pub = new URL('../public/', import.meta.url), { errors, notes, lessons, files } = build();

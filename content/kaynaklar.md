@@ -1,6 +1,6 @@
 # Kaynaklar ve ek okuma
 
-Aralık 2026’da eklenen 45 konunun (360 metin) dayandığı olgular buradan denetlendi ya da buradan ayrıntılı okunabilir. Metinler bu kaynaklardan kopyalanmadı, sıfırdan yazıldı. Listede olmayan metinler denemedir, kurgu bir sahnedir ya da genel bilgiye dayanır.
+Aralık 2026 ve Ocak 2027’de eklenen 50 konunun (405 metin) dayandığı olgular buradan denetlendi ya da buradan ayrıntılı okunabilir. Metinler bu kaynaklardan kopyalanmadı, sıfırdan yazıldı. Listede olmayan metinler denemedir, kurgu bir sahnedir ya da genel bilgiye dayanır.
 
 Bağlantılar 28 Aralık 2026’da yoklandı, ölü olanlar çıkarıldı; bazı siteler otomatik denetime kapalı olduğu için onlara bakılamadı.
 
@@ -449,3 +449,58 @@ Bağlantılar 28 Aralık 2026’da yoklandı, ölü olanlar çıkarıldı; bazı
 - **One More Lane** (C1): [bloomberg.com](https://www.bloomberg.com/news/articles/2018-09-06/traffic-jam-blame-induced-demand)
 - **Heard Twice as Far** (C2): [npr.org](https://www.npr.org/2020/09/24/916625364/scientists-find-the-quiet-of-pandemic-shutdowns-has-made-birds-change-their-tune), [Wikipedia: Julia Barnett Rice](https://en.wikipedia.org/wiki/Julia_Barnett_Rice)
 - **All Night to Berlin** (C2): [euronews.com](https://www.euronews.com/2026/04/01/we-travelled-on-european-sleepers-first-paris-to-berlin-night-train-this-is-what-it-was-li)
+
+## Eğitim ve toplum
+
+Ocak 2027’de eklendi. Bağlantılar 2 Ocak 2027’de yoklandı.
+
+### school
+- **The Oldest Boy in the Class** (A2): [Wikipedia: Kimani Maruge](https://en.wikipedia.org/wiki/Kimani_Maruge)
+- **The Train That Waited for One Student** (B1): [Wikipedia: Kyū-Shirataki Station](https://en.wikipedia.org/wiki/Ky%C5%AB-Shirataki_Station)
+- **The Man Who Never Invented Homework** (B1): [skeptics.stackexchange.com](https://skeptics.stackexchange.com/questions/28243/is-roberto-nevilis-the-inventor-of-homework), [Wikipedia: Homework](https://en.wikipedia.org/wiki/Homework)
+- **What the Cafeteria Noticed** (B2): [stanford.edu](https://news.stanford.edu/stories/2026/11/school-phone-bans-research), [edweek.org](https://www.edweek.org/technology/cellphone-ban-adopters-share-how-they-did-it-and-how-its-changed-students/2025/05), [idahoednews.org](https://www.idahoednews.org/?p=97353)
+- **The Twenty Minutes After Lunch** (B2): [npr.org](https://www.npr.org/sections/ed/2015/04/04/396621542/without-janitors-students-are-in-charge-of-keeping-school-shipshape), [schoolbag.edu.sg](https://www.schoolbag.edu.sg/story/a-sweeping-change)
+- **The Envelope from Harvard** (C1): [Wikipedia: Pygmalion effect](https://en.wikipedia.org/wiki/Pygmalion_effect)
+- **Alexander Had Aristotle** (C1): [suppescorpus.stanford.edu](https://suppescorpus.stanford.edu/sites/g/files/sbiybj32751/files/media/file/the_uses_of_computers_in_education_67.pdf), [Wikipedia: Bloom's 2 sigma problem](https://en.wikipedia.org/wiki/Bloom%27s_2_sigma_problem), [knowledge.wharton.upenn.edu](https://knowledge.wharton.upenn.edu/article/without-guardrails-generative-ai-can-harm-education)
+- **When Will We Ever Need This?** (C2): [mathshistory.st-andrews.ac.uk](https://mathshistory.st-andrews.ac.uk/Biographies/Euclid/), [Wikipedia: A Mathematician's Apology](https://en.wikipedia.org/wiki/A_Mathematician%27s_Apology)
+
+### exams
+- **Nine Hundred and Sixty Tries** (A2): [foxnews.com](https://www.foxnews.com/world/south-korean-woman-ready-to-hit-streets-after-getting-drivers-license-on-960th-try-in-5-years), [koreatimes.co.kr](https://www.koreatimes.co.kr/lifestyle/people-events/20091105/on-950th-attempt-grandma-finally-passes-written-drivers-license-test)
+- **The Day the Planes Wait** (B1): [Wikipedia: College Scholastic Ability Test](https://en.wikipedia.org/wiki/College_Scholastic_Ability_Test), [npr.org](https://www.npr.org/sections/parallels/2015/11/12/455708201/even-the-planes-stop-flying-for-south-koreas-national-exam-day)
+- **A Vest Full of Answers** (B1): [info.gov.hk](https://www.info.gov.hk/gia/general/201111/08/P201111080259_photo_1032950.htm), [scmp.com](https://www.scmp.com/news/china/society/article/2088423/how-students-cheated-exams-get-chinas-imperial-civil-service), [Wikipedia: Imperial examination](https://en.wikipedia.org/wiki/Imperial_examination)
+- **The Student Who Came Late** (B2): [Wikipedia: George Dantzig](https://en.wikipedia.org/wiki/George_Dantzig)
+- **Ten Years After the Exam** (B2): [npr.org](https://www.npr.org/1245858737), [fortune.com](https://fortune.com/2025/11/05/trade-school-leader-on-why-gen-z-is-right-to-doubt-college/)
+- **The Changing Party** (C1): [ajc.com](https://www.ajc.com/news/investigation-into-aps-cheating-1001375.html), [npr.org](https://www.npr.org/sections/thetwo-way/2011/07/06/137655343/governors-report-details-widespread-organized-cheating-in-atlanta-schools), [Wikipedia: Atlanta Public Schools cheating scandal](https://en.wikipedia.org/wiki/Atlanta_Public_Schools_cheating_scandal)
+- **The Return of the Blue Book** (C1): [Wikipedia: Blue book exam](https://en.wikipedia.org/wiki/Blue_book_exam), [entrepreneur.com](https://www.entrepreneur.com/business-news/college-professors-turn-back-to-blue-books-to-combat-chatgpt/492450), [cdh.princeton.edu](https://cdh.princeton.edu/blog/ted-chiang/)
+- **The Exam You Have Already Passed** (C2): [gutenberg.org](https://www.gutenberg.org/ebooks/66048)
+- **The Joke That Became a Compliment** (C2): [Wikipedia: The Rise of the Meritocracy](https://en.wikipedia.org/wiki/The_Rise_of_the_Meritocracy), [theguardian.com](https://www.theguardian.com/politics/2001/jun/29/comment)
+
+### generations
+- **The Rent Is Thirty Hours** (A2): [pbs.org](https://www.pbs.org/newshour/world/dutch-retirement-home-offers-rent-free-housing-students)
+- **The Year Everybody Needed a Name** (B1): [Wikipedia: Surname Law (Turkey)](https://en.wikipedia.org/wiki/Surname_Law_%28Turkey%29)
+- **The Day the Sausages Ran Out** (B1): [Wikipedia: 1975 Icelandic women's strike](https://en.wikipedia.org/wiki/1975_Icelandic_women%27s_strike)
+- **Eviction Notice from Mom** (B2): [euronews.com](https://www.euronews.com/2023/10/27/italian-mother-wins-court-case-against-40-something-sons-who-refused-to-fly-the-nest)
+- **Paid to Be Grandma** (B2): [forsakringskassan.se](https://www.forsakringskassan.se/nyhetsarkiv/nyheter-press/2026-01-30-fa-anvander-mojligheten-att-ge-bort-foraldradagar), [euronews.com](https://www.euronews.com/2024/09/26/new-swedish-law-enables-government-funding-for-babysitting-grandparents)
+- **Young People Today** (C1): [quoteinvestigator.com](https://quoteinvestigator.com/2010/05/01/misbehaving-children-in-ancient-times/), [pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC6795513), [gutenberg.org](https://www.gutenberg.org/ebooks/63644)
+- **The Classroom Full of Dolls** (C1): [Wikipedia: Nagoro](https://en.wikipedia.org/wiki/Nagoro)
+- **What Are Grandmothers For?** (C2): [Wikipedia: Grandmother hypothesis](https://en.wikipedia.org/wiki/Grandmother_hypothesis), [york.ac.uk](https://www.york.ac.uk/news-and-events/news/2019/research/killer-whale-grandmothers-boost-survival-of-calves/)
+
+### justice
+- **The Thief with Good Manners** (A2): [gigazine.net](https://gigazine.net/gsc_news/en/20101019_thief_with_conscience), [themarysue.com](https://themarysue.com/?p=36717)
+- **An Island Without Walls** (B1): [Wikipedia: Bastøy Prison](https://en.wikipedia.org/wiki/Bast%C3%B8y_Prison)
+- **The Price of Driving Too Fast** (B1): [ksl.com](https://www.ksl.com/article/50660086/driver-gets-fined-129544-after-latest-speeding-episode-in-finland), [Wikipedia: Day-fine](https://en.wikipedia.org/wiki/Day-fine)
+- **Twelve Hungry Men** (B2): [Wikipedia: Bushel's Case](https://en.wikipedia.org/wiki/Bushel%27s_Case)
+- **Ten Shekels for Being Late** (B2): [rady.ucsd.edu](https://rady.ucsd.edu/_files/faculty-research/uri-gneezy/fine.pdf)
+- **Before and After Lunch** (C1): [Wikipedia: Hungry judge effect](https://en.wikipedia.org/wiki/Hungry_judge_effect)
+- **When We First Met** (C1): [theforgivenessproject.com](https://www.theforgivenessproject.com/stories-library/peter-woolf-will-riley/), [gov.uk](https://www.gov.uk/government/news/why-me-putting-restorative-justice-into-action)
+- **Only One Eye** (C2): [Wikipedia: Eye for an eye](https://en.wikipedia.org/wiki/Eye_for_an_eye), [Wikipedia: Code of Hammurabi](https://en.wikipedia.org/wiki/Code_of_Hammurabi), [Wikipedia: Code of Ur-Nammu](https://en.wikipedia.org/wiki/Code_of_Ur-Nammu)
+- **In Defense of the Rats** (C2): [daily.jstor.org](https://daily.jstor.org/when-societies-put-animals-on-trial), [Wikipedia: Animal trial](https://en.wikipedia.org/wiki/Animal_trial), [Wikipedia: Barthélemy de Chasseneuz](https://en.wikipedia.org/wiki/Barth%C3%A9lemy_de_Chasseneuz)
+
+### neighbors
+- **The Slow Checkout** (A2): [dutchnews.nl](https://www.dutchnews.nl/2021/09/jumbo-opens-chat-checkouts-to-combat-loneliness-among-the-elderly/), [theconversation.com](https://theconversation.com/feeling-lonely-too-many-of-us-do-heres-what-our-supermarkets-can-do-to-help-211126)
+- **A Minister for Lonely People** (B1): [gov.uk](https://www.gov.uk/government/news/pm-commits-to-government-wide-drive-to-tackle-loneliness), [japantimes.co.jp](https://www.japantimes.co.jp/news/2021/02/21/national/japan-tackles-loneliness), [Wikipedia: Jo Cox](https://en.wikipedia.org/wiki/Jo_Cox)
+- **Borrow a Person** (B1): [Wikipedia: Human Library](https://en.wikipedia.org/wiki/Human_Library)
+- **God Is Watching the Laundry Room** (B2): [footnotepress.com](https://footnotepress.com/2023/03/29/laundry-wars/), [svt.se](https://www.svt.se/nyheter/inrikes/lasarnas-historier-fran-tvattstugan)
+- **Thirty-Eight Witnesses** (C1): [Wikipedia: Murder of Kitty Genovese](https://en.wikipedia.org/wiki/Murder_of_Kitty_Genovese), [newser.com](https://www.newser.com/story/295738/woman-who-comforted-kitty-genovese-dies-at-92.html)
+- **Built Out of Spite** (C1): [Wikipedia: Spite house](https://en.wikipedia.org/wiki/Spite_house), [daytoninmanhattan.blogspot.com](https://daytoninmanhattan.blogspot.com/2012/08/the-lost-1882-spite-house-no-1215.html), [amusingplanet.com](https://www.amusingplanet.com/2017/11/lebanons-thinnest-building-was-built.html)
+- **The Plate That Never Comes Back Empty** (C2): [Wikipedia: Laura Bohannan](https://en.wikipedia.org/wiki/Laura_Bohannan), [goodreads.com](https://www.goodreads.com/notes/23814811-debt/71655209-daniel-moore/1fb84dfc-fd58-4dda-9735-b1884b15d57c), [Wikipedia: Ashure](https://en.wikipedia.org/wiki/Ashure)

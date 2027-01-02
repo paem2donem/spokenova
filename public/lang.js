@@ -29,7 +29,7 @@ const TR = {
   // Kategoriler
   'Artificial intelligence and software': 'Yapay zekâ ve yazılım', 'Cyber security': 'Siber güvenlik', 'Space and aviation': 'Uzay ve havacılık',
   'Science and engineering': 'Bilim ve mühendislik', 'Work and career': 'İş hayatı ve kariyer', 'Diplomacy and protocol': 'Diplomasi ve protokol',
-  'History and culture': 'Tarih ve kültür', 'Psychology and habits': 'Psikoloji ve alışkanlık', 'Environment and energy': 'Çevre ve enerji',
+  'History and culture': 'Tarih ve kültür', 'Psychology and habits': 'Psikoloji ve alışkanlık', 'Environment and energy': 'Çevre ve enerji', 'Education and society': 'Eğitim ve toplum',
 
   // Seviyeler
   Beginner: 'Başlangıç', Intermediate: 'Orta', 'Upper intermediate': 'Orta üstü', Advanced: 'İleri', Proficient: 'Ustalık',
