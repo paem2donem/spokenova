@@ -880,7 +880,7 @@ async function fullLesson(l) {
   return { ...withMeta(l), ...t, vocabulary: t.vocabulary.map(([word, pos, ipa, definition, , example]) => ({ word, pos, ipa, definition, example })) };
 }
 
-const CAT_ICON = { ai: 'chip', cyber: 'lock', space: 'orbit', science: 'flask', work: 'briefcase', protocol: 'globe', history: 'column', mind: 'spiral', green: 'leaf' };
+const CAT_ICON = { ai: 'chip', cyber: 'lock', space: 'orbit', science: 'flask', work: 'briefcase', protocol: 'globe', history: 'column', mind: 'spiral', green: 'leaf', society: 'people' };
 const iconOf = (l) => (l.own ? 'doc' : CAT_ICON[catOf(l)] ?? 'book');
 const catName = (l) => ui(CATS[catOf(l)] ?? 'Reading');
 
